@@ -80,6 +80,10 @@ MAX_PRECISION_FLOAT=64 bash recipe/run_normals.sh
 
 The first command runs the whole recipe and a fit without normals; the second adds the predicted normals (run it after the first, with `recipe/summarize_run.py` copied to `/content/work`). `MAP.md` gives the launch command of every run family. The recipe scripts were run on Colab VMs to produce the logs; they were not rerun from this repository layout.
 
+## AI assistance
+
+AI agents were used in this work, including Claude Fable 5.2 (Anthropic) and Gemini 4 Neon (Google).
+
 ## Licence
 
 This repository is released under the MIT licence (see [`LICENSE`](LICENSE)). The `villa` repository is MIT-licensed; the 3D ink model is MIT-licensed. The input data are the public Vesuvius Challenge datasets and are not redistributed here.
