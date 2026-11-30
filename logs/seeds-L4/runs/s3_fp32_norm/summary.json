@@ -1,0 +1,110 @@
+{
+  "fit_code": 0,
+  "stop_reason": "completed",
+  "fit_duration_s": 796,
+  "metrics_lines": 51,
+  "sec_per_step_wall": 15.6078,
+  "vram_peak_mib": 1014.0,
+  "first_metric": {
+    "iteration": 0,
+    "metrics": {
+      "total_loss": 51.356327056884766,
+      "nonfinite_grad_steps": 0.0,
+      "nonfinite_grad_steps/dr_per_winding_logit": 0.0,
+      "nonfinite_grad_steps/linear_logits": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.0": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.1": 0.0,
+      "nonfinite_grad_steps/gap_expander_params.logits": 0.0,
+      "umbilicus_loss": 8.054425239562988,
+      "sym_dirichlet_loss": 0.12230582535266876,
+      "dense_normals_loss": 25.498699188232422,
+      "min_spacing_loss": 0.0,
+      "unattached_pcl_radius_loss": 17.680896759033203,
+      "unattached_pcl_dt_loss": 0.0,
+      "flow_field_low_res_lr_scale": 1.0,
+      "flow_field_high_res_lr_scale": 0.2,
+      "run_dt_suppressed": 0.0,
+      "lasagna_normal_gather_seconds": 0.0007777230002830038,
+      "lasagna_normal_resident_bricks": 3357,
+      "lasagna_normal_resident_mib": 209.8125,
+      "min_spacing_active_fraction": 0.0,
+      "min_spacing_gap_p10": 16.0,
+      "min_spacing_gap_p50": 16.0,
+      "min_spacing_gap_p90": 16.0,
+      "min_spacing_ell_gap_mean": 2.7725889682769775,
+      "min_spacing_violation_depth_mean": 0.0
+    }
+  },
+  "last_metric": {
+    "iteration": 10000,
+    "metrics": {
+      "total_loss": 16.152767181396484,
+      "nonfinite_grad_steps": 0.0,
+      "nonfinite_grad_steps/dr_per_winding_logit": 0.0,
+      "nonfinite_grad_steps/linear_logits": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.0": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.1": 0.0,
+      "nonfinite_grad_steps/gap_expander_params.logits": 0.0,
+      "umbilicus_loss": 0.013408873230218887,
+      "sym_dirichlet_loss": 4.450482368469238,
+      "dense_normals_loss": 6.275455474853516,
+      "min_spacing_loss": 0.0,
+      "unattached_pcl_radius_loss": 5.413419723510742,
+      "unattached_pcl_dt_loss": 0.0,
+      "flow_field_low_res_lr_scale": 1.0,
+      "flow_field_high_res_lr_scale": 0.2,
+      "run_dt_suppressed": 0.0,
+      "lasagna_normal_gather_seconds": 0.00030324999988806667,
+      "lasagna_normal_resident_bricks": 3357,
+      "lasagna_normal_resident_mib": 209.8125,
+      "min_spacing_active_fraction": 0.0,
+      "min_spacing_gap_p10": 15.106810569763184,
+      "min_spacing_gap_p50": 16.31218719482422,
+      "min_spacing_gap_p90": 17.428924560546875,
+      "min_spacing_ell_gap_mean": 2.7895431518554688,
+      "min_spacing_violation_depth_mean": 0.0
+    }
+  },
+  "files": {
+    "cpu.log": {
+      "bytes": 22034,
+      "sha256": "5a791809095aa3ea405fb251511143a6b5364a2ca7b2cfb470a67ca0ed282cf0"
+    },
+    "metrics.jsonl": {
+      "bytes": 53879,
+      "sha256": "a5e4cad5e5c51d7a6808b06b7738896eeba0e26efff7f755db0f90e547af4cce"
+    },
+    "non_liftable_patches.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "object_store_inputs.json": {
+      "bytes": 73102134,
+      "sha256": "ea9d3464156ac2ef6a94f06d3431b38f0d79ceca6e86d4cfea4dc9c3addacb2e"
+    },
+    "overrides.txt": {
+      "bytes": 546,
+      "sha256": "6b89b577d44b878f3478216a3bd110fbfebf0fbaadef60124f4da6e97a1f3559"
+    },
+    "run.log": {
+      "bytes": 22913,
+      "sha256": "6105755e58864405e3fca59d4b60dbce9f7b48984c55ce9ab43531346ec168ed"
+    },
+    "satisfaction_metrics_fitted.json": {
+      "bytes": 727,
+      "sha256": "11f5ad28de08e5286c41a64bbd10010d7ad684ff99c79a6487f34566104f65e4"
+    },
+    "satisfied_fitted.json": {
+      "bytes": 5939227,
+      "sha256": "d2aa4c3993d859b71e5c9be839c81a7f6bab2f4fab5c5d2998949e30a1bebc47"
+    },
+    "time.txt": {
+      "bytes": 957,
+      "sha256": "7e9f8fbf05159d7e74cd0e0945fbbdd4b73bf41e8ed3f1a245c8ef574e9ff4bd"
+    },
+    "vram.csv": {
+      "bytes": 6289,
+      "sha256": "37b3c275ef9d7f4a6b2e8014510478f25c0993ac76a2f22059b41785d8f46bdf"
+    }
+  }
+}

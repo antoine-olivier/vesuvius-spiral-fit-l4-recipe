@@ -1,0 +1,65 @@
+step ProfilerStep#306 dur_ms 61.327805999999995 pyfuncs 3063 launches 1434
+
+== launches, innermost function (top 30) ==
+  756  <none>
+  117  geom_utils.py(45): expm_2x2
+   78  fit_spiral_tp.py(1931): _sanitize_nonfinite_grads_
+   77  transforms.py(304): _call
+   45  theta_crossing_map.py(751): adjustments
+   40  losses.py(1038): sample_spiral_surface_frame
+   36  geom_utils.py(108): interp1d
+   32  transforms.py(258): _inverse
+   29  losses.py(1542): get_symmetric_dirichlet_loss
+   28  sample_spiral.py(70): get_theta
+   22  losses.py(1262): get_unattached_pcl_strip_losses
+   20  sample_spiral.py(79): get_theta_and_radii
+   18  transforms.py(232): _call
+   13  losses.py(1586): _sample_windings_by_circumference
+   12  transforms.py(72): _call
+   11  transforms.py(189): get_logits_by_winding
+   11  lazy_moment_adamw.py(143): step
+   10  fit_spiral_tp.py(3570): step
+    9  transforms.py(368): _call
+    9  fit_spiral_tp.py(3599): backward_family
+    9  losses.py(1604): get_min_spacing_loss
+    7  gap_parameterization.py(63): lower_bounded_gap
+    6  gap_parameterization.py(83): lower_bounded_dr
+    6  gap_triton.py(297): backward
+    6  losses.py(26): _masked_mean
+    4  transforms.py(523): get_shared_transform_tensors
+    4  losses.py(656): get_patch_and_umbilicus_losses
+    4  sample_spiral.py(221): get_bounding_windings
+    3  transforms.py(133): _get_pinned_scaled_logits
+    3  transforms.py(211): get_native_log_gaps
+
+== launches, inclusive (top 30) ==
+  672    61.28 ms  fit_spiral_tp.py(3570): step
+  199    11.40 ms  losses.py(1262): get_unattached_pcl_strip_losses
+  194     6.87 ms  transforms.py(304): _call
+  187     7.67 ms  losses.py(1542): get_symmetric_dirichlet_loss
+  130     4.57 ms  transforms.py(350): _inverse
+  119     5.60 ms  losses.py(656): get_patch_and_umbilicus_losses
+  117     3.76 ms  geom_utils.py(45): expm_2x2
+   78     2.22 ms  fit_spiral_tp.py(1931): _sanitize_nonfinite_grads_
+   58     3.39 ms  transforms.py(258): _inverse
+   51     2.32 ms  losses.py(1604): get_min_spacing_loss
+   48     2.08 ms  sample_spiral.py(79): get_theta_and_radii
+   46     1.70 ms  losses.py(462): _unwrap_sampled_tracks
+   45     1.95 ms  transforms.py(368): _call
+   45     1.62 ms  theta_crossing_map.py(751): adjustments
+   40     1.35 ms  losses.py(1038): sample_spiral_surface_frame
+   36     1.40 ms  geom_utils.py(108): interp1d
+   35     1.84 ms  transforms.py(232): _call
+   30     1.30 ms  transforms.py(377): _inverse
+   29     1.33 ms  transforms.py(542): get_native_log_gaps
+   28     1.40 ms  sample_spiral.py(70): get_theta
+   25     1.15 ms  transforms.py(211): get_native_log_gaps
+   16     0.63 ms  sample_spiral.py(221): get_bounding_windings
+   15     0.75 ms  transforms.py(189): get_logits_by_winding
+   14     1.87 ms  transforms.py(72): _call
+   13     0.49 ms  losses.py(1586): _sample_windings_by_circumference
+   11     0.83 ms  lazy_moment_adamw.py(143): step
+   10     1.31 ms  transforms.py(88): _inverse
+    9    28.46 ms  fit_spiral_tp.py(3599): backward_family
+    7     0.36 ms  transforms.py(523): get_shared_transform_tensors
+    7     0.21 ms  gap_parameterization.py(63): lower_bounded_gap

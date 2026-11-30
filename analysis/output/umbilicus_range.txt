@@ -1,0 +1,5 @@
+other keys: {'metadata': {'z_grid_spacing': 0, 'min_score_threshold': 0.75, 'high_score_threshold': 0.75, 'total_points': 146, 'timestamp': '2026-05-24T23:50:33Z'}}
+points: 146
+x 3142 4908
+y 3295 5965
+z 563 18240

@@ -1,0 +1,98 @@
+{
+  "fit_code": 0,
+  "stop_reason": "completed",
+  "fit_duration_s": 661,
+  "metrics_lines": 51,
+  "sec_per_step_wall": 12.9608,
+  "vram_peak_mib": 794.0,
+  "first_metric": {
+    "iteration": 0,
+    "metrics": {
+      "total_loss": 21.313617706298828,
+      "nonfinite_grad_steps": 0.0,
+      "nonfinite_grad_steps/dr_per_winding_logit": 0.0,
+      "nonfinite_grad_steps/linear_logits": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.0": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.1": 0.0,
+      "nonfinite_grad_steps/gap_expander_params.logits": 0.0,
+      "umbilicus_loss": 8.054425239562988,
+      "sym_dirichlet_loss": 0.10692110657691956,
+      "min_spacing_loss": 0.0,
+      "unattached_pcl_radius_loss": 13.152271270751953,
+      "unattached_pcl_dt_loss": 0.0,
+      "flow_field_low_res_lr_scale": 1.0,
+      "flow_field_high_res_lr_scale": 0.2,
+      "run_dt_suppressed": 0.0,
+      "min_spacing_active_fraction": 0.0,
+      "min_spacing_gap_p10": 16.0,
+      "min_spacing_gap_p50": 16.0,
+      "min_spacing_gap_p90": 16.0,
+      "min_spacing_ell_gap_mean": 2.7725889682769775,
+      "min_spacing_violation_depth_mean": 0.0
+    }
+  },
+  "last_metric": {
+    "iteration": 10000,
+    "metrics": {
+      "total_loss": 93.17630004882812,
+      "nonfinite_grad_steps": 0.0,
+      "nonfinite_grad_steps/dr_per_winding_logit": 0.0,
+      "nonfinite_grad_steps/linear_logits": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.0": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.1": 0.0,
+      "nonfinite_grad_steps/gap_expander_params.logits": 0.0,
+      "umbilicus_loss": 0.004506291355937719,
+      "sym_dirichlet_loss": 2.401813507080078,
+      "min_spacing_loss": 0.0,
+      "unattached_pcl_radius_loss": 90.76998138427734,
+      "unattached_pcl_dt_loss": 0.0,
+      "flow_field_low_res_lr_scale": 1.0,
+      "flow_field_high_res_lr_scale": 0.2,
+      "run_dt_suppressed": 0.0,
+      "min_spacing_active_fraction": 0.0,
+      "min_spacing_gap_p10": 15.320093154907227,
+      "min_spacing_gap_p50": 16.175949096679688,
+      "min_spacing_gap_p90": 16.942848205566406,
+      "min_spacing_ell_gap_mean": 2.781390905380249,
+      "min_spacing_violation_depth_mean": 0.0
+    }
+  },
+  "files": {
+    "metrics.jsonl": {
+      "bytes": 44760,
+      "sha256": "aed0128fe9cced0ae8b1748b75fdc3f3bb14864a46939cafbd689d9ed9f7e128"
+    },
+    "non_liftable_patches.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "object_store_inputs.json": {
+      "bytes": 73101913,
+      "sha256": "afad245ee57ad37a8e175d662e8e37dcf842bc2f27ae66c4f92133532912e414"
+    },
+    "run.log": {
+      "bytes": 18571,
+      "sha256": "6701f0d97b2ebb75c75c5b5024c1f2e0107fb12a1e91c4a3852981ebf9bc11dc"
+    },
+    "satisfaction_metrics_fitted.json": {
+      "bytes": 728,
+      "sha256": "0d418e061ba35afb887b08452774d95564cb48e4b15a4c1d2c7edbabf29ed013"
+    },
+    "satisfied_fitted.json": {
+      "bytes": 5942469,
+      "sha256": "1facd6ff7036c9ed26a4069cd2f76e2250dbef983e6518c3831902d978bf0378"
+    },
+    "time.txt": {
+      "bytes": 966,
+      "sha256": "d7654c3dcd471967ca7969558054d8952ebaa1dd8879a6146a70c948b7c87f7e"
+    },
+    "verify_window.out": {
+      "bytes": 188,
+      "sha256": "ad14ab7509953c24adec1dbd2431e3616cfe1de5f0ad54ab18b2925fcba6534d"
+    },
+    "vram.csv": {
+      "bytes": 5209,
+      "sha256": "cc044ea37d902dfb138ab8b7780b94db390f01c2b39d63829805d7d7627f9926"
+    }
+  }
+}

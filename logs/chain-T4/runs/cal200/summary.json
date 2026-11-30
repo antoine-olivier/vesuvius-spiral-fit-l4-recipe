@@ -1,0 +1,28 @@
+{
+  "fit_code": 143,
+  "stop_reason": "no_step_20min",
+  "fit_duration_s": 1205,
+  "metrics_lines": 0,
+  "sec_per_step_wall": null,
+  "vram_peak_mib": 107.0,
+  "first_metric": null,
+  "last_metric": null,
+  "files": {
+    "run.log": {
+      "bytes": 3909,
+      "sha256": "ca44da8df18c2778631e9f3bc3877a397c426b00b4be3ab8f5fff11646fafc81"
+    },
+    "time.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "verify_window.out": {
+      "bytes": 188,
+      "sha256": "ad14ab7509953c24adec1dbd2431e3616cfe1de5f0ad54ab18b2925fcba6534d"
+    },
+    "vram.csv": {
+      "bytes": 9352,
+      "sha256": "e3cff89ea4c71267abbc397c6c600c9e6cc2697639f6fe9df9cef984bd2e2520"
+    }
+  }
+}

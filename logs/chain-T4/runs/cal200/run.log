@@ -1,0 +1,53 @@
+fit_start 2026-11-27T16:10:43Z steps=200 z=[7000,7200) tag=cal200
+/content/work/villa/spiral-fitting/.venv/lib/python3.14/site-packages/pyro/ops/stats.py:527: SyntaxWarning: "\g" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\g"? A raw string is also an option.
+  we have :math:`ES^{*}(P,Q) \ge ES^{*}(Q,Q)` with equality holding if and only if :math:`P=Q`, i.e.
+PROGRESS Checking CUDA availability — elapsed 0s
+PROGRESS Loading umbilicus — elapsed 0s
+PROGRESS Loading fiber direction samples — elapsed 0s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 0s
+PROGRESS Reading the selected inputs — head — elapsed 0s
+PROGRESS Reading the inputs at commit 2 — selection — elapsed 0s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 1m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 1m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 2m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 2m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 3m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 3m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 4m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 4m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 5m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 5m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 6m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 6m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 7m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 7m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 8m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 8m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 9m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 9m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 10m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 10m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 11m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 11m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 12m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 12m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 13m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 13m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 14m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 14m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 15m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 15m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 16m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 16m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 17m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 17m 32s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 18m 02s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 18m 33s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 19m 03s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 19m 34s
+WATCHDOG_FIT: 0 pas apres 1200s (plafond 1200s), arret
+fit_end 2026-11-27T16:30:48Z code=143 reason=no_step_20min duration_s=1205
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 20m 04s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 20m 35s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 21m 05s

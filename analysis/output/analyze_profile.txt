@@ -1,0 +1,54 @@
+window 88.4 s, metric lines [4, 16], 7985 samples (90/s), threads 46
+throughput over the window: 27.2 it/s
+main-thread CPU: 58 % of one core; whole process: 0.97 core(s)
+
+== inclusive (share of the main-thread samples) ==
+ 90.0 %  fit_spiral.py:step
+ 43.7 %  __init__.py:backward
+ 43.5 %  graph.py:_engine_run_backward
+ 43.2 %  fit_spiral.py:backward_family
+ 42.8 %  _tensor.py:backward
+ 23.9 %  transforms.py:__call__
+ 17.1 %  transforms.py:_inv_call
+ 16.9 %  transforms.py:_call
+ 16.8 %  losses.py:get_unattached_pcl_strip_losses
+ 16.8 %  transforms.py:_inverse
+ 10.2 %  losses.py:get_patch_and_umbilicus_losses
+  9.7 %  fit_spiral.py:save_checkpoint
+  9.7 %  fit_spiral.py:_save_model
+  9.7 %  fit_spiral.py:_maybe_save_headless_checkpoint
+  9.3 %  losses.py:get_symmetric_dirichlet_loss
+  6.1 %  geom_utils.py:expm_2x2
+  3.5 %  losses.py:get_min_spacing_loss
+  3.3 %  sample_spiral.py:get_theta_and_radii
+  3.2 %  serialization.py:_save
+  3.2 %  serialization.py:save
+  3.0 %  losses.py:_unwrap_sampled_tracks
+  2.9 %  theta_crossing_map.py:adjustments
+  2.6 %  fit_spiral.py:_sanitize_nonfinite_grads_
+  2.1 %  sample_spiral.py:get_theta
+  1.9 %  geom_utils.py:interp1d
+  1.9 %  serialization.py:persistent_id
+  1.9 %  transforms.py:get_native_log_gaps
+  1.6 %  losses.py:sample_spiral_surface_frame
+  1.6 %  geom_utils.py:pinned_to_device
+  1.6 %  losses.py:_draw_pool
+  1.6 %  losses.py:_choose_pcl_indices
+  1.5 %  losses.py:_pack_walks
+  1.4 %  checkpoint_io.py:_feed_tensor
+
+== leaves grouped by file (top 40 leaves only) ==
+(the top 40 leaves cover 80 % of the samples; biggest single leaf: 42.6 % graph.py:_engine_run_backward:869)
+ 43.5 %  graph.py
+  7.8 %  geom_utils.py
+  7.2 %  fit_spiral.py
+  6.6 %  transforms.py
+  2.8 %  sample_spiral.py
+  2.5 %  serialization.py
+  2.3 %  losses.py
+  1.3 %  functional.py
+  1.3 %  checkpoint_io.py
+  1.2 %  gap_triton.py
+
+GPU utilisation: see analysis/gpu_util.py (vram.csv is not aligned with the sampling window;
+its last samples cover the end of the run, including the mesh export).

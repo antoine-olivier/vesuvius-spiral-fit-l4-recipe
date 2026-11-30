@@ -1,0 +1,110 @@
+{
+  "fit_code": 0,
+  "stop_reason": "completed",
+  "fit_duration_s": 1654,
+  "metrics_lines": 51,
+  "sec_per_step_wall": 32.4314,
+  "vram_peak_mib": 1014.0,
+  "first_metric": {
+    "iteration": 0,
+    "metrics": {
+      "total_loss": 40.75542449951172,
+      "nonfinite_grad_steps": 0.0,
+      "nonfinite_grad_steps/dr_per_winding_logit": 0.0,
+      "nonfinite_grad_steps/linear_logits": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.0": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.1": 0.0,
+      "nonfinite_grad_steps/gap_expander_params.logits": 0.0,
+      "umbilicus_loss": 8.054425239562988,
+      "sym_dirichlet_loss": 0.11128807067871094,
+      "dense_normals_loss": 24.745180130004883,
+      "min_spacing_loss": 0.0,
+      "unattached_pcl_radius_loss": 7.844531059265137,
+      "unattached_pcl_dt_loss": 0.0,
+      "flow_field_low_res_lr_scale": 1.0,
+      "flow_field_high_res_lr_scale": 0.2,
+      "run_dt_suppressed": 0.0,
+      "lasagna_normal_gather_seconds": 0.000761572000101296,
+      "lasagna_normal_resident_bricks": 3357,
+      "lasagna_normal_resident_mib": 209.8125,
+      "min_spacing_active_fraction": 0.0,
+      "min_spacing_gap_p10": 16.0,
+      "min_spacing_gap_p50": 16.0,
+      "min_spacing_gap_p90": 16.0,
+      "min_spacing_ell_gap_mean": 2.7725889682769775,
+      "min_spacing_violation_depth_mean": 0.0
+    }
+  },
+  "last_metric": {
+    "iteration": 10000,
+    "metrics": {
+      "total_loss": 19.011173248291016,
+      "nonfinite_grad_steps": 0.0,
+      "nonfinite_grad_steps/dr_per_winding_logit": 0.0,
+      "nonfinite_grad_steps/linear_logits": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.0": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.1": 0.0,
+      "nonfinite_grad_steps/gap_expander_params.logits": 0.0,
+      "umbilicus_loss": 0.007369867525994778,
+      "sym_dirichlet_loss": 3.5795435905456543,
+      "dense_normals_loss": 5.624356746673584,
+      "min_spacing_loss": 0.0,
+      "unattached_pcl_radius_loss": 9.79990291595459,
+      "unattached_pcl_dt_loss": 0.0,
+      "flow_field_low_res_lr_scale": 1.0,
+      "flow_field_high_res_lr_scale": 0.2,
+      "run_dt_suppressed": 0.0,
+      "lasagna_normal_gather_seconds": 0.0003393010001673247,
+      "lasagna_normal_resident_bricks": 3357,
+      "lasagna_normal_resident_mib": 209.8125,
+      "min_spacing_active_fraction": 0.0,
+      "min_spacing_gap_p10": 15.242499351501465,
+      "min_spacing_gap_p50": 16.29852294921875,
+      "min_spacing_gap_p90": 17.388654708862305,
+      "min_spacing_ell_gap_mean": 2.7908196449279785,
+      "min_spacing_violation_depth_mean": 0.0
+    }
+  },
+  "files": {
+    "cpu.log": {
+      "bytes": 44991,
+      "sha256": "e640ae75ba919e393e6655e9a840e35ab8f0ae412d910562a5683f3137595c47"
+    },
+    "metrics.jsonl": {
+      "bytes": 53859,
+      "sha256": "c8d9cd4aaa30639660078a04edfcae8db140a86f8943f9c53eb5b05da7f5dace"
+    },
+    "non_liftable_patches.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "object_store_inputs.json": {
+      "bytes": 73102134,
+      "sha256": "ea9d3464156ac2ef6a94f06d3431b38f0d79ceca6e86d4cfea4dc9c3addacb2e"
+    },
+    "overrides.txt": {
+      "bytes": 546,
+      "sha256": "50c8ffb64f1dcac3537984422e8ed293cbe9a63707cffe76c6059033ea6768f7"
+    },
+    "run.log": {
+      "bytes": 25521,
+      "sha256": "4f6cf031e5c7a92bd552de94b2f840417aadff609f8bc05dd509293938e77cca"
+    },
+    "satisfaction_metrics_fitted.json": {
+      "bytes": 727,
+      "sha256": "dd747498bff77cd5f2fd766119464b75165b440c3c89428f4740a1430581eba8"
+    },
+    "satisfied_fitted.json": {
+      "bytes": 5939660,
+      "sha256": "a93150fbbfc7b61ecc0f9bf4f8c69a5e953c701202435b572e32796353f3b8bd"
+    },
+    "time.txt": {
+      "bytes": 967,
+      "sha256": "327a0234a096653b6c38c535df2aca038a190d57ed2a388f41de125dbc0c3f98"
+    },
+    "vram.csv": {
+      "bytes": 12955,
+      "sha256": "400b6886d64340632b9ec387e2eee73152a95cc61ab6f80d5d67f8381625c656"
+    }
+  }
+}

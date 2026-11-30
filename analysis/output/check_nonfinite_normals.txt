@@ -1,0 +1,9 @@
+s1_fp64_nonorm: lines=51 max nonfinite_grad_steps=0.0 all_zero=True; dense_normals not logged
+s1_fp32_nonorm: lines=51 max nonfinite_grad_steps=0.0 all_zero=True; dense_normals not logged
+s1_fp64_norm: lines=51 max nonfinite_grad_steps=0.0 all_zero=True; dense_normals first(it 0)=25.27 last(it 10000)=5.91
+s1_fp32_norm: lines=51 max nonfinite_grad_steps=0.0 all_zero=True; dense_normals first(it 0)=25.27 last(it 10000)=5.91
+s2_fp64_norm: lines=51 max nonfinite_grad_steps=0.0 all_zero=True; dense_normals first(it 0)=24.75 last(it 10000)=5.62
+s2_fp32_norm: lines=51 max nonfinite_grad_steps=0.0 all_zero=True; dense_normals first(it 0)=24.75 last(it 10000)=5.95
+s3_fp64_norm: lines=51 max nonfinite_grad_steps=0.0 all_zero=True; dense_normals first(it 0)=25.50 last(it 10000)=6.35
+s3_fp32_norm: lines=51 max nonfinite_grad_steps=0.0 all_zero=True; dense_normals first(it 0)=25.50 last(it 10000)=6.28
+runs with zero non-finite gradient steps on every logged line: 8 of 8

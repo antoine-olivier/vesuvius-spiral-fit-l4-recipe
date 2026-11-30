@@ -1,0 +1,2107 @@
+=== SEEDS START 2026-11-28T21:30:12Z spec=[2:64 2:32 3:64 3:32] steps=10001 deadline_epoch=1795910385 ===
+=== CHAIN START 2026-11-28T21:30:12Z STEPS=1 Z=[7000,7200) TAG=recipe JOBS=12 ===
+name, memory.total [MiB], memory.used [MiB], driver_version
+NVIDIA L4, 23034 MiB, 0 MiB, 580.82.07
+               total        used        free      shared  buff/cache   available
+Mem:            52Gi       1.6Gi        48Gi       2.4Mi       3.2Gi        51Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         236G   83M  236G   1% /
+=== STAGE deps START 2026-11-28T21:30:12Z ===
+Get:1 https://cli.github.com/packages stable InRelease [3,917 B]
+Get:2 https://cloud.r-project.org/bin/linux/ubuntu noble-cran40/ InRelease [3,631 B]
+Get:3 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  InRelease [1,578 B]
+Get:4 https://cli.github.com/packages stable/main amd64 Packages [355 B]
+Get:5 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  Packages [2,142 kB]
+Get:6 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Get:7 https://cloud.r-project.org/bin/linux/ubuntu noble-cran40/ Packages [82.9 kB]
+Get:8 https://r2u.stat.illinois.edu/ubuntu noble InRelease [9,161 B]
+Hit:9 http://archive.ubuntu.com/ubuntu noble InRelease
+Get:10 https://r2u.stat.illinois.edu/ubuntu noble/main amd64 Packages [3,169 kB]
+Get:11 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+Get:12 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2,277 kB]
+Get:13 https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu noble InRelease [17.8 kB]
+Get:14 https://r2u.stat.illinois.edu/ubuntu noble/main all Packages [10.7 MB]
+Hit:15 https://ppa.launchpadcontent.net/graphics-drivers/ppa/ubuntu noble InRelease
+Get:16 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [55.6 kB]
+Get:17 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1,563 kB]
+Get:18 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1,514 kB]
+Get:19 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+Get:20 https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu noble/main amd64 Packages [60.9 kB]
+Get:21 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [61.7 kB]
+Get:22 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1,843 kB]
+Get:23 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2,403 kB]
+Get:24 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2,184 kB]
+Fetched 28.4 MB in 3s (11.2 MB/s)
+Reading package lists...
+W: Skipping acquire of configured file 'main/source/Sources' as repository 'https://r2u.stat.illinois.edu/ubuntu noble InRelease' does not seem to provide it (sources.list entry misspelt?)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+software-properties-common is already the newest version (0.99.49.4).
+0 upgraded, 0 newly installed, 0 to remove and 156 not upgraded.
+Hit:1 https://cli.github.com/packages stable InRelease
+Hit:2 https://cloud.r-project.org/bin/linux/ubuntu noble-cran40/ InRelease
+Hit:3 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  InRelease
+Hit:4 http://security.ubuntu.com/ubuntu noble-security InRelease
+Hit:5 http://archive.ubuntu.com/ubuntu noble InRelease
+Hit:6 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+Hit:7 https://r2u.stat.illinois.edu/ubuntu noble InRelease
+Hit:8 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+Hit:9 https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu noble InRelease
+Hit:10 https://ppa.launchpadcontent.net/graphics-drivers/ppa/ubuntu noble InRelease
+Reading package lists...
+W: Skipping acquire of configured file 'main/source/Sources' as repository 'https://r2u.stat.illinois.edu/ubuntu noble InRelease' does not seem to provide it (sources.list entry misspelt?)
+Adding component(s) 'universe' to all repositories.
+Hit:1 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64  InRelease
+Hit:2 https://cli.github.com/packages stable InRelease
+Hit:3 https://cloud.r-project.org/bin/linux/ubuntu noble-cran40/ InRelease
+Hit:4 http://security.ubuntu.com/ubuntu noble-security InRelease
+Hit:5 https://r2u.stat.illinois.edu/ubuntu noble InRelease
+Hit:6 http://archive.ubuntu.com/ubuntu noble InRelease
+Hit:7 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+Hit:8 https://ppa.launchpadcontent.net/deadsnakes/ppa/ubuntu noble InRelease
+Hit:9 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+Hit:10 https://ppa.launchpadcontent.net/graphics-drivers/ppa/ubuntu noble InRelease
+Reading package lists...
+W: Skipping acquire of configured file 'main/source/Sources' as repository 'https://r2u.stat.illinois.edu/ubuntu noble InRelease' does not seem to provide it (sources.list entry misspelt?)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+build-essential is already the newest version (12.10ubuntu1).
+cmake is already the newest version (3.28.3-1build7).
+gfortran is already the newest version (4:13.2.0-7ubuntu1).
+git is already the newest version (1:2.43.0-1ubuntu7.4).
+libblosc-dev is already the newest version (1.21.5+ds-1build1).
+libblosc-dev set to manually installed.
+libzstd-dev is already the newest version (1.5.5+dfsg2-2build1.1).
+libzstd-dev set to manually installed.
+libcurl4-openssl-dev is already the newest version (8.5.0-2ubuntu10.16).
+libssl-dev is already the newest version (3.0.13-0ubuntu3.16).
+liblz4-dev is already the newest version (1.9.4-1build1.1).
+liblz4-dev set to manually installed.
+libpng-dev is already the newest version (1.6.43-5ubuntu0.7).
+libjpeg-dev is already the newest version (8c-2ubuntu11).
+libjpeg-dev set to manually installed.
+libopenblas-dev is already the newest version (0.3.26+ds-1ubuntu0.1).
+liblapack-dev is already the newest version (3.12.0-3build1.1).
+libhwloc-dev is already the newest version (2.10.0-1build1).
+libhwloc-dev set to manually installed.
+python3 is already the newest version (3.12.3-0ubuntu2.1).
+python3 set to manually installed.
+The following additional packages will be installed:
+  libamd3 libavahi-common-dev libavcodec-dev libavformat-dev libavutil-dev
+  libb2-1 libblas-dev libblosc2-2t64 libboost-program-options1.83-dev
+  libboost-program-options1.83.0 libbtf2 libcamd3 libccolamd3 libceres4t64
+  libcharls2 libcholmod5 libcolamd3 libcxsparse4 libdbus-1-dev libdc1394-dev
+  libdouble-conversion3 libeigen3-dev libevdev2 libexif-dev libexif12
+  libgdcm-dev libgdcm3.0t64 libgflags-dev libgflags2.2 libgl-dev libgl2ps1.4
+  libglew2.2 libglx-dev libgoogle-glog-dev libgoogle-glog0v6t64
+  libgphoto2-6t64 libgphoto2-dev libgphoto2-port12t64
+  libgstreamer-plugins-base1.0-0 libgudev-1.0-0 libimath-3-1-29t64
+  libimath-dev libinput-bin libinput10 libklu2 liblapacke libldl3 libllvm18
+  libmd4c0 libminizip-dev libminizip1t64 libmtdev1t64 libomp-18-dev libomp5-18
+  libopencv-calib3d-dev libopencv-calib3d406t64 libopencv-contrib406t64
+  libopencv-core-dev libopencv-core406t64 libopencv-dnn-dev
+  libopencv-dnn406t64 libopencv-features2d-dev libopencv-features2d406t64
+  libopencv-flann-dev libopencv-flann406t64 libopencv-highgui-dev
+  libopencv-highgui406t64 libopencv-imgcodecs-dev libopencv-imgcodecs406t64
+  libopencv-imgproc-dev libopencv-imgproc406t64 libopencv-ml-dev
+  libopencv-ml406t64 libopencv-objdetect-dev libopencv-objdetect406t64
+  libopencv-photo-dev libopencv-photo406t64 libopencv-shape-dev
+  libopencv-shape406t64 libopencv-stitching-dev libopencv-stitching406t64
+  libopencv-superres-dev libopencv-superres406t64 libopencv-video-dev
+  libopencv-video406t64 libopencv-videoio-dev libopencv-videoio406t64
+  libopencv-videostab-dev libopencv-videostab406t64 libopencv-viz-dev
+  libopencv-viz406t64 libopenexr-3-1-30 libopenexr-dev libopengl-dev
+  liborc-0.4-0t64 libparu0 libproxy1v5 libqt5core5t64 libqt5dbus5t64
+  libqt5gui5t64 libqt5network5t64 libqt5opengl5t64 libqt5test5t64
+  libqt5widgets5t64 libqt6concurrent6t64 libqt6core6t64 libqt6dbus6t64
+  libqt6gui6t64 libqt6network6t64 libqt6opengl6t64 libqt6openglwidgets6t64
+  libqt6printsupport6t64 libqt6sql6t64 libqt6test6t64 libqt6widgets6t64
+  libqt6xml6t64 libraw1394-dev librbio4 libsocket++1 libspex2 libspqr4
+  libsqlite3-0 libsuitesparse-mongoose3 libsuitesparseconfig7
+  libswresample-dev libswscale-dev libtbb-dev libtbb12 libtbbbind-2-5
+  libtbbmalloc2 libtiff6 libtiffxx6 libtmglib-dev libtmglib3 libts0t64
+  libumfpack6 libunwind-dev libvtk9.1t64 libvulkan-dev libwacom-common
+  libwacom9 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-render-util0
+  libxcb-util1 libxcb-xinerama0 libxcb-xinput0 libxcb-xkb1 libxkbcommon-x11-0
+  qmake6 qmake6-bin qt6-base-dev-tools qt6-qpa-plugins zlib1g
+Suggested packages:
+  liblapack-doc libeigen3-doc libmpfrc++-dev glew-utils gphoto2
+  libvisual-0.4-plugins libomp-18-doc opencv-doc qgnomeplatform-qt5
+  qt5-image-formats-plugins libraw1394-doc sqlite3-doc libtbb-doc vtk9-doc
+  vtk9-examples libwacom-bin
+Recommended packages:
+  libexif-doc libgphoto2-l10n gstreamer1.0-plugins-base opencv-data
+  libopencv-java qttranslations5-l10n libqt5svg5 qt5-gtk-platformtheme
+  qtwayland5 qt6-translations-l10n qt6-gtk-platformtheme qt6-wayland
+  libqt6sql6-sqlite | libqt6sql6-mysql | libqt6sql6-odbc | libqt6sql6-psql
+  | libqt6sql6-ibase libraw1394-tools libgraphblas-dev
+The following packages will be REMOVED:
+  libatlas-base-dev libatlas3-base
+The following NEW packages will be installed:
+  libamd3 libavahi-client-dev libavahi-common-dev libavcodec-dev
+  libavformat-dev libavutil-dev libb2-1 libblas-dev libblosc2-2t64
+  libblosc2-dev libboost-program-options-dev libboost-program-options1.83-dev
+  libboost-program-options1.83.0 libbtf2 libcamd3 libccolamd3 libceres-dev
+  libceres4t64 libcharls2 libcholmod5 libcolamd3 libconcurrentqueue-dev
+  libcxsparse4 libdbus-1-dev libdc1394-dev libdouble-conversion3 libeigen3-dev
+  libevdev2 libexif-dev libexif12 libgdcm-dev libgdcm3.0t64 libgflags-dev
+  libgflags2.2 libgl-dev libgl2ps1.4 libglew2.2 libglx-dev libgoogle-glog-dev
+  libgoogle-glog0v6t64 libgphoto2-6t64 libgphoto2-dev libgphoto2-port12t64
+  libgstreamer-plugins-base1.0-0 libgudev-1.0-0 libimath-3-1-29t64
+  libimath-dev libinput-bin libinput10 libklu2 liblapacke liblapacke-dev
+  libldl3 libllvm18 libmd4c0 libmtdev1t64 libomp-18-dev libomp-dev libomp5-18
+  libopencv-calib3d-dev libopencv-calib3d406t64 libopencv-contrib-dev
+  libopencv-contrib406t64 libopencv-core-dev libopencv-core406t64
+  libopencv-dev libopencv-dnn-dev libopencv-dnn406t64 libopencv-features2d-dev
+  libopencv-features2d406t64 libopencv-flann-dev libopencv-flann406t64
+  libopencv-highgui-dev libopencv-highgui406t64 libopencv-imgcodecs-dev
+  libopencv-imgcodecs406t64 libopencv-imgproc-dev libopencv-imgproc406t64
+  libopencv-ml-dev libopencv-ml406t64 libopencv-objdetect-dev
+  libopencv-objdetect406t64 libopencv-photo-dev libopencv-photo406t64
+  libopencv-shape-dev libopencv-shape406t64 libopencv-stitching-dev
+  libopencv-stitching406t64 libopencv-superres-dev libopencv-superres406t64
+  libopencv-video-dev libopencv-video406t64 libopencv-videoio-dev
+  libopencv-videoio406t64 libopencv-videostab-dev libopencv-videostab406t64
+  libopencv-viz-dev libopencv-viz406t64 libopenexr-3-1-30 libopenexr-dev
+  libopengl-dev liborc-0.4-0t64 libparu0 libproxy1v5 libqt5core5t64
+  libqt5dbus5t64 libqt5gui5t64 libqt5network5t64 libqt5opengl5t64
+  libqt5test5t64 libqt5widgets5t64 libqt6concurrent6t64 libqt6core6t64
+  libqt6dbus6t64 libqt6gui6t64 libqt6network6t64 libqt6opengl6t64
+  libqt6openglwidgets6t64 libqt6printsupport6t64 libqt6sql6t64 libqt6test6t64
+  libqt6widgets6t64 libqt6xml6t64 libraw1394-dev librbio4 libscotch-dev
+  libscotchmetis-dev libsocket++1 libspex2 libspqr4 libsuitesparse-dev
+  libsuitesparse-mongoose3 libsuitesparseconfig7 libswresample-dev
+  libswscale-dev libtbb-dev libtbb12 libtbbbind-2-5 libtbbmalloc2
+  libtmglib-dev libtmglib3 libts0t64 libumfpack6 libunwind-dev libvtk9.1t64
+  libvulkan-dev libwacom-common libwacom9 libxcb-icccm4 libxcb-image0
+  libxcb-keysyms1 libxcb-render-util0 libxcb-util1 libxcb-xinerama0
+  libxcb-xinput0 libxcb-xkb1 libxkbcommon-x11-0 ninja-build nlohmann-json3-dev
+  pkg-config qmake6 qmake6-bin qt6-base-dev qt6-base-dev-tools qt6-qpa-plugins
+The following packages will be upgraded:
+  ca-certificates libminizip-dev libminizip1t64 libsqlite3-0 libsqlite3-dev
+  libtiff-dev libtiff6 libtiffxx6 zlib1g zlib1g-dev
+10 upgraded, 165 newly installed, 2 to remove and 146 not upgraded.
+Need to get 133 MB of archives.
+After this operation, 628 MB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libblas-dev amd64 3.12.0-3build1.1 [170 kB]
+Get:2 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 zlib1g-dev amd64 1:1.3.dfsg-3.1ubuntu2.3 [894 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 zlib1g amd64 1:1.3.dfsg-3.1ubuntu2.3 [63.2 kB]
+Get:4 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 ca-certificates all 20260816ubuntu0.24.04.2 [140 kB]
+Get:5 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libsqlite3-dev amd64 3.45.1-1ubuntu2.11 [911 kB]
+Get:6 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libsqlite3-0 amd64 3.45.1-1ubuntu2.11 [702 kB]
+Get:7 http://archive.ubuntu.com/ubuntu noble/main amd64 libevdev2 amd64 1.13.1+dfsg-1build1 [37.8 kB]
+Get:8 http://archive.ubuntu.com/ubuntu noble/main amd64 libsuitesparseconfig7 amd64 1:7.6.1+dfsg-1build1 [12.9 kB]
+Get:9 http://archive.ubuntu.com/ubuntu noble/universe amd64 libamd3 amd64 1:7.6.1+dfsg-1build1 [27.2 kB]
+Get:10 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libavahi-common-dev amd64 0.8-13ubuntu6.2 [39.7 kB]
+Get:11 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libdbus-1-dev amd64 1.14.10-4ubuntu4.1 [190 kB]
+Get:12 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libavahi-client-dev amd64 0.8-13ubuntu6.2 [36.5 kB]
+Get:13 http://archive.ubuntu.com/ubuntu noble/universe amd64 libavutil-dev amd64 7:6.1.1-3ubuntu5 [547 kB]
+Get:14 http://archive.ubuntu.com/ubuntu noble/universe amd64 libswresample-dev amd64 7:6.1.1-3ubuntu5 [79.7 kB]
+Get:15 http://archive.ubuntu.com/ubuntu noble/universe amd64 libavcodec-dev amd64 7:6.1.1-3ubuntu5 [6,504 kB]
+Get:16 http://archive.ubuntu.com/ubuntu noble/universe amd64 libavformat-dev amd64 7:6.1.1-3ubuntu5 [1,398 kB]
+Get:17 http://archive.ubuntu.com/ubuntu noble/universe amd64 libb2-1 amd64 0.98.1-1.1build1 [45.0 kB]
+Get:18 http://archive.ubuntu.com/ubuntu noble/universe amd64 libblosc2-2t64 amd64 2.13.1+ds-1.1ubuntu2 [165 kB]
+Get:19 http://archive.ubuntu.com/ubuntu noble/universe amd64 libblosc2-dev amd64 2.13.1+ds-1.1ubuntu2 [266 kB]
+Get:20 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-program-options1.83.0 amd64 1.83.0-2.1ubuntu3.2 [321 kB]
+Get:21 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-program-options1.83-dev amd64 1.83.0-2.1ubuntu3.2 [388 kB]
+Get:22 http://archive.ubuntu.com/ubuntu noble/main amd64 libboost-program-options-dev amd64 1.83.0.1ubuntu2 [4,086 B]
+Get:23 http://archive.ubuntu.com/ubuntu noble/universe amd64 libbtf2 amd64 1:7.6.1+dfsg-1build1 [13.6 kB]
+Get:24 http://archive.ubuntu.com/ubuntu noble/universe amd64 libcamd3 amd64 1:7.6.1+dfsg-1build1 [23.8 kB]
+Get:25 http://archive.ubuntu.com/ubuntu noble/universe amd64 libccolamd3 amd64 1:7.6.1+dfsg-1build1 [25.9 kB]
+Get:26 http://archive.ubuntu.com/ubuntu noble/main amd64 libcolamd3 amd64 1:7.6.1+dfsg-1build1 [19.4 kB]
+Get:27 http://archive.ubuntu.com/ubuntu noble/universe amd64 libcholmod5 amd64 1:7.6.1+dfsg-1build1 [667 kB]
+Get:28 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgflags2.2 amd64 2.2.2-2build1 [74.5 kB]
+Get:29 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgoogle-glog0v6t64 amd64 0.6.0-2.1build1 [62.9 kB]
+Get:30 http://archive.ubuntu.com/ubuntu noble/universe amd64 libspqr4 amd64 1:7.6.1+dfsg-1build1 [135 kB]
+Get:31 http://archive.ubuntu.com/ubuntu noble/universe amd64 libceres4t64 amd64 2.2.0+dfsg-4.1ubuntu2 [1,074 kB]
+Get:32 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgflags-dev amd64 2.2.2-2build1 [109 kB]
+Get:33 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libunwind-dev amd64 1.6.2-3build1.1 [1,906 kB]
+Get:34 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgoogle-glog-dev amd64 0.6.0-2.1build1 [107 kB]
+Get:35 http://archive.ubuntu.com/ubuntu noble/main amd64 pkg-config amd64 1.8.1-2build1 [7,264 B]
+Get:36 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libeigen3-dev all 3.4.0-4build0.1 [1,057 kB]
+Get:37 http://archive.ubuntu.com/ubuntu noble/universe amd64 libcxsparse4 amd64 1:7.6.1+dfsg-1build1 [75.1 kB]
+Get:38 http://archive.ubuntu.com/ubuntu noble/universe amd64 libklu2 amd64 1:7.6.1+dfsg-1build1 [79.0 kB]
+Get:39 http://archive.ubuntu.com/ubuntu noble/universe amd64 libldl3 amd64 1:7.6.1+dfsg-1build1 [13.3 kB]
+Get:40 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsuitesparse-mongoose3 amd64 1:7.6.1+dfsg-1build1 [33.5 kB]
+Get:41 http://archive.ubuntu.com/ubuntu noble/universe amd64 libumfpack6 amd64 1:7.6.1+dfsg-1build1 [268 kB]
+Get:42 http://archive.ubuntu.com/ubuntu noble/universe amd64 librbio4 amd64 1:7.6.1+dfsg-1build1 [26.5 kB]
+Get:43 http://archive.ubuntu.com/ubuntu noble/universe amd64 libspex2 amd64 1:7.6.1+dfsg-1build1 [35.0 kB]
+Get:44 http://archive.ubuntu.com/ubuntu noble/universe amd64 libparu0 amd64 1:7.6.1+dfsg-1build1 [50.0 kB]
+Get:45 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsuitesparse-dev amd64 1:7.6.1+dfsg-1build1 [1,535 kB]
+Get:46 http://archive.ubuntu.com/ubuntu noble/universe amd64 libceres-dev amd64 2.2.0+dfsg-4.1ubuntu2 [1,703 kB]
+Get:47 http://archive.ubuntu.com/ubuntu noble/universe amd64 libcharls2 amd64 2.4.2-2build2 [90.4 kB]
+Get:48 http://archive.ubuntu.com/ubuntu noble/universe amd64 libconcurrentqueue-dev amd64 1.0.4+ds-1 [61.1 kB]
+Get:49 http://archive.ubuntu.com/ubuntu noble/main amd64 libraw1394-dev amd64 2.1.2-2build3 [38.3 kB]
+Get:50 http://archive.ubuntu.com/ubuntu noble/universe amd64 libdc1394-dev amd64 2.2.6-4build1 [119 kB]
+Get:51 http://archive.ubuntu.com/ubuntu noble/universe amd64 libdouble-conversion3 amd64 3.3.0-1build1 [40.3 kB]
+Get:52 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libexif12 amd64 0.6.24-1ubuntu0.24.04.1 [88.3 kB]
+Get:53 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libexif-dev amd64 0.6.24-1ubuntu0.24.04.1 [110 kB]
+Get:54 http://archive.ubuntu.com/ubuntu noble/universe amd64 libsocket++1 amd64 1.12.13+git20131030.5d039ba-1build1 [83.1 kB]
+Get:55 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgdcm3.0t64 amd64 3.0.22-2.1ubuntu1 [2,160 kB]
+Get:56 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgdcm-dev amd64 3.0.22-2.1ubuntu1 [268 kB]
+Get:57 http://archive.ubuntu.com/ubuntu noble/main amd64 libglx-dev amd64 1.7.0-1build1 [14.2 kB]
+Get:58 http://archive.ubuntu.com/ubuntu noble/main amd64 libgl-dev amd64 1.7.0-1build1 [102 kB]
+Get:59 http://archive.ubuntu.com/ubuntu noble/universe amd64 libgl2ps1.4 amd64 1.4.2+dfsg1-2build1 [41.9 kB]
+Get:60 http://archive.ubuntu.com/ubuntu noble/universe amd64 libglew2.2 amd64 2.2.0-4build1 [187 kB]
+Get:61 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgphoto2-port12t64 amd64 2.5.31-2.1ubuntu1.2 [59.3 kB]
+Get:62 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgphoto2-6t64 amd64 2.5.31-2.1ubuntu1.2 [735 kB]
+Get:63 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgphoto2-dev amd64 2.5.31-2.1ubuntu1.2 [33.2 kB]
+Get:64 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 liborc-0.4-0t64 amd64 1:0.4.38-1ubuntu0.1 [207 kB]
+Get:65 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgstreamer-plugins-base1.0-0 amd64 1.24.2-1ubuntu0.7 [863 kB]
+Get:66 http://archive.ubuntu.com/ubuntu noble/main amd64 libgudev-1.0-0 amd64 1:238-5ubuntu1 [15.9 kB]
+Get:67 http://archive.ubuntu.com/ubuntu noble/universe amd64 libimath-3-1-29t64 amd64 3.1.9-3.1ubuntu2 [72.2 kB]
+Get:68 http://archive.ubuntu.com/ubuntu noble/universe amd64 libimath-dev amd64 3.1.9-3.1ubuntu2 [115 kB]
+Get:69 http://archive.ubuntu.com/ubuntu noble/main amd64 libwacom-common all 2.10.0-2 [63.4 kB]
+Get:70 http://archive.ubuntu.com/ubuntu noble/main amd64 libwacom9 amd64 2.10.0-2 [23.9 kB]
+Get:71 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libinput-bin amd64 1.25.0-1ubuntu3.7 [23.6 kB]
+Get:72 http://archive.ubuntu.com/ubuntu noble/main amd64 libmtdev1t64 amd64 1.1.6-1.1build1 [14.4 kB]
+Get:73 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libinput10 amd64 1.25.0-1ubuntu3.7 [133 kB]
+Get:74 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libtmglib3 amd64 3.12.0-3build1.1 [141 kB]
+Get:75 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 liblapacke amd64 3.12.0-3build1.1 [412 kB]
+Get:76 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libtmglib-dev amd64 3.12.0-3build1.1 [140 kB]
+Get:77 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 liblapacke-dev amd64 3.12.0-3build1.1 [344 kB]
+Get:78 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libllvm18 amd64 1:18.1.3-1ubuntu1 [27.5 MB]
+Get:79 http://archive.ubuntu.com/ubuntu noble/universe amd64 libmd4c0 amd64 0.4.8-1build1 [42.3 kB]
+Get:80 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libminizip-dev amd64 1:1.3.dfsg-3.1ubuntu2.3 [30.1 kB]
+Get:81 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libminizip1t64 amd64 1:1.3.dfsg-3.1ubuntu2.3 [22.2 kB]
+Get:82 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libomp5-18 amd64 1:18.1.3-1ubuntu1 [608 kB]
+Get:83 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libomp-18-dev amd64 1:18.1.3-1ubuntu1 [968 kB]
+Get:84 http://archive.ubuntu.com/ubuntu noble/universe amd64 libtbbmalloc2 amd64 2021.11.0-2ubuntu2 [60.5 kB]
+Get:85 http://archive.ubuntu.com/ubuntu noble/universe amd64 libtbbbind-2-5 amd64 2021.11.0-2ubuntu2 [16.4 kB]
+Get:86 http://archive.ubuntu.com/ubuntu noble/universe amd64 libtbb12 amd64 2021.11.0-2ubuntu2 [106 kB]
+Get:87 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-core406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [1,202 kB]
+Get:88 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-flann406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [134 kB]
+Get:89 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-imgproc406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [1,460 kB]
+Get:90 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-features2d406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [273 kB]
+Get:91 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-calib3d406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [698 kB]
+Get:92 http://archive.ubuntu.com/ubuntu noble/universe amd64 libtbb-dev amd64 2021.11.0-2ubuntu2 [253 kB]
+Get:93 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-core-dev amd64 4.6.0+dfsg-13.1ubuntu1 [2,017 kB]
+Get:94 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-flann-dev amd64 4.6.0+dfsg-13.1ubuntu1 [207 kB]
+Get:95 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopenexr-3-1-30 amd64 3.1.5-5.1build3 [1,004 kB]
+Get:96 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libtiff-dev amd64 4.5.1+git230720-4ubuntu2.6 [338 kB]
+Get:97 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libtiffxx6 amd64 4.5.1+git230720-4ubuntu2.6 [5,648 B]
+Get:98 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libtiff6 amd64 4.5.1+git230720-4ubuntu2.6 [200 kB]
+Get:99 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-imgcodecs406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [128 kB]
+Get:100 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5core5t64 amd64 5.15.13+dfsg-1ubuntu1 [2,011 kB]
+Get:101 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5dbus5t64 amd64 5.15.13+dfsg-1ubuntu1 [220 kB]
+Get:102 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5network5t64 amd64 5.15.13+dfsg-1ubuntu1 [723 kB]
+Get:103 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-icccm4 amd64 0.4.1-1.1build3 [10.8 kB]
+Get:104 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-util1 amd64 0.4.0-1build3 [10.7 kB]
+Get:105 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-image0 amd64 0.4.0-2build1 [10.8 kB]
+Get:106 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-keysyms1 amd64 0.4.0-1build4 [7,956 B]
+Get:107 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-render-util0 amd64 0.3.9-1build4 [9,608 B]
+Get:108 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-xinerama0 amd64 1.15-1ubuntu2 [5,410 B]
+Get:109 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-xinput0 amd64 1.15-1ubuntu2 [33.2 kB]
+Get:110 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb-xkb1 amd64 1.15-1ubuntu2 [32.3 kB]
+Get:111 http://archive.ubuntu.com/ubuntu noble/main amd64 libxkbcommon-x11-0 amd64 1.6.0-1build1 [14.5 kB]
+Get:112 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5gui5t64 amd64 5.15.13+dfsg-1ubuntu1 [3,748 kB]
+Get:113 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5widgets5t64 amd64 5.15.13+dfsg-1ubuntu1 [2,561 kB]
+Get:114 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5opengl5t64 amd64 5.15.13+dfsg-1ubuntu1 [150 kB]
+Get:115 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt5test5t64 amd64 5.15.13+dfsg-1ubuntu1 [148 kB]
+Get:116 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-highgui406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [118 kB]
+Get:117 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-imgproc-dev amd64 4.6.0+dfsg-13.1ubuntu1 [1,905 kB]
+Get:118 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-imgcodecs-dev amd64 4.6.0+dfsg-13.1ubuntu1 [203 kB]
+Get:119 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-videoio406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [199 kB]
+Get:120 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-videoio-dev amd64 4.6.0+dfsg-13.1ubuntu1 [321 kB]
+Get:121 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopenexr-dev amd64 3.1.5-5.1build3 [106 kB]
+Get:122 http://archive.ubuntu.com/ubuntu noble/universe amd64 libswscale-dev amd64 7:6.1.1-3ubuntu5 [224 kB]
+Get:123 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-highgui-dev amd64 4.6.0+dfsg-13.1ubuntu1 [176 kB]
+Get:124 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-ml406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [208 kB]
+Get:125 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-ml-dev amd64 4.6.0+dfsg-13.1ubuntu1 [297 kB]
+Get:126 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-features2d-dev amd64 4.6.0+dfsg-13.1ubuntu1 [372 kB]
+Get:127 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-calib3d-dev amd64 4.6.0+dfsg-13.1ubuntu1 [1,046 kB]
+Get:128 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-dnn406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [1,142 kB]
+Get:129 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-objdetect406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [220 kB]
+Get:130 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-video406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [179 kB]
+Get:131 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-contrib406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [3,968 kB]
+Get:132 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-dnn-dev amd64 4.6.0+dfsg-13.1ubuntu1 [1,825 kB]
+Get:133 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-objdetect-dev amd64 4.6.0+dfsg-13.1ubuntu1 [275 kB]
+Get:134 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-photo406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [200 kB]
+Get:135 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-photo-dev amd64 4.6.0+dfsg-13.1ubuntu1 [230 kB]
+Get:136 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-shape406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [51.6 kB]
+Get:137 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-video-dev amd64 4.6.0+dfsg-13.1ubuntu1 [253 kB]
+Get:138 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-shape-dev amd64 4.6.0+dfsg-13.1ubuntu1 [72.1 kB]
+Get:139 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-stitching406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [195 kB]
+Get:140 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-stitching-dev amd64 4.6.0+dfsg-13.1ubuntu1 [264 kB]
+Get:141 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-superres406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [46.1 kB]
+Get:142 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-superres-dev amd64 4.6.0+dfsg-13.1ubuntu1 [61.2 kB]
+Get:143 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-videostab406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [76.8 kB]
+Get:144 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-videostab-dev amd64 4.6.0+dfsg-13.1ubuntu1 [109 kB]
+Get:145 http://archive.ubuntu.com/ubuntu noble/universe amd64 libvtk9.1t64 amd64 9.1.0+really9.1.0+dfsg2-7.1build3 [20.3 MB]
+Get:146 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-viz406t64 amd64 4.6.0+dfsg-13.1ubuntu1 [108 kB]
+Get:147 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-viz-dev amd64 4.6.0+dfsg-13.1ubuntu1 [186 kB]
+Get:148 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-contrib-dev amd64 4.6.0+dfsg-13.1ubuntu1 [5,552 kB]
+Get:149 http://archive.ubuntu.com/ubuntu noble/universe amd64 libopencv-dev amd64 4.6.0+dfsg-13.1ubuntu1 [84.2 kB]
+Get:150 http://archive.ubuntu.com/ubuntu noble/main amd64 libopengl-dev amd64 1.7.0-1build1 [3,454 B]
+Get:151 http://archive.ubuntu.com/ubuntu noble/main amd64 libproxy1v5 amd64 0.5.4-4build1 [26.5 kB]
+Get:152 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt6core6t64 amd64 6.4.2+dfsg-21.1build5 [1,789 kB]
+Get:153 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt6concurrent6t64 amd64 6.4.2+dfsg-21.1build5 [33.4 kB]
+Get:154 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt6dbus6t64 amd64 6.4.2+dfsg-21.1build5 [267 kB]
+Get:155 http://archive.ubuntu.com/ubuntu noble/universe amd64 libts0t64 amd64 1.22-1.1build1 [63.8 kB]
+Get:156 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt6gui6t64 amd64 6.4.2+dfsg-21.1build5 [3,119 kB]
+Get:157 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt6network6t64 amd64 6.4.2+dfsg-21.1build5 [740 kB]
+Get:158 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt6opengl6t64 amd64 6.4.2+dfsg-21.1build5 [420 kB]
+Get:159 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt6widgets6t64 amd64 6.4.2+dfsg-21.1build5 [2,648 kB]
+Get:160 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt6openglwidgets6t64 amd64 6.4.2+dfsg-21.1build5 [40.4 kB]
+Get:161 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt6printsupport6t64 amd64 6.4.2+dfsg-21.1build5 [222 kB]
+Get:162 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt6sql6t64 amd64 6.4.2+dfsg-21.1build5 [141 kB]
+Get:163 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt6test6t64 amd64 6.4.2+dfsg-21.1build5 [167 kB]
+Get:164 http://archive.ubuntu.com/ubuntu noble/universe amd64 libqt6xml6t64 amd64 6.4.2+dfsg-21.1build5 [75.9 kB]
+Get:165 http://archive.ubuntu.com/ubuntu noble/main amd64 libvulkan-dev amd64 1.3.275.0-1build1 [1,239 kB]
+Get:166 http://archive.ubuntu.com/ubuntu noble/universe amd64 ninja-build amd64 1.11.1-2 [129 kB]
+Get:167 http://archive.ubuntu.com/ubuntu noble/universe amd64 nlohmann-json3-dev all 3.11.3-1 [190 kB]
+Get:168 http://archive.ubuntu.com/ubuntu noble/universe amd64 qmake6-bin amd64 6.4.2+dfsg-21.1build5 [624 kB]
+Get:169 http://archive.ubuntu.com/ubuntu noble/universe amd64 qmake6 amd64 6.4.2+dfsg-21.1build5 [178 kB]
+Get:170 http://archive.ubuntu.com/ubuntu noble/universe amd64 qt6-base-dev-tools amd64 6.4.2+dfsg-21.1build5 [970 kB]
+Get:171 http://archive.ubuntu.com/ubuntu noble/universe amd64 qt6-qpa-plugins amd64 6.4.2+dfsg-21.1build5 [89.3 kB]
+Get:172 http://archive.ubuntu.com/ubuntu noble/universe amd64 qt6-base-dev amd64 6.4.2+dfsg-21.1build5 [1,458 kB]
+Get:173 http://archive.ubuntu.com/ubuntu noble/universe amd64 libomp-dev amd64 1:18.0-59~exp2 [5,366 B]
+Get:174 http://archive.ubuntu.com/ubuntu noble/universe amd64 libscotch-dev amd64 7.0.4-1ubuntu2 [1,597 kB]
+Get:175 http://archive.ubuntu.com/ubuntu noble/universe amd64 libscotchmetis-dev amd64 7.0.4-1ubuntu2 [12.1 kB]
+Preconfiguring packages ...
+Fetched 133 MB in 5s (27.1 MB/s)
+dpkg: libatlas-base-dev:amd64: dependency problems, but removing anyway as you requested:
+ r-base-dev depends on libblas-dev | libatlas-base-dev; however:
+  Package libblas-dev is not installed.
+  Package libatlas-base-dev:amd64 is to be removed.
+ r-base-dev depends on libblas-dev | libatlas-base-dev; however:
+  Package libblas-dev is not installed.
+  Package libatlas-base-dev:amd64 is to be removed.
+
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 127324 files and directories currently installed.)
+Removing libatlas-base-dev:amd64 (3.10.3-13ubuntu1) ...
+Selecting previously unselected package libblas-dev:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 127145 files and directories currently installed.)
+Preparing to unpack .../libblas-dev_3.12.0-3build1.1_amd64.deb ...
+Unpacking libblas-dev:amd64 (3.12.0-3build1.1) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 127155 files and directories currently installed.)
+Removing libatlas3-base:amd64 (3.10.3-13ubuntu1) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 127138 files and directories currently installed.)
+Preparing to unpack .../zlib1g-dev_1%3a1.3.dfsg-3.1ubuntu2.3_amd64.deb ...
+Unpacking zlib1g-dev:amd64 (1:1.3.dfsg-3.1ubuntu2.3) over (1:1.3.dfsg-3.1ubuntu2.2) ...
+Preparing to unpack .../zlib1g_1%3a1.3.dfsg-3.1ubuntu2.3_amd64.deb ...
+Unpacking zlib1g:amd64 (1:1.3.dfsg-3.1ubuntu2.3) over (1:1.3.dfsg-3.1ubuntu2.2) ...
+Setting up zlib1g:amd64 (1:1.3.dfsg-3.1ubuntu2.3) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 127138 files and directories currently installed.)
+Preparing to unpack .../000-ca-certificates_20260816ubuntu0.24.04.2_all.deb ...
+Unpacking ca-certificates (20260816ubuntu0.24.04.2) over (20260816ubuntu0.24.04.1) ...
+Preparing to unpack .../001-libsqlite3-dev_3.45.1-1ubuntu2.11_amd64.deb ...
+Unpacking libsqlite3-dev:amd64 (3.45.1-1ubuntu2.11) over (3.45.1-1ubuntu2.8) ...
+Preparing to unpack .../002-libsqlite3-0_3.45.1-1ubuntu2.11_amd64.deb ...
+Unpacking libsqlite3-0:amd64 (3.45.1-1ubuntu2.11) over (3.45.1-1ubuntu2.8) ...
+Selecting previously unselected package libevdev2:amd64.
+Preparing to unpack .../003-libevdev2_1.13.1+dfsg-1build1_amd64.deb ...
+Unpacking libevdev2:amd64 (1.13.1+dfsg-1build1) ...
+Selecting previously unselected package libsuitesparseconfig7:amd64.
+Preparing to unpack .../004-libsuitesparseconfig7_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libsuitesparseconfig7:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libamd3:amd64.
+Preparing to unpack .../005-libamd3_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libamd3:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libavahi-common-dev:amd64.
+Preparing to unpack .../006-libavahi-common-dev_0.8-13ubuntu6.2_amd64.deb ...
+Unpacking libavahi-common-dev:amd64 (0.8-13ubuntu6.2) ...
+Selecting previously unselected package libdbus-1-dev:amd64.
+Preparing to unpack .../007-libdbus-1-dev_1.14.10-4ubuntu4.1_amd64.deb ...
+Unpacking libdbus-1-dev:amd64 (1.14.10-4ubuntu4.1) ...
+Selecting previously unselected package libavahi-client-dev:amd64.
+Preparing to unpack .../008-libavahi-client-dev_0.8-13ubuntu6.2_amd64.deb ...
+Unpacking libavahi-client-dev:amd64 (0.8-13ubuntu6.2) ...
+Selecting previously unselected package libavutil-dev:amd64.
+Preparing to unpack .../009-libavutil-dev_7%3a6.1.1-3ubuntu5_amd64.deb ...
+Unpacking libavutil-dev:amd64 (7:6.1.1-3ubuntu5) ...
+Selecting previously unselected package libswresample-dev:amd64.
+Preparing to unpack .../010-libswresample-dev_7%3a6.1.1-3ubuntu5_amd64.deb ...
+Unpacking libswresample-dev:amd64 (7:6.1.1-3ubuntu5) ...
+Selecting previously unselected package libavcodec-dev:amd64.
+Preparing to unpack .../011-libavcodec-dev_7%3a6.1.1-3ubuntu5_amd64.deb ...
+Unpacking libavcodec-dev:amd64 (7:6.1.1-3ubuntu5) ...
+Selecting previously unselected package libavformat-dev:amd64.
+Preparing to unpack .../012-libavformat-dev_7%3a6.1.1-3ubuntu5_amd64.deb ...
+Unpacking libavformat-dev:amd64 (7:6.1.1-3ubuntu5) ...
+Selecting previously unselected package libb2-1:amd64.
+Preparing to unpack .../013-libb2-1_0.98.1-1.1build1_amd64.deb ...
+Unpacking libb2-1:amd64 (0.98.1-1.1build1) ...
+Selecting previously unselected package libblosc2-2t64:amd64.
+Preparing to unpack .../014-libblosc2-2t64_2.13.1+ds-1.1ubuntu2_amd64.deb ...
+Unpacking libblosc2-2t64:amd64 (2.13.1+ds-1.1ubuntu2) ...
+Selecting previously unselected package libblosc2-dev:amd64.
+Preparing to unpack .../015-libblosc2-dev_2.13.1+ds-1.1ubuntu2_amd64.deb ...
+Unpacking libblosc2-dev:amd64 (2.13.1+ds-1.1ubuntu2) ...
+Selecting previously unselected package libboost-program-options1.83.0:amd64.
+Preparing to unpack .../016-libboost-program-options1.83.0_1.83.0-2.1ubuntu3.2_amd64.deb ...
+Unpacking libboost-program-options1.83.0:amd64 (1.83.0-2.1ubuntu3.2) ...
+Selecting previously unselected package libboost-program-options1.83-dev:amd64.
+Preparing to unpack .../017-libboost-program-options1.83-dev_1.83.0-2.1ubuntu3.2_amd64.deb ...
+Unpacking libboost-program-options1.83-dev:amd64 (1.83.0-2.1ubuntu3.2) ...
+Selecting previously unselected package libboost-program-options-dev:amd64.
+Preparing to unpack .../018-libboost-program-options-dev_1.83.0.1ubuntu2_amd64.deb ...
+Unpacking libboost-program-options-dev:amd64 (1.83.0.1ubuntu2) ...
+Selecting previously unselected package libbtf2:amd64.
+Preparing to unpack .../019-libbtf2_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libbtf2:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libcamd3:amd64.
+Preparing to unpack .../020-libcamd3_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libcamd3:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libccolamd3:amd64.
+Preparing to unpack .../021-libccolamd3_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libccolamd3:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libcolamd3:amd64.
+Preparing to unpack .../022-libcolamd3_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libcolamd3:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libcholmod5:amd64.
+Preparing to unpack .../023-libcholmod5_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libcholmod5:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libgflags2.2.
+Preparing to unpack .../024-libgflags2.2_2.2.2-2build1_amd64.deb ...
+Unpacking libgflags2.2 (2.2.2-2build1) ...
+Selecting previously unselected package libgoogle-glog0v6t64.
+Preparing to unpack .../025-libgoogle-glog0v6t64_0.6.0-2.1build1_amd64.deb ...
+Unpacking libgoogle-glog0v6t64 (0.6.0-2.1build1) ...
+Selecting previously unselected package libspqr4:amd64.
+Preparing to unpack .../026-libspqr4_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libspqr4:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libceres4t64:amd64.
+Preparing to unpack .../027-libceres4t64_2.2.0+dfsg-4.1ubuntu2_amd64.deb ...
+Unpacking libceres4t64:amd64 (2.2.0+dfsg-4.1ubuntu2) ...
+Selecting previously unselected package libgflags-dev.
+Preparing to unpack .../028-libgflags-dev_2.2.2-2build1_amd64.deb ...
+Unpacking libgflags-dev (2.2.2-2build1) ...
+Selecting previously unselected package libunwind-dev:amd64.
+Preparing to unpack .../029-libunwind-dev_1.6.2-3build1.1_amd64.deb ...
+Unpacking libunwind-dev:amd64 (1.6.2-3build1.1) ...
+Selecting previously unselected package libgoogle-glog-dev.
+Preparing to unpack .../030-libgoogle-glog-dev_0.6.0-2.1build1_amd64.deb ...
+Unpacking libgoogle-glog-dev (0.6.0-2.1build1) ...
+Selecting previously unselected package pkg-config:amd64.
+Preparing to unpack .../031-pkg-config_1.8.1-2build1_amd64.deb ...
+Unpacking pkg-config:amd64 (1.8.1-2build1) ...
+Selecting previously unselected package libeigen3-dev.
+Preparing to unpack .../032-libeigen3-dev_3.4.0-4build0.1_all.deb ...
+Unpacking libeigen3-dev (3.4.0-4build0.1) ...
+Selecting previously unselected package libcxsparse4:amd64.
+Preparing to unpack .../033-libcxsparse4_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libcxsparse4:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libklu2:amd64.
+Preparing to unpack .../034-libklu2_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libklu2:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libldl3:amd64.
+Preparing to unpack .../035-libldl3_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libldl3:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libsuitesparse-mongoose3:amd64.
+Preparing to unpack .../036-libsuitesparse-mongoose3_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libsuitesparse-mongoose3:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libumfpack6:amd64.
+Preparing to unpack .../037-libumfpack6_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libumfpack6:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package librbio4:amd64.
+Preparing to unpack .../038-librbio4_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking librbio4:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libspex2:amd64.
+Preparing to unpack .../039-libspex2_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libspex2:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libparu0:amd64.
+Preparing to unpack .../040-libparu0_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libparu0:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libsuitesparse-dev:amd64.
+Preparing to unpack .../041-libsuitesparse-dev_1%3a7.6.1+dfsg-1build1_amd64.deb ...
+Unpacking libsuitesparse-dev:amd64 (1:7.6.1+dfsg-1build1) ...
+Selecting previously unselected package libceres-dev:amd64.
+Preparing to unpack .../042-libceres-dev_2.2.0+dfsg-4.1ubuntu2_amd64.deb ...
+Unpacking libceres-dev:amd64 (2.2.0+dfsg-4.1ubuntu2) ...
+Selecting previously unselected package libcharls2:amd64.
+Preparing to unpack .../043-libcharls2_2.4.2-2build2_amd64.deb ...
+Unpacking libcharls2:amd64 (2.4.2-2build2) ...
+Selecting previously unselected package libconcurrentqueue-dev.
+Preparing to unpack .../044-libconcurrentqueue-dev_1.0.4+ds-1_amd64.deb ...
+Unpacking libconcurrentqueue-dev (1.0.4+ds-1) ...
+Selecting previously unselected package libraw1394-dev:amd64.
+Preparing to unpack .../045-libraw1394-dev_2.1.2-2build3_amd64.deb ...
+Unpacking libraw1394-dev:amd64 (2.1.2-2build3) ...
+Selecting previously unselected package libdc1394-dev:amd64.
+Preparing to unpack .../046-libdc1394-dev_2.2.6-4build1_amd64.deb ...
+Unpacking libdc1394-dev:amd64 (2.2.6-4build1) ...
+Selecting previously unselected package libdouble-conversion3:amd64.
+Preparing to unpack .../047-libdouble-conversion3_3.3.0-1build1_amd64.deb ...
+Unpacking libdouble-conversion3:amd64 (3.3.0-1build1) ...
+Selecting previously unselected package libexif12:amd64.
+Preparing to unpack .../048-libexif12_0.6.24-1ubuntu0.24.04.1_amd64.deb ...
+Unpacking libexif12:amd64 (0.6.24-1ubuntu0.24.04.1) ...
+Selecting previously unselected package libexif-dev:amd64.
+Preparing to unpack .../049-libexif-dev_0.6.24-1ubuntu0.24.04.1_amd64.deb ...
+Unpacking libexif-dev:amd64 (0.6.24-1ubuntu0.24.04.1) ...
+Selecting previously unselected package libsocket++1:amd64.
+Preparing to unpack .../050-libsocket++1_1.12.13+git20131030.5d039ba-1build1_amd64.deb ...
+Unpacking libsocket++1:amd64 (1.12.13+git20131030.5d039ba-1build1) ...
+Selecting previously unselected package libgdcm3.0t64:amd64.
+Preparing to unpack .../051-libgdcm3.0t64_3.0.22-2.1ubuntu1_amd64.deb ...
+Unpacking libgdcm3.0t64:amd64 (3.0.22-2.1ubuntu1) ...
+Selecting previously unselected package libgdcm-dev.
+Preparing to unpack .../052-libgdcm-dev_3.0.22-2.1ubuntu1_amd64.deb ...
+Unpacking libgdcm-dev (3.0.22-2.1ubuntu1) ...
+Selecting previously unselected package libglx-dev:amd64.
+Preparing to unpack .../053-libglx-dev_1.7.0-1build1_amd64.deb ...
+Unpacking libglx-dev:amd64 (1.7.0-1build1) ...
+Selecting previously unselected package libgl-dev:amd64.
+Preparing to unpack .../054-libgl-dev_1.7.0-1build1_amd64.deb ...
+Unpacking libgl-dev:amd64 (1.7.0-1build1) ...
+Selecting previously unselected package libgl2ps1.4.
+Preparing to unpack .../055-libgl2ps1.4_1.4.2+dfsg1-2build1_amd64.deb ...
+Unpacking libgl2ps1.4 (1.4.2+dfsg1-2build1) ...
+Selecting previously unselected package libglew2.2:amd64.
+Preparing to unpack .../056-libglew2.2_2.2.0-4build1_amd64.deb ...
+Unpacking libglew2.2:amd64 (2.2.0-4build1) ...
+Selecting previously unselected package libgphoto2-port12t64:amd64.
+Preparing to unpack .../057-libgphoto2-port12t64_2.5.31-2.1ubuntu1.2_amd64.deb ...
+Unpacking libgphoto2-port12t64:amd64 (2.5.31-2.1ubuntu1.2) ...
+Selecting previously unselected package libgphoto2-6t64:amd64.
+Preparing to unpack .../058-libgphoto2-6t64_2.5.31-2.1ubuntu1.2_amd64.deb ...
+Unpacking libgphoto2-6t64:amd64 (2.5.31-2.1ubuntu1.2) ...
+Selecting previously unselected package libgphoto2-dev:amd64.
+Preparing to unpack .../059-libgphoto2-dev_2.5.31-2.1ubuntu1.2_amd64.deb ...
+Unpacking libgphoto2-dev:amd64 (2.5.31-2.1ubuntu1.2) ...
+Selecting previously unselected package liborc-0.4-0t64:amd64.
+Preparing to unpack .../060-liborc-0.4-0t64_1%3a0.4.38-1ubuntu0.1_amd64.deb ...
+Unpacking liborc-0.4-0t64:amd64 (1:0.4.38-1ubuntu0.1) ...
+Selecting previously unselected package libgstreamer-plugins-base1.0-0:amd64.
+Preparing to unpack .../061-libgstreamer-plugins-base1.0-0_1.24.2-1ubuntu0.7_amd64.deb ...
+Unpacking libgstreamer-plugins-base1.0-0:amd64 (1.24.2-1ubuntu0.7) ...
+Selecting previously unselected package libgudev-1.0-0:amd64.
+Preparing to unpack .../062-libgudev-1.0-0_1%3a238-5ubuntu1_amd64.deb ...
+Unpacking libgudev-1.0-0:amd64 (1:238-5ubuntu1) ...
+Selecting previously unselected package libimath-3-1-29t64:amd64.
+Preparing to unpack .../063-libimath-3-1-29t64_3.1.9-3.1ubuntu2_amd64.deb ...
+Unpacking libimath-3-1-29t64:amd64 (3.1.9-3.1ubuntu2) ...
+Selecting previously unselected package libimath-dev:amd64.
+Preparing to unpack .../064-libimath-dev_3.1.9-3.1ubuntu2_amd64.deb ...
+Unpacking libimath-dev:amd64 (3.1.9-3.1ubuntu2) ...
+Selecting previously unselected package libwacom-common.
+Preparing to unpack .../065-libwacom-common_2.10.0-2_all.deb ...
+Unpacking libwacom-common (2.10.0-2) ...
+Selecting previously unselected package libwacom9:amd64.
+Preparing to unpack .../066-libwacom9_2.10.0-2_amd64.deb ...
+Unpacking libwacom9:amd64 (2.10.0-2) ...
+Selecting previously unselected package libinput-bin.
+Preparing to unpack .../067-libinput-bin_1.25.0-1ubuntu3.7_amd64.deb ...
+Unpacking libinput-bin (1.25.0-1ubuntu3.7) ...
+Selecting previously unselected package libmtdev1t64:amd64.
+Preparing to unpack .../068-libmtdev1t64_1.1.6-1.1build1_amd64.deb ...
+Unpacking libmtdev1t64:amd64 (1.1.6-1.1build1) ...
+Selecting previously unselected package libinput10:amd64.
+Preparing to unpack .../069-libinput10_1.25.0-1ubuntu3.7_amd64.deb ...
+Unpacking libinput10:amd64 (1.25.0-1ubuntu3.7) ...
+Selecting previously unselected package libtmglib3:amd64.
+Preparing to unpack .../070-libtmglib3_3.12.0-3build1.1_amd64.deb ...
+Unpacking libtmglib3:amd64 (3.12.0-3build1.1) ...
+Selecting previously unselected package liblapacke:amd64.
+Preparing to unpack .../071-liblapacke_3.12.0-3build1.1_amd64.deb ...
+Unpacking liblapacke:amd64 (3.12.0-3build1.1) ...
+Selecting previously unselected package libtmglib-dev:amd64.
+Preparing to unpack .../072-libtmglib-dev_3.12.0-3build1.1_amd64.deb ...
+Unpacking libtmglib-dev:amd64 (3.12.0-3build1.1) ...
+Selecting previously unselected package liblapacke-dev:amd64.
+Preparing to unpack .../073-liblapacke-dev_3.12.0-3build1.1_amd64.deb ...
+Unpacking liblapacke-dev:amd64 (3.12.0-3build1.1) ...
+Selecting previously unselected package libllvm18:amd64.
+Preparing to unpack .../074-libllvm18_1%3a18.1.3-1ubuntu1_amd64.deb ...
+Unpacking libllvm18:amd64 (1:18.1.3-1ubuntu1) ...
+Selecting previously unselected package libmd4c0:amd64.
+Preparing to unpack .../075-libmd4c0_0.4.8-1build1_amd64.deb ...
+Unpacking libmd4c0:amd64 (0.4.8-1build1) ...
+Preparing to unpack .../076-libminizip-dev_1%3a1.3.dfsg-3.1ubuntu2.3_amd64.deb ...
+Unpacking libminizip-dev:amd64 (1:1.3.dfsg-3.1ubuntu2.3) over (1:1.3.dfsg-3.1ubuntu2.2) ...
+Preparing to unpack .../077-libminizip1t64_1%3a1.3.dfsg-3.1ubuntu2.3_amd64.deb ...
+Unpacking libminizip1t64:amd64 (1:1.3.dfsg-3.1ubuntu2.3) over (1:1.3.dfsg-3.1ubuntu2.2) ...
+Selecting previously unselected package libomp5-18:amd64.
+Preparing to unpack .../078-libomp5-18_1%3a18.1.3-1ubuntu1_amd64.deb ...
+Unpacking libomp5-18:amd64 (1:18.1.3-1ubuntu1) ...
+Selecting previously unselected package libomp-18-dev.
+Preparing to unpack .../079-libomp-18-dev_1%3a18.1.3-1ubuntu1_amd64.deb ...
+Unpacking libomp-18-dev (1:18.1.3-1ubuntu1) ...
+Selecting previously unselected package libtbbmalloc2:amd64.
+Preparing to unpack .../080-libtbbmalloc2_2021.11.0-2ubuntu2_amd64.deb ...
+Unpacking libtbbmalloc2:amd64 (2021.11.0-2ubuntu2) ...
+Selecting previously unselected package libtbbbind-2-5:amd64.
+Preparing to unpack .../081-libtbbbind-2-5_2021.11.0-2ubuntu2_amd64.deb ...
+Unpacking libtbbbind-2-5:amd64 (2021.11.0-2ubuntu2) ...
+Selecting previously unselected package libtbb12:amd64.
+Preparing to unpack .../082-libtbb12_2021.11.0-2ubuntu2_amd64.deb ...
+Unpacking libtbb12:amd64 (2021.11.0-2ubuntu2) ...
+Selecting previously unselected package libopencv-core406t64:amd64.
+Preparing to unpack .../083-libopencv-core406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-core406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-flann406t64:amd64.
+Preparing to unpack .../084-libopencv-flann406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-flann406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-imgproc406t64:amd64.
+Preparing to unpack .../085-libopencv-imgproc406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-imgproc406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-features2d406t64:amd64.
+Preparing to unpack .../086-libopencv-features2d406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-features2d406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-calib3d406t64:amd64.
+Preparing to unpack .../087-libopencv-calib3d406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-calib3d406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libtbb-dev:amd64.
+Preparing to unpack .../088-libtbb-dev_2021.11.0-2ubuntu2_amd64.deb ...
+Unpacking libtbb-dev:amd64 (2021.11.0-2ubuntu2) ...
+Selecting previously unselected package libopencv-core-dev:amd64.
+Preparing to unpack .../089-libopencv-core-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-core-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-flann-dev:amd64.
+Preparing to unpack .../090-libopencv-flann-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-flann-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopenexr-3-1-30:amd64.
+Preparing to unpack .../091-libopenexr-3-1-30_3.1.5-5.1build3_amd64.deb ...
+Unpacking libopenexr-3-1-30:amd64 (3.1.5-5.1build3) ...
+Preparing to unpack .../092-libtiff-dev_4.5.1+git230720-4ubuntu2.6_amd64.deb ...
+Unpacking libtiff-dev:amd64 (4.5.1+git230720-4ubuntu2.6) over (4.5.1+git230720-4ubuntu2.5) ...
+Preparing to unpack .../093-libtiffxx6_4.5.1+git230720-4ubuntu2.6_amd64.deb ...
+Unpacking libtiffxx6:amd64 (4.5.1+git230720-4ubuntu2.6) over (4.5.1+git230720-4ubuntu2.5) ...
+Preparing to unpack .../094-libtiff6_4.5.1+git230720-4ubuntu2.6_amd64.deb ...
+Unpacking libtiff6:amd64 (4.5.1+git230720-4ubuntu2.6) over (4.5.1+git230720-4ubuntu2.5) ...
+Selecting previously unselected package libopencv-imgcodecs406t64:amd64.
+Preparing to unpack .../095-libopencv-imgcodecs406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-imgcodecs406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libqt5core5t64:amd64.
+Preparing to unpack .../096-libqt5core5t64_5.15.13+dfsg-1ubuntu1_amd64.deb ...
+Unpacking libqt5core5t64:amd64 (5.15.13+dfsg-1ubuntu1) ...
+Selecting previously unselected package libqt5dbus5t64:amd64.
+Preparing to unpack .../097-libqt5dbus5t64_5.15.13+dfsg-1ubuntu1_amd64.deb ...
+Unpacking libqt5dbus5t64:amd64 (5.15.13+dfsg-1ubuntu1) ...
+Selecting previously unselected package libqt5network5t64:amd64.
+Preparing to unpack .../098-libqt5network5t64_5.15.13+dfsg-1ubuntu1_amd64.deb ...
+Unpacking libqt5network5t64:amd64 (5.15.13+dfsg-1ubuntu1) ...
+Selecting previously unselected package libxcb-icccm4:amd64.
+Preparing to unpack .../099-libxcb-icccm4_0.4.1-1.1build3_amd64.deb ...
+Unpacking libxcb-icccm4:amd64 (0.4.1-1.1build3) ...
+Selecting previously unselected package libxcb-util1:amd64.
+Preparing to unpack .../100-libxcb-util1_0.4.0-1build3_amd64.deb ...
+Unpacking libxcb-util1:amd64 (0.4.0-1build3) ...
+Selecting previously unselected package libxcb-image0:amd64.
+Preparing to unpack .../101-libxcb-image0_0.4.0-2build1_amd64.deb ...
+Unpacking libxcb-image0:amd64 (0.4.0-2build1) ...
+Selecting previously unselected package libxcb-keysyms1:amd64.
+Preparing to unpack .../102-libxcb-keysyms1_0.4.0-1build4_amd64.deb ...
+Unpacking libxcb-keysyms1:amd64 (0.4.0-1build4) ...
+Selecting previously unselected package libxcb-render-util0:amd64.
+Preparing to unpack .../103-libxcb-render-util0_0.3.9-1build4_amd64.deb ...
+Unpacking libxcb-render-util0:amd64 (0.3.9-1build4) ...
+Selecting previously unselected package libxcb-xinerama0:amd64.
+Preparing to unpack .../104-libxcb-xinerama0_1.15-1ubuntu2_amd64.deb ...
+Unpacking libxcb-xinerama0:amd64 (1.15-1ubuntu2) ...
+Selecting previously unselected package libxcb-xinput0:amd64.
+Preparing to unpack .../105-libxcb-xinput0_1.15-1ubuntu2_amd64.deb ...
+Unpacking libxcb-xinput0:amd64 (1.15-1ubuntu2) ...
+Selecting previously unselected package libxcb-xkb1:amd64.
+Preparing to unpack .../106-libxcb-xkb1_1.15-1ubuntu2_amd64.deb ...
+Unpacking libxcb-xkb1:amd64 (1.15-1ubuntu2) ...
+Selecting previously unselected package libxkbcommon-x11-0:amd64.
+Preparing to unpack .../107-libxkbcommon-x11-0_1.6.0-1build1_amd64.deb ...
+Unpacking libxkbcommon-x11-0:amd64 (1.6.0-1build1) ...
+Selecting previously unselected package libqt5gui5t64:amd64.
+Preparing to unpack .../108-libqt5gui5t64_5.15.13+dfsg-1ubuntu1_amd64.deb ...
+Unpacking libqt5gui5t64:amd64 (5.15.13+dfsg-1ubuntu1) ...
+Selecting previously unselected package libqt5widgets5t64:amd64.
+Preparing to unpack .../109-libqt5widgets5t64_5.15.13+dfsg-1ubuntu1_amd64.deb ...
+Unpacking libqt5widgets5t64:amd64 (5.15.13+dfsg-1ubuntu1) ...
+Selecting previously unselected package libqt5opengl5t64:amd64.
+Preparing to unpack .../110-libqt5opengl5t64_5.15.13+dfsg-1ubuntu1_amd64.deb ...
+Unpacking libqt5opengl5t64:amd64 (5.15.13+dfsg-1ubuntu1) ...
+Selecting previously unselected package libqt5test5t64:amd64.
+Preparing to unpack .../111-libqt5test5t64_5.15.13+dfsg-1ubuntu1_amd64.deb ...
+Unpacking libqt5test5t64:amd64 (5.15.13+dfsg-1ubuntu1) ...
+Selecting previously unselected package libopencv-highgui406t64:amd64.
+Preparing to unpack .../112-libopencv-highgui406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-highgui406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-imgproc-dev:amd64.
+Preparing to unpack .../113-libopencv-imgproc-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-imgproc-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-imgcodecs-dev:amd64.
+Preparing to unpack .../114-libopencv-imgcodecs-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-imgcodecs-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-videoio406t64:amd64.
+Preparing to unpack .../115-libopencv-videoio406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-videoio406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-videoio-dev:amd64.
+Preparing to unpack .../116-libopencv-videoio-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-videoio-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopenexr-dev.
+Preparing to unpack .../117-libopenexr-dev_3.1.5-5.1build3_amd64.deb ...
+Unpacking libopenexr-dev (3.1.5-5.1build3) ...
+Selecting previously unselected package libswscale-dev:amd64.
+Preparing to unpack .../118-libswscale-dev_7%3a6.1.1-3ubuntu5_amd64.deb ...
+Unpacking libswscale-dev:amd64 (7:6.1.1-3ubuntu5) ...
+Selecting previously unselected package libopencv-highgui-dev:amd64.
+Preparing to unpack .../119-libopencv-highgui-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-highgui-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-ml406t64:amd64.
+Preparing to unpack .../120-libopencv-ml406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-ml406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-ml-dev:amd64.
+Preparing to unpack .../121-libopencv-ml-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-ml-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-features2d-dev:amd64.
+Preparing to unpack .../122-libopencv-features2d-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-features2d-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-calib3d-dev:amd64.
+Preparing to unpack .../123-libopencv-calib3d-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-calib3d-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-dnn406t64:amd64.
+Preparing to unpack .../124-libopencv-dnn406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-dnn406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-objdetect406t64:amd64.
+Preparing to unpack .../125-libopencv-objdetect406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-objdetect406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-video406t64:amd64.
+Preparing to unpack .../126-libopencv-video406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-video406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-contrib406t64:amd64.
+Preparing to unpack .../127-libopencv-contrib406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-contrib406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-dnn-dev:amd64.
+Preparing to unpack .../128-libopencv-dnn-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-dnn-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-objdetect-dev:amd64.
+Preparing to unpack .../129-libopencv-objdetect-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-objdetect-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-photo406t64:amd64.
+Preparing to unpack .../130-libopencv-photo406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-photo406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-photo-dev:amd64.
+Preparing to unpack .../131-libopencv-photo-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-photo-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-shape406t64:amd64.
+Preparing to unpack .../132-libopencv-shape406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-shape406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-video-dev:amd64.
+Preparing to unpack .../133-libopencv-video-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-video-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-shape-dev:amd64.
+Preparing to unpack .../134-libopencv-shape-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-shape-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-stitching406t64:amd64.
+Preparing to unpack .../135-libopencv-stitching406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-stitching406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-stitching-dev:amd64.
+Preparing to unpack .../136-libopencv-stitching-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-stitching-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-superres406t64:amd64.
+Preparing to unpack .../137-libopencv-superres406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-superres406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-superres-dev:amd64.
+Preparing to unpack .../138-libopencv-superres-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-superres-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-videostab406t64:amd64.
+Preparing to unpack .../139-libopencv-videostab406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-videostab406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-videostab-dev:amd64.
+Preparing to unpack .../140-libopencv-videostab-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-videostab-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libvtk9.1t64:amd64.
+Preparing to unpack .../141-libvtk9.1t64_9.1.0+really9.1.0+dfsg2-7.1build3_amd64.deb ...
+Unpacking libvtk9.1t64:amd64 (9.1.0+really9.1.0+dfsg2-7.1build3) ...
+Selecting previously unselected package libopencv-viz406t64:amd64.
+Preparing to unpack .../142-libopencv-viz406t64_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-viz406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-viz-dev:amd64.
+Preparing to unpack .../143-libopencv-viz-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-viz-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-contrib-dev:amd64.
+Preparing to unpack .../144-libopencv-contrib-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-contrib-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopencv-dev.
+Preparing to unpack .../145-libopencv-dev_4.6.0+dfsg-13.1ubuntu1_amd64.deb ...
+Unpacking libopencv-dev (4.6.0+dfsg-13.1ubuntu1) ...
+Selecting previously unselected package libopengl-dev:amd64.
+Preparing to unpack .../146-libopengl-dev_1.7.0-1build1_amd64.deb ...
+Unpacking libopengl-dev:amd64 (1.7.0-1build1) ...
+Selecting previously unselected package libproxy1v5:amd64.
+Preparing to unpack .../147-libproxy1v5_0.5.4-4build1_amd64.deb ...
+Unpacking libproxy1v5:amd64 (0.5.4-4build1) ...
+Selecting previously unselected package libqt6core6t64:amd64.
+Preparing to unpack .../148-libqt6core6t64_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking libqt6core6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Selecting previously unselected package libqt6concurrent6t64:amd64.
+Preparing to unpack .../149-libqt6concurrent6t64_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking libqt6concurrent6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Selecting previously unselected package libqt6dbus6t64:amd64.
+Preparing to unpack .../150-libqt6dbus6t64_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking libqt6dbus6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Selecting previously unselected package libts0t64:amd64.
+Preparing to unpack .../151-libts0t64_1.22-1.1build1_amd64.deb ...
+Unpacking libts0t64:amd64 (1.22-1.1build1) ...
+Selecting previously unselected package libqt6gui6t64:amd64.
+Preparing to unpack .../152-libqt6gui6t64_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking libqt6gui6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Selecting previously unselected package libqt6network6t64:amd64.
+Preparing to unpack .../153-libqt6network6t64_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking libqt6network6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Selecting previously unselected package libqt6opengl6t64:amd64.
+Preparing to unpack .../154-libqt6opengl6t64_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking libqt6opengl6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Selecting previously unselected package libqt6widgets6t64:amd64.
+Preparing to unpack .../155-libqt6widgets6t64_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking libqt6widgets6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Selecting previously unselected package libqt6openglwidgets6t64:amd64.
+Preparing to unpack .../156-libqt6openglwidgets6t64_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking libqt6openglwidgets6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Selecting previously unselected package libqt6printsupport6t64:amd64.
+Preparing to unpack .../157-libqt6printsupport6t64_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking libqt6printsupport6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Selecting previously unselected package libqt6sql6t64:amd64.
+Preparing to unpack .../158-libqt6sql6t64_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking libqt6sql6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Selecting previously unselected package libqt6test6t64:amd64.
+Preparing to unpack .../159-libqt6test6t64_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking libqt6test6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Selecting previously unselected package libqt6xml6t64:amd64.
+Preparing to unpack .../160-libqt6xml6t64_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking libqt6xml6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Selecting previously unselected package libvulkan-dev:amd64.
+Preparing to unpack .../161-libvulkan-dev_1.3.275.0-1build1_amd64.deb ...
+Unpacking libvulkan-dev:amd64 (1.3.275.0-1build1) ...
+Selecting previously unselected package ninja-build.
+Preparing to unpack .../162-ninja-build_1.11.1-2_amd64.deb ...
+Unpacking ninja-build (1.11.1-2) ...
+Selecting previously unselected package nlohmann-json3-dev.
+Preparing to unpack .../163-nlohmann-json3-dev_3.11.3-1_all.deb ...
+Unpacking nlohmann-json3-dev (3.11.3-1) ...
+Selecting previously unselected package qmake6-bin.
+Preparing to unpack .../164-qmake6-bin_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking qmake6-bin (6.4.2+dfsg-21.1build5) ...
+Selecting previously unselected package qmake6:amd64.
+Preparing to unpack .../165-qmake6_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking qmake6:amd64 (6.4.2+dfsg-21.1build5) ...
+Selecting previously unselected package qt6-base-dev-tools.
+[HEARTBEAT 2026-11-28T21:30:57Z] alive
+Preparing to unpack .../166-qt6-base-dev-tools_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking qt6-base-dev-tools (6.4.2+dfsg-21.1build5) ...
+[HEARTBEAT 2026-11-28T21:30:57Z] alive
+Selecting previously unselected package qt6-qpa-plugins:amd64.
+Preparing to unpack .../167-qt6-qpa-plugins_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking qt6-qpa-plugins:amd64 (6.4.2+dfsg-21.1build5) ...
+Selecting previously unselected package qt6-base-dev:amd64.
+Preparing to unpack .../168-qt6-base-dev_6.4.2+dfsg-21.1build5_amd64.deb ...
+Unpacking qt6-base-dev:amd64 (6.4.2+dfsg-21.1build5) ...
+Selecting previously unselected package libomp-dev:amd64.
+Preparing to unpack .../169-libomp-dev_1%3a18.0-59~exp2_amd64.deb ...
+Unpacking libomp-dev:amd64 (1:18.0-59~exp2) ...
+Selecting previously unselected package libscotch-dev.
+Preparing to unpack .../170-libscotch-dev_7.0.4-1ubuntu2_amd64.deb ...
+Unpacking libscotch-dev (7.0.4-1ubuntu2) ...
+Selecting previously unselected package libscotchmetis-dev:amd64.
+Preparing to unpack .../171-libscotchmetis-dev_7.0.4-1ubuntu2_amd64.deb ...
+Unpacking libscotchmetis-dev:amd64 (7.0.4-1ubuntu2) ...
+Setting up libb2-1:amd64 (0.98.1-1.1build1) ...
+Setting up libavutil-dev:amd64 (7:6.1.1-3ubuntu5) ...
+Setting up libtbbmalloc2:amd64 (2021.11.0-2ubuntu2) ...
+Setting up libboost-program-options1.83.0:amd64 (1.83.0-2.1ubuntu3.2) ...
+Setting up libdouble-conversion3:amd64 (3.3.0-1build1) ...
+Setting up libproxy1v5:amd64 (0.5.4-4build1) ...
+Setting up libvulkan-dev:amd64 (1.3.275.0-1build1) ...
+Setting up libconcurrentqueue-dev (1.0.4+ds-1) ...
+Setting up libunwind-dev:amd64 (1.6.2-3build1.1) ...
+Setting up libxcb-xinput0:amd64 (1.15-1ubuntu2) ...
+Setting up libcharls2:amd64 (2.4.2-2build2) ...
+Setting up libswresample-dev:amd64 (7:6.1.1-3ubuntu5) ...
+Setting up libavcodec-dev:amd64 (7:6.1.1-3ubuntu5) ...
+Setting up libts0t64:amd64 (1.22-1.1build1) ...
+Setting up libraw1394-dev:amd64 (2.1.2-2build3) ...
+Setting up libsqlite3-0:amd64 (3.45.1-1ubuntu2.11) ...
+Setting up libxcb-keysyms1:amd64 (0.4.0-1build4) ...
+Setting up libboost-program-options1.83-dev:amd64 (1.83.0-2.1ubuntu3.2) ...
+Setting up libcxsparse4:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up libxcb-render-util0:amd64 (0.3.9-1build4) ...
+Setting up libavformat-dev:amd64 (7:6.1.1-3ubuntu5) ...
+Setting up libxcb-icccm4:amd64 (0.4.1-1.1build3) ...
+Setting up libldl3:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up ninja-build (1.11.1-2) ...
+Setting up libgl2ps1.4 (1.4.2+dfsg1-2build1) ...
+Setting up libxcb-util1:amd64 (0.4.0-1build3) ...
+Setting up liborc-0.4-0t64:amd64 (1:0.4.38-1ubuntu0.1) ...
+Setting up libxcb-xkb1:amd64 (1.15-1ubuntu2) ...
+Setting up libxcb-image0:amd64 (0.4.0-2build1) ...
+Setting up libtbbbind-2-5:amd64 (2021.11.0-2ubuntu2) ...
+Setting up libbtf2:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up ca-certificates (20260816ubuntu0.24.04.2) ...
+Updating certificates in /etc/ssl/certs...
+0 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+Setting up libqt5core5t64:amd64 (5.15.13+dfsg-1ubuntu1) ...
+Setting up libxcb-xinerama0:amd64 (1.15-1ubuntu2) ...
+Setting up libtmglib3:amd64 (3.12.0-3build1.1) ...
+Setting up libblosc2-2t64:amd64 (2.13.1+ds-1.1ubuntu2) ...
+Setting up libsqlite3-dev:amd64 (3.45.1-1ubuntu2.11) ...
+Setting up libboost-program-options-dev:amd64 (1.83.0.1ubuntu2) ...
+Setting up libdbus-1-dev:amd64 (1.14.10-4ubuntu4.1) ...
+Setting up libswscale-dev:amd64 (7:6.1.1-3ubuntu5) ...
+Setting up libexif12:amd64 (0.6.24-1ubuntu0.24.04.1) ...
+Setting up libxkbcommon-x11-0:amd64 (1.6.0-1build1) ...
+Setting up libimath-3-1-29t64:amd64 (3.1.9-3.1ubuntu2) ...
+Setting up libeigen3-dev (3.4.0-4build0.1) ...
+Setting up pkg-config:amd64 (1.8.1-2build1) ...
+Setting up libsocket++1:amd64 (1.12.13+git20131030.5d039ba-1build1) ...
+Setting up libglew2.2:amd64 (2.2.0-4build1) ...
+Setting up zlib1g-dev:amd64 (1:1.3.dfsg-3.1ubuntu2.3) ...
+Setting up libmtdev1t64:amd64 (1.1.6-1.1build1) ...
+Setting up libminizip1t64:amd64 (1:1.3.dfsg-3.1ubuntu2.3) ...
+Setting up liblapacke:amd64 (3.12.0-3build1.1) ...
+Setting up libtiff6:amd64 (4.5.1+git230720-4ubuntu2.6) ...
+Setting up libavahi-common-dev:amd64 (0.8-13ubuntu6.2) ...
+Setting up libblosc2-dev:amd64 (2.13.1+ds-1.1ubuntu2) ...
+Setting up libmd4c0:amd64 (0.4.8-1build1) ...
+Setting up libsuitesparseconfig7:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up libglx-dev:amd64 (1.7.0-1build1) ...
+Setting up libgphoto2-port12t64:amd64 (2.5.31-2.1ubuntu1.2) ...
+Setting up libtmglib-dev:amd64 (3.12.0-3build1.1) ...
+Setting up nlohmann-json3-dev (3.11.3-1) ...
+Setting up libopengl-dev:amd64 (1.7.0-1build1) ...
+Setting up libtiffxx6:amd64 (4.5.1+git230720-4ubuntu2.6) ...
+Setting up libevdev2:amd64 (1.13.1+dfsg-1build1) ...
+Setting up libgl-dev:amd64 (1.7.0-1build1) ...
+Setting up libgudev-1.0-0:amd64 (1:238-5ubuntu1) ...
+Setting up libblas-dev:amd64 (3.12.0-3build1.1) ...
+Setting up libllvm18:amd64 (1:18.1.3-1ubuntu1) ...
+Setting up libgflags2.2 (2.2.2-2build1) ...
+Setting up libwacom-common (2.10.0-2) ...
+Setting up libgdcm3.0t64:amd64 (3.0.22-2.1ubuntu1) ...
+Setting up libimath-dev:amd64 (3.1.9-3.1ubuntu2) ...
+Setting up libqt6core6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Setting up libexif-dev:amd64 (0.6.24-1ubuntu0.24.04.1) ...
+Setting up libgdcm-dev (3.0.22-2.1ubuntu1) ...
+Setting up libqt5dbus5t64:amd64 (5.15.13+dfsg-1ubuntu1) ...
+Setting up libamd3:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up libscotch-dev (7.0.4-1ubuntu2) ...
+Setting up libdc1394-dev:amd64 (2.2.6-4build1) ...
+Setting up libcolamd3:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up libwacom9:amd64 (2.10.0-2) ...
+Setting up libsuitesparse-mongoose3:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up libqt5network5t64:amd64 (5.15.13+dfsg-1ubuntu1) ...
+Setting up libomp5-18:amd64 (1:18.1.3-1ubuntu1) ...
+Setting up libqt6sql6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Setting up libgstreamer-plugins-base1.0-0:amd64 (1.24.2-1ubuntu0.7) ...
+Setting up libqt6test6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Setting up libqt6dbus6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Setting up libtbb12:amd64 (2021.11.0-2ubuntu2) ...
+Setting up liblapacke-dev:amd64 (3.12.0-3build1.1) ...
+Setting up libqt6concurrent6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Setting up libqt5test5t64:amd64 (5.15.13+dfsg-1ubuntu1) ...
+Setting up libqt6xml6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Setting up libcamd3:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up libinput-bin (1.25.0-1ubuntu3.7) ...
+Setting up libminizip-dev:amd64 (1:1.3.dfsg-3.1ubuntu2.3) ...
+Setting up libtiff-dev:amd64 (4.5.1+git230720-4ubuntu2.6) ...
+Setting up librbio4:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up libgphoto2-6t64:amd64 (2.5.31-2.1ubuntu1.2) ...
+No diversion 'diversion of /lib/udev/hwdb.d/20-libgphoto2-6.hwdb to /lib/udev/hwdb.d/20-libgphoto2-6.hwdb.usr-is-merged by usr-is-merged', none removed.
+No diversion 'diversion of /lib/udev/rules.d/60-libgphoto2-6.rules to /lib/udev/rules.d/60-libgphoto2-6.rules.usr-is-merged by usr-is-merged', none removed.
+Setting up libopenexr-3-1-30:amd64 (3.1.5-5.1build3) ...
+Setting up libgflags-dev (2.2.2-2build1) ...
+Setting up libccolamd3:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up qmake6-bin (6.4.2+dfsg-21.1build5) ...
+Setting up libvtk9.1t64:amd64 (9.1.0+really9.1.0+dfsg2-7.1build3) ...
+Setting up libqt6network6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Setting up libtbb-dev:amd64 (2021.11.0-2ubuntu2) ...
+Setting up libgoogle-glog0v6t64 (0.6.0-2.1build1) ...
+Setting up libopencv-core406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libomp-18-dev (1:18.1.3-1ubuntu1) ...
+Setting up libinput10:amd64 (1.25.0-1ubuntu3.7) ...
+Setting up libcholmod5:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up libscotchmetis-dev:amd64 (7.0.4-1ubuntu2) ...
+Setting up libspex2:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up qt6-base-dev-tools (6.4.2+dfsg-21.1build5) ...
+Setting up libgphoto2-dev:amd64 (2.5.31-2.1ubuntu1.2) ...
+Setting up libspqr4:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up libopencv-flann406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up qmake6:amd64 (6.4.2+dfsg-21.1build5) ...
+Setting up libqt5gui5t64:amd64 (5.15.13+dfsg-1ubuntu1) ...
+Setting up libopenexr-dev (3.1.5-5.1build3) ...
+Setting up libopencv-ml406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libklu2:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up libopencv-viz406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-imgproc406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libumfpack6:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up libqt6gui6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Setting up libopencv-core-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libgoogle-glog-dev (0.6.0-2.1build1) ...
+Setting up libceres4t64:amd64 (2.2.0+dfsg-4.1ubuntu2) ...
+Setting up libomp-dev:amd64 (1:18.0-59~exp2) ...
+Setting up libopencv-imgcodecs406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-flann-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libqt6widgets6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Setting up libopencv-ml-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-dnn406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up qt6-qpa-plugins:amd64 (6.4.2+dfsg-21.1build5) ...
+Setting up libqt5widgets5t64:amd64 (5.15.13+dfsg-1ubuntu1) ...
+Setting up libopencv-features2d406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-photo406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libparu0:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up libqt6opengl6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Setting up libopencv-imgproc-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-dnn-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libqt6printsupport6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Setting up libopencv-videoio406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-viz-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libqt5opengl5t64:amd64 (5.15.13+dfsg-1ubuntu1) ...
+Setting up libopencv-calib3d406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-video406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libsuitesparse-dev:amd64 (1:7.6.1+dfsg-1build1) ...
+Setting up libopencv-photo-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-stitching406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libqt6openglwidgets6t64:amd64 (6.4.2+dfsg-21.1build5) ...
+Setting up libopencv-imgcodecs-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up qt6-base-dev:amd64 (6.4.2+dfsg-21.1build5) ...
+Setting up libopencv-videostab406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-highgui406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libceres-dev:amd64 (2.2.0+dfsg-4.1ubuntu2) ...
+Setting up libopencv-objdetect406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-video-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-videoio-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-shape406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-shape-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-contrib406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-superres406t64:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-highgui-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-features2d-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-calib3d-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-objdetect-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-superres-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-videostab-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-stitching-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-contrib-dev:amd64 (4.6.0+dfsg-13.1ubuntu1) ...
+Setting up libopencv-dev (4.6.0+dfsg-13.1ubuntu1) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for sgml-base (1.31) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.9) ...
+/sbin/ldconfig.real: /usr/local/lib/libtbbmalloc.so.2 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libur_adapter_level_zero.so.0 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtcm.so.1 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbbind_2_0.so.3 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbbind_2_5.so.3 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbb.so.12 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbbind.so.3 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbmalloc_proxy.so.2 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libur_loader.so.0 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libur_adapter_level_zero_v2.so.0 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libhwloc.so.15 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtcm_debug.so.1 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libur_adapter_opencl.so.0 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libumf.so.1 is not a symbolic link
+
+Setting up libavahi-client-dev:amd64 (0.8-13ubuntu6.2) ...
+Processing triggers for ca-certificates-java (20240118) ...
+[0.011s][warning][os,container] Cgroup memory controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate
+[0.011s][warning][os,container] Cgroup cpu controller path at '/sys/fs/cgroup' seems to have moved to '/../../jupyter-children', detected limits won't be accurate
+done.
+W: Skipping acquire of configured file 'main/source/Sources' as repository 'https://r2u.stat.illinois.edu/ubuntu noble InRelease' does not seem to provide it (sources.list entry misspelt?)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+curl is already the newest version (8.5.0-2ubuntu10.16).
+ninja-build is already the newest version (1.11.1-2).
+cmake is already the newest version (3.28.3-1build7).
+The following NEW packages will be installed:
+  rclone time
+0 upgraded, 2 newly installed, 0 to remove and 146 not upgraded.
+Need to get 16.5 MB of archives.
+After this operation, 62.8 MB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble/main amd64 time amd64 1.9-0.2build1 [45.2 kB]
+Get:2 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 rclone amd64 1.60.1+dfsg-3ubuntu0.24.04.6 [16.5 MB]
+Fetched 16.5 MB in 2s (7,642 kB/s)
+Selecting previously unselected package time.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 136056 files and directories currently installed.)
+Preparing to unpack .../time_1.9-0.2build1_amd64.deb ...
+Unpacking time (1.9-0.2build1) ...
+Selecting previously unselected package rclone.
+Preparing to unpack .../rclone_1.60.1+dfsg-3ubuntu0.24.04.6_amd64.deb ...
+Unpacking rclone (1.60.1+dfsg-3ubuntu0.24.04.6) ...
+Setting up time (1.9-0.2build1) ...
+Setting up rclone (1.60.1+dfsg-3ubuntu0.24.04.6) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+=== STAGE deps END 2026-11-28T21:31:17Z duration_s=65 ===
+=== STAGE villa_sync START 2026-11-28T21:31:17Z ===
+uv 0.13.4 (x86_64-unknown-linux-gnu)
+Downloading cpython-3.14.8-linux-x86_64-gnu (download) (34.6MiB)
+ Downloaded cpython-3.14.8-linux-x86_64-gnu (download)
+Installed Python 3.14.8 in 1.06s
+ + cpython-3.14.8-linux-x86_64-gnu (python3.14)
+Cloning into '/content/work/villa'...
+From https://github.com/ScrollPrize/villa
+ * branch                0bddf2757ea1e97572e86d06d448d8e4a7e207b3 -> FETCH_HEAD
+HEAD is now at 0bddf2757 VC3D: cspline-only line annotation toggle in the Fibers panel (#2613)
+villa 0bddf2757ea1e97572e86d06d448d8e4a7e207b3 2026-11-18 17:41:50 +0100
+Using CPython 3.14.8
+Creating virtual environment at: .venv
+Resolved 134 packages in 15ms
+   Building spiral @ file:///content/work/villa/spiral-fitting
+   Building vc-object-store @ file:///content/work/villa/vc_object_store
+   Building vc-reader @ file:///content/work/villa/vc_reader
+Downloading torch (782.3MiB)
+Downloading setuptools (1.0MiB)
+Downloading pygments (1.2MiB)
+Downloading sympy (6.0MiB)
+Downloading networkx (2.0MiB)
+Downloading pydantic-core (2.0MiB)
+Downloading aiohttp (1.7MiB)
+Downloading nvidia-cusparse-cu12 (274.9MiB)
+Downloading rustworkx (2.3MiB)
+Downloading pillow (6.6MiB)
+Downloading libigl (13.2MiB)
+Downloading scikit-image (13.1MiB)
+Downloading fonttools (4.7MiB)
+Downloading numba (3.7MiB)
+Downloading kornia-rs (3.5MiB)
+Downloading nvidia-cusolver-cu12 (255.1MiB)
+Downloading nvidia-cublas-cu12 (566.8MiB)
+Downloading nvidia-cufile-cu12 (1.1MiB)
+Downloading nvidia-cusparselt-cu12 (273.9MiB)
+Downloading tensorstore (20.6MiB)
+Downloading numcodecs (8.7MiB)
+Downloading nvidia-nccl-cu12 (283.0MiB)
+Downloading nvidia-nvjitlink-cu12 (37.4MiB)
+Downloading cupy-cuda12x (128.8MiB)
+Downloading connected-components-3d (4.6MiB)
+Downloading kiwisolver (1.4MiB)
+Downloading matplotlib (10.6MiB)
+Downloading numpy (15.9MiB)
+Downloading scipy (33.6MiB)
+Downloading cuda-bindings (7.2MiB)
+Downloading fastremap (7.0MiB)
+Downloading botocore (14.7MiB)
+Downloading wandb (28.3MiB)
+Downloading kornia (1.1MiB)
+Downloading nvidia-cuda-cupti-cu12 (9.8MiB)
+Downloading nvidia-nvimgcodec-cu12 (30.6MiB)
+Downloading triton (179.6MiB)
+Downloading nvidia-cudnn-cu12 (627.4MiB)
+Downloading opencv-python-headless (58.4MiB)
+Downloading llvmlite (57.1MiB)
+Downloading nvidia-nvshmem-cu12 (132.7MiB)
+Downloading nvidia-curand-cu12 (60.7MiB)
+Downloading nvidia-cufft-cu12 (184.2MiB)
+Downloading nvidia-cuda-nvrtc-cu12 (84.0MiB)
+Downloading brook-cu12 (22.8MiB)
+Downloading cucim-cu12 (17.2MiB)
+ Downloaded setuptools
+ Downloaded kornia
+ Downloaded pygments
+ Downloaded nvidia-cufile-cu12
+ Downloaded kiwisolver
+ Downloaded aiohttp
+ Downloaded networkx
+ Downloaded pydantic-core
+ Downloaded rustworkx
+   Building posix-ipc==1.3.2
+ Downloaded kornia-rs
+ Downloaded numba
+ Downloaded connected-components-3d
+ Downloaded fonttools
+ Downloaded sympy
+ Downloaded pillow
+ Downloaded cuda-bindings
+ Downloaded fastremap
+ Downloaded numcodecs
+ Downloaded nvidia-cuda-cupti-cu12
+ Downloaded matplotlib
+ Downloaded libigl
+ Downloaded scikit-image
+      Built posix-ipc==1.3.2
+ Downloaded botocore
+ Downloaded numpy
+ Downloaded cucim-cu12
+ Downloaded tensorstore
+ Downloaded brook-cu12
+ Downloaded wandb
+ Downloaded nvidia-nvimgcodec-cu12
+[HEARTBEAT 2026-11-28T21:31:42Z] alive
+[HEARTBEAT 2026-11-28T21:31:42Z] alive
+ Downloaded scipy
+ Downloaded nvidia-nvjitlink-cu12
+      Built spiral @ file:///content/work/villa/spiral-fitting
+ Downloaded llvmlite
+ Downloaded opencv-python-headless
+ Downloaded torch
+ Downloaded nvidia-curand-cu12
+ Downloaded nvidia-cuda-nvrtc-cu12
+ Downloaded cupy-cuda12x
+ Downloaded nvidia-nvshmem-cu12
+ Downloaded triton
+ Downloaded nvidia-cufft-cu12
+[HEARTBEAT 2026-11-28T21:32:27Z] alive
+[HEARTBEAT 2026-11-28T21:32:27Z] alive
+ Downloaded nvidia-cusolver-cu12
+ Downloaded nvidia-cusparselt-cu12
+ Downloaded nvidia-cusparse-cu12
+ Downloaded nvidia-nccl-cu12
+ Downloaded nvidia-cublas-cu12
+ Downloaded nvidia-cudnn-cu12
+[HEARTBEAT 2026-11-28T21:33:12Z] alive
+[HEARTBEAT 2026-11-28T21:33:12Z] alive
+[HEARTBEAT 2026-11-28T21:33:57Z] alive
+[HEARTBEAT 2026-11-28T21:33:57Z] alive
+[HEARTBEAT 2026-11-28T21:34:42Z] alive
+[HEARTBEAT 2026-11-28T21:34:42Z] alive
+[HEARTBEAT 2026-11-28T21:35:27Z] alive
+[HEARTBEAT 2026-11-28T21:35:27Z] alive
+[HEARTBEAT 2026-11-28T21:36:12Z] alive
+[HEARTBEAT 2026-11-28T21:36:12Z] alive
+[HEARTBEAT 2026-11-28T21:36:57Z] alive
+[HEARTBEAT 2026-11-28T21:36:57Z] alive
+[HEARTBEAT 2026-11-28T21:37:42Z] alive
+[HEARTBEAT 2026-11-28T21:37:42Z] alive
+[HEARTBEAT 2026-11-28T21:38:27Z] alive
+[HEARTBEAT 2026-11-28T21:38:27Z] alive
+[HEARTBEAT 2026-11-28T21:39:12Z] alive
+[HEARTBEAT 2026-11-28T21:39:12Z] alive
+[HEARTBEAT 2026-11-28T21:39:57Z] alive
+[HEARTBEAT 2026-11-28T21:39:57Z] alive
+[HEARTBEAT 2026-11-28T21:40:42Z] alive
+[HEARTBEAT 2026-11-28T21:40:42Z] alive
+[HEARTBEAT 2026-11-28T21:41:27Z] alive
+[HEARTBEAT 2026-11-28T21:41:27Z] alive
+[HEARTBEAT 2026-11-28T21:42:12Z] alive
+[HEARTBEAT 2026-11-28T21:42:12Z] alive
+      Built vc-object-store @ file:///content/work/villa/vc_object_store
+[HEARTBEAT 2026-11-28T21:42:57Z] alive
+[HEARTBEAT 2026-11-28T21:42:57Z] alive
+[HEARTBEAT 2026-11-28T21:43:42Z] alive
+[HEARTBEAT 2026-11-28T21:43:42Z] alive
+[HEARTBEAT 2026-11-28T21:44:27Z] alive
+[HEARTBEAT 2026-11-28T21:44:27Z] alive
+      Built vc-reader @ file:///content/work/villa/vc_reader
+Prepared 115 packages in 13m 39s
+Installed 115 packages in 246ms
+ + aiobotocore==3.9.0
+ + aiohappyeyeballs==2.7.1
+ + aiohttp==3.14.3
+ + aioitertools==0.13.0
+ + aiosignal==1.4.0
+ + annotated-types==0.8.0
+ + attrs==26.1.0
+ + botocore==1.43.56
+ + brook-cu12==0.1.0
+ + certifi==2026.7.22
+ + charset-normalizer==3.5.1
+ + click==8.4.2
+ + connected-components-3d==4.0.0
+ + contourpy==1.3.3
+ + crackle-codec==0.43.0
+ + cucim-cu12==26.8.0
+ + cuda-bindings==12.9.7
+ + cuda-pathfinder==1.6.1
+ + cuda-toolkit==12.8.1
+ + cupy-cuda12x==14.2.0
+ + cycler==0.12.1
+ + donfig==0.8.1.post1
+ + einops==0.8.2
+ + fastremap==1.20.0
+ + filelock==3.32.3
+ + fonttools==4.63.0
+ + frozenlist==1.8.0
+ + fsspec==2026.7.0
+ + google-crc32c==1.8.0
+ + idna==3.19
+ + imageio==2.37.4
+ + iniconfig==2.3.0
+ + jinja2==3.1.6
+ + jmespath==1.1.0
+ + kiwisolver==1.5.0
+ + kornia==0.8.3
+ + kornia-rs==0.1.14
+ + lazy-loader==0.6
+ + libigl==2.6.3
+ + llvmlite==0.49.0
+ + markupsafe==3.0.3
+ + matplotlib==3.11.1
+ + ml-dtypes==0.6.0
+ + mpmath==1.3.0
+ + multidict==6.7.1
+ + networkx==3.6.1
+ + numba==0.67.0
+ + numcodecs==0.16.5
+ + numpy==2.5.2
+ + nvidia-cublas-cu12==12.8.4.1
+ + nvidia-cuda-cupti-cu12==12.8.90
+ + nvidia-cuda-nvrtc-cu12==12.8.93
+ + nvidia-cuda-runtime-cu12==12.8.90
+ + nvidia-cudnn-cu12==9.19.0.56
+ + nvidia-cufft-cu12==11.3.3.83
+ + nvidia-cufile-cu12==1.13.1.3
+ + nvidia-curand-cu12==10.3.9.90
+ + nvidia-cusolver-cu12==11.7.3.90
+ + nvidia-cusparse-cu12==12.5.8.93
+ + nvidia-cusparselt-cu12==0.7.1
+ + nvidia-nccl-cu12==2.28.9
+ + nvidia-nvimgcodec-cu12==0.9.0.20
+ + nvidia-nvjitlink-cu12==12.8.93
+ + nvidia-nvshmem-cu12==3.4.5
+ + nvidia-nvtx-cu12==12.8.90
+ + opencv-python-headless==5.0.0.93
+ + opentelemetry-api==1.44.0
+ + opt-einsum==3.4.0
+ + osteoid==0.7.3
+ + packaging==26.3
+ + pillow==12.3.0
+ + platformdirs==4.11.3
+ + pluggy==1.6.0
+ + posix-ipc==1.3.2
+ + propcache==0.5.2
+ + protobuf==7.36.0
+ + pybind11==3.1.0
+ + pydantic==2.13.4
+ + pydantic-core==2.46.4
+ + pygments==2.21.0
+ + pynrrd==1.1.3
+ + pyparsing==3.3.2
+ + pyro-api==0.1.2
+ + pyro-ppl==1.9.1
+ + pytest==9.1.1
+ + python-dateutil==2.9.0.post0
+ + pyyaml==6.0.3
+ + requests==2.34.2
+ + rustworkx==0.18.1
+ + s3fs==2026.7.0
+ + scikit-image==0.26.0
+ + scipy==1.18.0
+ + sentry-sdk==2.68.0
+ + setuptools==81.0.0
+ + six==1.17.0
+ + spiral==0.1.0 (from file:///content/work/villa/spiral-fitting)
+ + sympy==1.14.0
+ + tensorstore==0.1.85
+ + threadpoolctl==3.6.0
+ + tifffile==2026.8.16
+ + torch==2.11.0+cu128
+ + torchdiffeq==0.2.5
+ + tqdm==4.70.0
+ + trimesh==5.0.0
+ + triton==3.6.0
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.4
+ + urllib3==2.7.0
+ + vc-delta3d==0.2.0
+ + vc-object-store==0.1.0 (from file:///content/work/villa/vc_object_store)
+ + vc-reader==0.1.0 (from file:///content/work/villa/vc_reader)
+ + wandb==0.28.2
+ + wrapt==2.3.0
+ + yarl==1.24.5
+ + zarr==3.3.0
+=== STAGE villa_sync END 2026-11-28T21:45:04Z duration_s=827 ===
+=== STAGE build_store_tools START 2026-11-28T21:45:04Z ===
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found SQLite3: /usr/include (found suitable version "3.45.1", minimum required is "3.37")
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13") found components: Crypto
+-- Found nlohmann_json: /usr/share/cmake/nlohmann_json/nlohmann_jsonConfig.cmake (found version "3.11.3")
+-- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1")
+-- Checking for module 'libzstd'
+--   Found libzstd, version 1.5.5
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Found OpenCV: /usr (found version "4.6.0") found components: core
+CMake Warning (dev) at /content/work/villa/vc_reader/cmake/NativeTargets.cmake:3 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+
+Call Stack (most recent call first):
+  /content/work/villa/vc_reader/CMakeLists.txt:39 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0")
+-- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "8.5.0")
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")
+-- Found SQLite3: /usr/include (found suitable version "3.45.1", minimum required is "3.24")
+-- Found TIFF: /usr/lib/x86_64-linux-gnu/libtiff.so (found version "4.5.1")
+-- Configuring done (0.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /content/work/build/vc-object-store
+[0/2] Re-checking globbed directories...
+[1/105] Building CXX object src/CMakeFiles/vc_objects.dir/SqliteRuntime.cpp.o
+[2/105] Building CXX object src/CMakeFiles/vc_objects.dir/internal/Ownership.cpp.o
+[3/105] Building CXX object src/CMakeFiles/vc_geometry.dir/geometry/PointMap.cpp.o
+[HEARTBEAT 2026-11-28T21:45:12Z] alive
+[HEARTBEAT 2026-11-28T21:45:12Z] alive
+[4/105] Building CXX object src/CMakeFiles/vc_objects.dir/internal/Schema.cpp.o
+[5/105] Building CXX object src/CMakeFiles/vc_objects.dir/internal/Sqlite.cpp.o
+[6/105] Building CXX object src/CMakeFiles/vc_objects.dir/internal/Anchors.cpp.o
+[7/105] Building CXX object src/CMakeFiles/vc_geometry.dir/geometry/TypedGeometry.cpp.o
+[8/105] Building CXX object src/CMakeFiles/vc_objects.dir/Artifacts.cpp.o
+[9/105] Building CXX object src/CMakeFiles/vc_objects.dir/Versions.cpp.o
+[10/105] Building CXX object src/CMakeFiles/vc_objects.dir/Selections.cpp.o
+[11/105] Building CXX object src/CMakeFiles/vc_objects.dir/internal/RecordOverrides.cpp.o
+[12/105] Building CXX object src/CMakeFiles/vc_objects.dir/internal/EdgeLayout.cpp.o
+[13/105] Building CXX object src/CMakeFiles/vc_objects.dir/internal/HistoricalSnapshot.cpp.o
+[14/105] Building CXX object src/CMakeFiles/vc_objects.dir/client/HostedStore.cpp.o
+[15/105] Building CXX object src/CMakeFiles/vc_objects.dir/internal/RecordSql.cpp.o
+[16/105] Building CXX object src/CMakeFiles/vc_objects.dir/internal/InitialEdges.cpp.o
+[17/105] Building CXX object src/CMakeFiles/vc_objects.dir/Uuid.cpp.o
+[18/105] Building CXX object src/CMakeFiles/vc_objects.dir/internal/EdgeSql.cpp.o
+[19/105] Building CXX object src/CMakeFiles/vc_objects.dir/internal/InitialObjects.cpp.o
+[20/105] Building CXX object src/CMakeFiles/vc_objects.dir/Wire.cpp.o
+[21/105] Building CXX object src/CMakeFiles/vc_objects.dir/internal/JsonFields.cpp.o
+[22/105] Building CXX object CMakeFiles/vc_object_import_afv.dir/apps/vc_object_import_afv.cpp.o
+[23/105] Building CXX object src/CMakeFiles/vc_objects.dir/internal/RecordJson.cpp.o
+[24/105] Building CXX object src/CMakeFiles/vc_objects.dir/Commands.cpp.o
+[25/105] Building CXX object src/CMakeFiles/vc_objects.dir/geometry/GeometryReference.cpp.o
+[26/105] Building CXX object src/CMakeFiles/vc_objects.dir/CollectionSource.cpp.o
+[27/105] Building CXX object src/CMakeFiles/vc_objects.dir/Database.cpp.o
+[28/105] Building CXX object src/CMakeFiles/vc_objects.dir/Provisioning.cpp.o
+[29/105] Building CXX object src/CMakeFiles/vc_objects.dir/PackedCollection.cpp.o
+[30/105] Building CXX object src/CMakeFiles/vc_objects.dir/InitialImport.cpp.o
+[31/105] Building CXX object src/CMakeFiles/vc_objects.dir/StoreConversion.cpp.o
+[32/105] Building CXX object src/CMakeFiles/vc_objects.dir/imports/FiberGraphSolveExtension.cpp.o
+[33/105] Building CXX object src/CMakeFiles/vc_objects.dir/imports/FiberImportExtension.cpp.o
+[34/105] Building CXX object src/CMakeFiles/vc_objects.dir/Extensions.cpp.o
+[35/105] Building CXX object src/CMakeFiles/vc_objects.dir/ExtensionHistory.cpp.o
+[36/105] Building CXX object src/CMakeFiles/vc_objects.dir/imports/AfvSource.cpp.o
+[37/105] Building CXX object src/CMakeFiles/vc_objects.dir/formats/FiberJson.cpp.o
+[38/105] Building CXX object src/CMakeFiles/vc_objects.dir/imports/FiberUvExport.cpp.o
+[HEARTBEAT 2026-11-28T21:45:57Z] alive
+[HEARTBEAT 2026-11-28T21:45:57Z] alive
+[39/105] Building CXX object src/CMakeFiles/vc_objects.dir/PackedStore.cpp.o
+[40/105] Building CXX object src/CMakeFiles/vc_objects.dir/ObjectCollection.cpp.o
+[41/105] Building CXX object src/CMakeFiles/vc_objects.dir/FetchQueue.cpp.o
+[42/105] Building CXX object src/CMakeFiles/vc_objects.dir/Transactions.cpp.o
+[43/105] Building CXX object src/CMakeFiles/vc_objects.dir/imports/FiberConstraintGraph.cpp.o
+[44/105] Building CXX object src/CMakeFiles/vc_objects.dir/Project.cpp.o
+[45/105] Building CXX object src/CMakeFiles/vc_objects.dir/imports/TrackCrossingStore.cpp.o
+[46/105] Building CXX object src/CMakeFiles/vc_objects.dir/TrackDatasets.cpp.o
+[47/105] Building CXX object src/CMakeFiles/vc_objects.dir/Lifecycle.cpp.o
+[48/105] Building CXX object src/CMakeFiles/vc_objects.dir/DraftCheckpoints.cpp.o
+[49/105] Building CXX object src/CMakeFiles/vc_objects.dir/Records.cpp.o
+[50/105] Building CXX object src/CMakeFiles/vc_objects.dir/VolumeTransforms.cpp.o
+[51/105] Building CXX object src/CMakeFiles/vc_objects.dir/StoreReader.cpp.o
+[52/105] Building CXX object src/CMakeFiles/vc_objects.dir/SourcePaths.cpp.o
+[53/105] Building CXX object src/CMakeFiles/vc_objects.dir/Metadata.cpp.o
+[54/105] Building CXX object src/CMakeFiles/vc_objects.dir/HostedSession.cpp.o
+[55/105] Building CXX object src/CMakeFiles/vc_objects.dir/SurfaceTileCache.cpp.o
+[56/105] Building CXX object src/CMakeFiles/vc_objects.dir/ObjectStoreSession.cpp.o
+[57/105] Building CXX object src/CMakeFiles/vc_objects.dir/Snapshots.cpp.o
+[58/105] Building CXX object src/CMakeFiles/vc_objects.dir/spatial/SurfaceTiles.cpp.o
+[59/105] Building CXX object src/CMakeFiles/vc_objects.dir/SurfaceDrafts.cpp.o
+[60/105] Building CXX object src/CMakeFiles/vc_objects.dir/SurfaceProximity.cpp.o
+[61/105] Building CXX object src/CMakeFiles/vc_objects.dir/Spatial.cpp.o
+[62/105] Building CXX object src/CMakeFiles/vc_objects.dir/VolumeUmbilicus.cpp.o
+[63/105] Building CXX object src/CMakeFiles/vc_objects.dir/History.cpp.o
+[64/105] Building CXX object src/CMakeFiles/vc_objects.dir/ObjectCopy.cpp.o
+[65/105] Building CXX object src/CMakeFiles/vc_objects.dir/GeometryRegion.cpp.o
+[66/105] Building CXX object src/CMakeFiles/vc_objects.dir/UmbilicusFile.cpp.o
+[67/105] Building CXX object src/CMakeFiles/vc_objects.dir/ToolObjects.cpp.o
+[68/105] Building CXX object src/CMakeFiles/vc_objects.dir/SurfaceGrid.cpp.o
+[69/105] Building CXX object src/CMakeFiles/vc_objects.dir/Queries.cpp.o
+[70/105] Building CXX object src/CMakeFiles/vc_objects.dir/SurfaceCreate.cpp.o
+[71/105] Building CXX object src/CMakeFiles/vc_objects.dir/geometry/DependencyIndex.cpp.o
+[HEARTBEAT 2026-11-28T21:46:42Z] alive
+[HEARTBEAT 2026-11-28T21:46:42Z] alive
+[72/105] Building CXX object src/CMakeFiles/vc_objects.dir/AttachedDocument.cpp.o
+[73/105] Building CXX object src/CMakeFiles/vc_objects.dir/geometry/GeometryViews.cpp.o
+[74/105] Building CXX object src/CMakeFiles/vc_objects.dir/imports/SourceIdentityIndex.cpp.o
+[75/105] Building CXX object src/CMakeFiles/vc_objects.dir/geometry/SharedGeometry.cpp.o
+[76/105] Building CXX object src/CMakeFiles/vc_objects.dir/geometry/GeometryIngestBatch.cpp.o
+[77/105] Building CXX object src/CMakeFiles/vc_objects.dir/imports/SourceRelationships.cpp.o
+[78/105] Building CXX object src/CMakeFiles/vc_objects.dir/relationships/RelationshipInputs.cpp.o
+[79/105] Building CXX object src/CMakeFiles/vc_objects.dir/geometry/GeometryEdits.cpp.o
+[80/105] Building CXX object src/CMakeFiles/vc_objects.dir/geometry/SequenceMetadata.cpp.o
+[81/105] Building CXX object src/CMakeFiles/vc_objects.dir/geometry/GeometryDelta.cpp.o
+[82/105] Building CXX object src/CMakeFiles/vc_objects.dir/geometry/StructuralGeometry.cpp.o
+[83/105] Building CXX object src/reader/CMakeFiles/vc_reader_catalog.dir/src/cpp/platform_io.cpp.o
+[84/105] Building CXX object src/reader/CMakeFiles/vc_reader_sftp.dir/src/cpp/sftp/fetch.cpp.o
+[85/105] Building CXX object src/reader/CMakeFiles/vc_reader_sftp.dir/src/cpp/sftp/sftp.cpp.o
+[86/105] Building CXX object src/reader/CMakeFiles/vc_reader_sftp.dir/src/cpp/sftp/ssh_process.cpp.o
+[87/105] Linking CXX static library src/reader/libvc_reader_sftp.a
+[88/105] Building CXX object src/reader/CMakeFiles/vc_reader_catalog.dir/src/cpp/s3_listing.cpp.o
+[89/105] Building CXX object src/reader/CMakeFiles/vc_reader_catalog.dir/src/cpp/publication.cpp.o
+[90/105] Building CXX object src/CMakeFiles/vc_objects.dir/relationships/EdgeGeometry.cpp.o
+[91/105] Building CXX object src/reader/CMakeFiles/vc_reader_catalog.dir/src/cpp/registrations.cpp.o
+[92/105] Building CXX object src/CMakeFiles/vc_objects.dir/relationships/Edges.cpp.o
+[93/105] Building CXX object src/CMakeFiles/vc_objects.dir/geometry/GeometryReader.cpp.o
+[94/105] Building CXX object src/CMakeFiles/vc_objects.dir/geometry/Geometry.cpp.o
+[95/105] Building CXX object src/CMakeFiles/vc_objects.dir/relationships/Traversal.cpp.o
+[96/105] Building CXX object src/reader/CMakeFiles/vc_reader_catalog.dir/src/cpp/disk_budget.cpp.o
+[97/105] Building CXX object src/reader/CMakeFiles/vc_reader_catalog.dir/src/cpp/catalog.cpp.o
+[98/105] Building CXX object src/reader/CMakeFiles/vc_reader_catalog.dir/src/cpp/catalog_io.cpp.o
+[99/105] Building CXX object src/reader/CMakeFiles/vc_reader_catalog.dir/src/cpp/http_session.cpp.o
+[100/105] Building CXX object src/reader/CMakeFiles/vc_reader_catalog.dir/src/cpp/sources.cpp.o
+[101/105] Building CXX object src/reader/CMakeFiles/vc_reader_catalog.dir/src/cpp/browsing.cpp.o
+[102/105] Linking CXX static library src/reader/libvc_reader_catalog.a
+[103/105] Linking CXX static library src/libvc_geometry.a
+[104/105] Linking CXX static library src/libvc_objects.a
+[105/105] Linking CXX executable bin/vc_object_import_afv
+/content/work/build/vc-object-store/bin/vc_object_import_afv
+=== STAGE build_store_tools END 2026-11-28T21:47:19Z duration_s=135 ===
+=== STAGE rclone_inputs START 2026-11-28T21:47:19Z ===
+2026/11/28 21:47:19 INFO  : Starting transaction limiter: max 8 transactions/s with burst 1
+2026/11/28 21:47:19 NOTICE: Config file "/root/.config/rclone/rclone.conf" not found - using defaults
+2026/11/28 21:47:20 INFO  : umbilicus.json: Copied (new)
+[HEARTBEAT 2026-11-28T21:47:27Z] alive
+[HEARTBEAT 2026-11-28T21:47:27Z] alive
+2026/11/28 21:47:49 INFO  :     2.793 GiB / 10.363 GiB, 27%, 96.340 MiB/s, ETA 1m20s
+[HEARTBEAT 2026-11-28T21:48:12Z] alive
+[HEARTBEAT 2026-11-28T21:48:12Z] alive
+2026/11/28 21:48:19 INFO  :     5.766 GiB / 10.363 GiB, 56%, 103.389 MiB/s, ETA 45s
+2026/11/28 21:48:49 INFO  :     9.223 GiB / 10.363 GiB, 89%, 104.892 MiB/s, ETA 11s
+[HEARTBEAT 2026-11-28T21:48:57Z] alive
+[HEARTBEAT 2026-11-28T21:48:57Z] alive
+2026/11/28 21:49:19 INFO  :     9.973 GiB / 10.363 GiB, 96%, 29.605 MiB/s, ETA 13s
+[HEARTBEAT 2026-11-28T21:49:42Z] alive
+[HEARTBEAT 2026-11-28T21:49:42Z] alive
+2026/11/28 21:49:49 INFO  :    10.247 GiB / 10.363 GiB, 99%, 11.528 MiB/s, ETA 10s
+2026/11/28 21:50:04 INFO  : fibers.afv: Multi-thread Copied (new)
+2026/11/28 21:50:04 INFO  :    10.363 GiB / 10.363 GiB, 100%, 9.409 MiB/s, ETA 0s
+-rw-r--r-- 1 root root 11G Oct 13 03:43 /content/work/data/phercparis4/fibers.afv
+-rw-r--r-- 1 root root 13K May 24  2026 /content/work/data/phercparis4/umbilicus.json
+c5f30b0d135c1d333f8170e592079a3d5a636e0071c0dcce560eecebb0ee2602  /content/work/data/phercparis4/umbilicus.json
+=== STAGE rclone_inputs END 2026-11-28T21:50:04Z duration_s=165 ===
+=== STAGE import_100k_s1 START 2026-11-28T21:50:04Z ===
+{"constraints":0,"elapsed_seconds":5.002928839,"fibers":41738,"shards":1,"stage":"uuid_shard_import"}
+{"constraints":0,"elapsed_seconds":10.030852589,"fibers":81820,"shards":1,"stage":"uuid_shard_import"}
+{
+  "background_flush": true,
+  "batch_bytes": 8388608,
+  "batch_size": 1024,
+  "constraint_extension_rows": 0,
+  "constraint_import_seconds": 0.0,
+  "constraint_limit": 0,
+  "constraint_metadata_json_bytes": 0,
+  "constraint_source_read_seconds": 2.88e-06,
+  "constraints": 0,
+  "constraints_imported": false,
+  "end_to_end_seconds": 16.129039255,
+  "estimate_basis": "linear record-count projection, source preparation included; not a full-volume measurement",
+  "estimated_full_import_seconds": 149.45133377460385,
+  "fiber_source_extension_rows": 100000,
+  "fibers": 100000,
+  "geometry_bytes": 1015581384,
+  "ingestion_seconds": 13.192982373,
+  "initial_batch": true,
+  "manifest_seconds": 6.9e-08,
+  "memory_first": false,
+  "metadata_json_bytes": 6700000,
+  "mode": "geometry",
+  "native_import_seconds": 12.038756514000001,
+  "output": "/content/work/store-100k/store.vcobj",
+  "output_bytes": 1334640640,
+  "packed": false,
+  "peak_rss_bytes": 1998675968,
+  "per_reader": [
+    {
+      "constraints": 0,
+      "edge_mmap_bytes": 0,
+      "edge_seconds": 3.17e-07,
+      "edge_tasks": 0,
+      "fiber_mmap_bytes": 0,
+      "fibers": 32729,
+      "object_seconds": 1.3436377629999985,
+      "object_tasks": 194,
+      "phase_nanoseconds": {},
+      "points": 12977970,
+      "queue_wait_seconds": 9.178539111000001,
+      "reader": 0
+    },
+    {
+      "constraints": 0,
+      "edge_mmap_bytes": 0,
+      "edge_seconds": 1.808e-06,
+      "edge_tasks": 0,
+      "fiber_mmap_bytes": 0,
+      "fibers": 24113,
+      "object_seconds": 1.0776268759999965,
+      "object_tasks": 154,
+      "phase_nanoseconds": {},
+      "points": 10316452,
+      "queue_wait_seconds": 9.610609705000003,
+      "reader": 1
+    },
+    {
+      "constraints": 0,
+      "edge_mmap_bytes": 0,
+      "edge_seconds": 3.2e-07,
+      "edge_tasks": 0,
+      "fiber_mmap_bytes": 0,
+      "fibers": 28665,
+      "object_seconds": 1.256913913,
+      "object_tasks": 191,
+      "phase_nanoseconds": {},
+      "points": 12789629,
+      "queue_wait_seconds": 9.529159125,
+      "reader": 2
+    },
+    {
+      "constraints": 0,
+      "edge_mmap_bytes": 0,
+      "edge_seconds": 4.35e-07,
+      "edge_tasks": 0,
+      "fiber_mmap_bytes": 0,
+      "fibers": 14493,
+      "object_seconds": 0.6718936429999971,
+      "object_tasks": 94,
+      "phase_nanoseconds": {},
+      "points": 6231840,
+      "queue_wait_seconds": 9.772912587000002,
+      "reader": 3
+    }
+  ],
+  "per_shard": [
+    {
+      "constraints": 0,
+      "creation_seconds": 0.014534752,
+      "fibers": 100000,
+      "native_import_seconds": 12.038756514000001,
+      "phase_nanoseconds": {},
+      "points": 42315891,
+      "seal_commit_seconds": 0.940834597,
+      "shard": 0
+    }
+  ],
+  "persistence_seconds": 2.816152044,
+  "points": 42315891,
+  "queue_bytes": 134217728,
+  "readback_verified": false,
+  "readers": 4,
+  "seal_seconds": 0.940834597,
+  "shards": 1,
+  "source": "/content/work/data/phercparis4/fibers.afv",
+  "source_cache_bytes": 134217728,
+  "source_metadata_json_bytes": 1578,
+  "source_mmap_bytes": 0,
+  "source_open_seconds": 0.000945037,
+  "source_pipeline_seconds": 10.786073358,
+  "source_pipeline_timing": "maximum reader elapsed time including queue backpressure; overlaps native ingestion",
+  "source_read_seconds": 4.350072194999992,
+  "source_read_timing": "reader-worker preparation sum (decode/UUID/batching), excludes queue push time",
+  "source_uuid": "1482bcc8-f93e-4c3b-b380-2ddf369318f4",
+  "sql_batch_rows": 1,
+  "sqlite_cache_bytes": 67108864,
+  "sqlite_memory_statistics": true,
+  "sqlite_pagecache_bulk_bytes": 0,
+  "stage": "complete",
+  "store_uuid": "ca3a962b-e38c-4a74-8094-496159d4d961",
+  "total_seconds": 16.051049966,
+  "uuid_hash_routing": true,
+  "validation_seconds": 0.0
+}
+-rw-r--r-- 1 root root 3.7K Nov 28 21:50 /content/work/store-100k/report.json
+-rw-r--r-- 1 root root 1.3G Nov 28 21:50 /content/work/store-100k/store.vcobj
+{
+  "background_flush": true,
+  "batch_bytes": 8388608,
+  "batch_size": 1024,
+  "constraint_extension_rows": 0,
+  "constraint_import_seconds": 0.0,
+  "constraint_limit": 0,
+  "constraint_metadata_json_bytes": 0,
+  "constraint_source_read_seconds": 2.88e-06,
+  "constraints": 0,
+  "constraints_imported": false,
+  "end_to_end_seconds": 16.129039255,
+  "estimate_basis": "linear record-count projection, source preparation included; not a full-volume measurement",
+  "estimated_full_import_seconds": 149.45133377460385,
+  "fiber_source_extension_rows": 100000,
+  "fibers": 100000,
+  "geometry_bytes": 1015581384,
+  "ingestion_seconds": 13.192982373,
+  "initial_batch": true,
+  "manifest_seconds": 6.9e-08,
+  "memory_first": false,
+  "metadata_json_bytes": 6700000,
+  "mode": "geometry",
+  "native_import_seconds": 12.038756514000001,
+  "output": "/content/work/store-100k/store.vcobj",
+  "output_bytes": 1334640640,
+  "packed": false,
+  "peak_rss_bytes": 1998675968,
+  "per_reader": [
+    {
+      "constraints": 0,
+      "edge_mmap_bytes": 0,
+      "edge_seconds": 3.17e-07,
+      "edge_tasks": 0,
+      "fiber_mmap_bytes": 0,
+      "fibers": 32729,
+      "object_seconds": 1.3436377629999985,
+      "object_tasks": 194,
+      "phase_nanoseconds": {},
+      "points": 12977970,
+      "queue_wait_seconds": 9.178539111000001,
+      "reader": 0
+    },
+    {
+      "constraints": 0,
+      "edge_mmap_bytes": 0,
+      "edge_seconds": 1.808e-06,
+      "edge_tasks": 0,
+      "fiber_mmap_bytes": 0,
+      "fibers": 24113,
+      "object_seconds": 1.0776268759999965,
+      "object_tasks": 154,
+      "phase_nanoseconds": {},
+      "points": 10316452,
+      "queue_wait_seconds": 9.610609705000003,
+      "reader": 1
+    },
+    {
+      "constraints": 0,
+      "edge_mmap_bytes": 0,
+      "edge_seconds": 3.2e-07,
+      "edge_tasks": 0,
+      "fiber_mmap_bytes": 0,
+      "fibers": 28665,
+      "object_seconds": 1.256913913,
+      "object_tasks": 191,
+      "phase_nanoseconds": {},
+      "points": 12789629,
+      "queue_wait_seconds": 9.529159125,
+      "reader": 2
+    },
+    {
+      "constraints": 0,
+      "edge_mmap_bytes": 0,
+      "edge_seconds": 4.35e-07,
+      "edge_tasks": 0,
+      "fiber_mmap_bytes": 0,
+      "fibers": 14493,
+      "object_seconds": 0.6718936429999971,
+      "object_tasks": 94,
+      "phase_nanoseconds": {},
+      "points": 6231840,
+      "queue_wait_seconds": 9.772912587000002,
+      "reader": 3
+    }
+  ],
+  "per_shard": [
+    {
+      "constraints": 0,
+      "creation_seconds": 0.014534752,
+      "fibers": 100000,
+      "native_import_seconds": 12.038756514000001,
+      "phase_nanoseconds": {},
+      "points": 42315891,
+      "seal_commit_seconds": 0.940834597,
+      "shard": 0
+    }
+  ],
+  "persistence_seconds": 2.816152044,
+  "points": 42315891,
+  "queue_bytes": 134217728,
+  "readback_verified": false,
+  "readers": 4,
+  "seal_seconds": 0.940834597,
+  "shards": 1,
+  "source": "/content/work/data/phercparis4/fibers.afv",
+  "source_cache_bytes": 134217728,
+  "source_metadata_json_bytes": 1578,
+  "source_mmap_bytes": 0,
+  "source_open_seconds": 0.000945037,
+  "source_pipeline_seconds": 10.786073358,
+  "source_pipeline_timing": "maximum reader elapsed time including queue backpressure; overlaps native ingestion",
+  "source_read_seconds": 4.350072194999992,
+  "source_read_timing": "reader-worker preparation sum (decode/UUID/batching), excludes queue push time",
+  "source_uuid": "1482bcc8-f93e-4c3b-b380-2ddf369318f4",
+  "sql_batch_rows": 1,
+  "sqlite_cache_bytes": 67108864,
+  "sqlite_memory_statistics": true,
+  "sqlite_pagecache_bulk_bytes": 0,
+  "stage": "complete",
+  "store_uuid": "ca3a962b-e38c-4a74-8094-496159d4d961",
+  "total_seconds": 16.051049966,
+  "uuid_hash_routing": true,
+  "validation_seconds": 0.0
+}
+
+=== STAGE import_100k_s1 END 2026-11-28T21:50:20Z duration_s=16 ===
+=== STAGE verify_window START 2026-11-28T21:50:20Z ===
+VERIFY_WINDOW_JSON={"n_checked": 100000, "z0": 7000.0, "z1": 7200.0, "n_crossing_window": 37895, "z_fit_min_overall": 7000.0, "z_fit_max_overall": 16999.99609375, "store_opened_ro": true}
+=== STAGE verify_window END 2026-11-28T21:50:24Z duration_s=4 ===
+=== CHAIN END (SKIP_FIT) 2026-11-28T21:50:24Z ===
+=== STAGE rclone_normals START 2026-11-28T21:50:24Z ===
+2026/11/28 21:50:24 INFO  : Starting transaction limiter: max 8 transactions/s with burst 1
+2026/11/28 21:50:24 NOTICE: Config file "/root/.config/rclone/rclone.conf" not found - using defaults
+2026/11/28 21:50:25 INFO  : meta.json: Copied (new)
+2026/11/28 21:50:25 INFO  : brick_coords.npy: Copied (new)
+2026/11/28 21:50:27 INFO  : table.npy: Copied (new)
+[HEARTBEAT 2026-11-28T21:50:27Z] alive
+2026/11/28 21:50:54 INFO  :     5.342 GiB / 9.518 GiB, 56%, 186.378 MiB/s, ETA 22s
+[HEARTBEAT 2026-11-28T21:51:12Z] alive
+2026/11/28 21:51:24 INFO  :     9.153 GiB / 9.518 GiB, 96%, 121.538 MiB/s, ETA 3s
+2026/11/28 21:51:30 INFO  : channel_0.u8: Multi-thread Copied (new)
+2026/11/28 21:51:41 INFO  : channel_1.u8: Multi-thread Copied (new)
+2026/11/28 21:51:41 INFO  :     9.518 GiB / 9.518 GiB, 100%, 53.557 MiB/s, ETA 0s
+=== STAGE fit_s2_fp64_norm START 2026-11-28T21:51:41Z seed=2 fp=64 ===
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T21:51:57Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T21:52:42Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T21:53:27Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T21:54:12Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T21:54:57Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T21:55:42Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T21:56:27Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T21:57:12Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T21:57:57Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T21:58:42Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T21:59:27Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:00:12Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:00:57Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:01:42Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:02:27Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:03:12Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:03:57Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:04:42Z] alive
+[HEARTBEAT 2026-11-28T22:05:27Z] alive
+[HEARTBEAT 2026-11-28T22:06:12Z] alive
+[HEARTBEAT 2026-11-28T22:06:57Z] alive
+[HEARTBEAT 2026-11-28T22:07:42Z] alive
+[HEARTBEAT 2026-11-28T22:08:27Z] alive
+[HEARTBEAT 2026-11-28T22:09:12Z] alive
+[HEARTBEAT 2026-11-28T22:09:57Z] alive
+[HEARTBEAT 2026-11-28T22:10:42Z] alive
+[HEARTBEAT 2026-11-28T22:11:27Z] alive
+[HEARTBEAT 2026-11-28T22:12:12Z] alive
+[HEARTBEAT 2026-11-28T22:12:57Z] alive
+[HEARTBEAT 2026-11-28T22:13:42Z] alive
+[HEARTBEAT 2026-11-28T22:14:27Z] alive
+[HEARTBEAT 2026-11-28T22:15:12Z] alive
+[HEARTBEAT 2026-11-28T22:15:57Z] alive
+[HEARTBEAT 2026-11-28T22:16:42Z] alive
+[HEARTBEAT 2026-11-28T22:17:27Z] alive
+[HEARTBEAT 2026-11-28T22:18:12Z] alive
+[HEARTBEAT 2026-11-28T22:18:57Z] alive
+fit_end 2026-11-28T22:19:15Z code=0 reason=completed duration_s=1654
+SUMMARY_JSON={"fit_code": 0, "stop_reason": "completed", "fit_duration_s": 1654, "metrics_lines": 51, "sec_per_step_wall": 32.4314, "vram_peak_mib": 1014.0, "first_metric": {"iteration": 0, "metrics": {"total_loss": 40.75542449951172, "nonfinite_grad_steps": 0.0, "nonfinite_grad_steps/dr_per_winding_logit": 0.0, "nonfinite_grad_steps/linear_logits": 0.0, "nonfinite_grad_steps/flow_field.flows.0": 0.0, "nonfinite_grad_steps/flow_field.flows.1": 0.0, "nonfinite_grad_steps/gap_expander_params.logits": 0.0, "umbilicus_loss": 8.054425239562988, "sym_dirichlet_loss": 0.11128807067871094, "dense_normals_loss": 24.745180130004883, "min_spacing_loss": 0.0, "unattached_pcl_radius_loss": 7.844531059265137, "unattached_pcl_dt_loss": 0.0, "flow_field_low_res_lr_scale": 1.0, "flow_field_high_res_lr_scale": 0.2, "run_dt_suppressed": 0.0, "lasagna_normal_gather_seconds": 0.000761572000101296, "lasagna_normal_resident_bricks": 3357, "lasagna_normal_resident_mib": 209.8125, "min_spacing_active_fraction": 0.0, "min_spacing_gap_p10": 16.0, "min_spacing_gap_p50": 16.0, "min_spacing_gap_p90": 16.0, "min_spacing_ell_gap_mean": 2.7725889682769775, "min_spacing_violation_depth_mean": 0.0}}, "last_metric": {"iteration": 10000, "metrics": {"total_loss": 19.011173248291016, "nonfinite_grad_steps": 0.0, "nonfinite_grad_steps/dr_per_winding_logit": 0.0, "nonfinite_grad_steps/linear_logits": 0.0, "nonfinite_grad_steps/flow_field.flows.0": 0.0, "nonfinite_grad_steps/flow_field.flows.1": 0.0, "nonfinite_grad_steps/gap_expander_params.logits": 0.0, "umbilicus_loss": 0.007369867525994778, "sym_dirichlet_loss": 3.5795435905456543, "dense_normals_loss": 5.624356746673584, "min_spacing_loss": 0.0, "unattached_pcl_radius_loss": 9.79990291595459, "unattached_pcl_dt_loss": 0.0, "flow_field_low_res_lr_scale": 1.0, "flow_field_high_res_lr_scale": 0.2, "run_dt_suppressed": 0.0, "lasagna_normal_gather_seconds": 0.0003393010001673247, "lasagna_normal_resident_bricks": 3357, "lasagna_normal_resident_mib": 209.8125, "min_spacing_active_fraction": 0.0, "min_spacing_gap_p10": 15.242499351501465, "min_spacing_gap_p50": 16.29852294921875, "min_spacing_gap_p90": 17.388654708862305, "min_spacing_ell_gap_mean": 2.7908196449279785, "min_spacing_violation_depth_mean": 0.0}}, "files": {"cpu.log": {"bytes": 44991, "sha256": "e640ae75ba919e393e6655e9a840e35ab8f0ae412d910562a5683f3137595c47"}, "metrics.jsonl": {"bytes": 53859, "sha256": "c8d9cd4aaa30639660078a04edfcae8db140a86f8943f9c53eb5b05da7f5dace"}, "non_liftable_patches.txt": {"bytes": 0, "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}, "object_store_inputs.json": {"bytes": 73102134, "sha256": "ea9d3464156ac2ef6a94f06d3431b38f0d79ceca6e86d4cfea4dc9c3addacb2e"}, "overrides.txt": {"bytes": 546, "sha256": "50c8ffb64f1dcac3537984422e8ed293cbe9a63707cffe76c6059033ea6768f7"}, "run.log": {"bytes": 25521, "sha256": "4f6cf031e5c7a92bd552de94b2f840417aadff609f8bc05dd509293938e77cca"}, "satisfaction_metrics_fitted.json": {"bytes": 727, "sha256": "dd747498bff77cd5f2fd766119464b75165b440c3c89428f4740a1430581eba8"}, "satisfied_fitted.json": {"bytes": 5939660, "sha256": "a93150fbbfc7b61ecc0f9bf4f8c69a5e953c701202435b572e32796353f3b8bd"}, "time.txt": {"bytes": 967, "sha256": "327a0234a096653b6c38c535df2aca038a190d57ed2a388f41de125dbc0c3f98"}, "vram.csv": {"bytes": 12955, "sha256": "400b6886d64340632b9ec387e2eee73152a95cc61ab6f80d5d67f8381625c656"}}}
+=== STAGE fit_s2_fp32_norm START 2026-11-28T22:19:15Z seed=2 fp=32 ===
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:19:42Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:20:27Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:21:12Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:21:57Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:22:42Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:23:27Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s2_fp32_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:24:12Z] alive
+[HEARTBEAT 2026-11-28T22:24:57Z] alive
+[HEARTBEAT 2026-11-28T22:25:42Z] alive
+[HEARTBEAT 2026-11-28T22:26:27Z] alive
+[HEARTBEAT 2026-11-28T22:27:12Z] alive
+[HEARTBEAT 2026-11-28T22:27:57Z] alive
+[HEARTBEAT 2026-11-28T22:28:42Z] alive
+[HEARTBEAT 2026-11-28T22:29:27Z] alive
+[HEARTBEAT 2026-11-28T22:30:12Z] alive
+[HEARTBEAT 2026-11-28T22:30:57Z] alive
+[HEARTBEAT 2026-11-28T22:31:42Z] alive
+[HEARTBEAT 2026-11-28T22:32:27Z] alive
+fit_end 2026-11-28T22:32:41Z code=0 reason=completed duration_s=806
+SUMMARY_JSON={"fit_code": 0, "stop_reason": "completed", "fit_duration_s": 806, "metrics_lines": 51, "sec_per_step_wall": 15.8039, "vram_peak_mib": 1014.0, "first_metric": {"iteration": 0, "metrics": {"total_loss": 40.75542449951172, "nonfinite_grad_steps": 0.0, "nonfinite_grad_steps/dr_per_winding_logit": 0.0, "nonfinite_grad_steps/linear_logits": 0.0, "nonfinite_grad_steps/flow_field.flows.0": 0.0, "nonfinite_grad_steps/flow_field.flows.1": 0.0, "nonfinite_grad_steps/gap_expander_params.logits": 0.0, "umbilicus_loss": 8.054425239562988, "sym_dirichlet_loss": 0.11128807067871094, "dense_normals_loss": 24.745180130004883, "min_spacing_loss": 0.0, "unattached_pcl_radius_loss": 7.844531059265137, "unattached_pcl_dt_loss": 0.0, "flow_field_low_res_lr_scale": 1.0, "flow_field_high_res_lr_scale": 0.2, "run_dt_suppressed": 0.0, "lasagna_normal_gather_seconds": 0.0007136899998840818, "lasagna_normal_resident_bricks": 3357, "lasagna_normal_resident_mib": 209.8125, "min_spacing_active_fraction": 0.0, "min_spacing_gap_p10": 16.0, "min_spacing_gap_p50": 16.0, "min_spacing_gap_p90": 16.0, "min_spacing_ell_gap_mean": 2.7725889682769775, "min_spacing_violation_depth_mean": 0.0}}, "last_metric": {"iteration": 10000, "metrics": {"total_loss": 18.96582794189453, "nonfinite_grad_steps": 0.0, "nonfinite_grad_steps/dr_per_winding_logit": 0.0, "nonfinite_grad_steps/linear_logits": 0.0, "nonfinite_grad_steps/flow_field.flows.0": 0.0, "nonfinite_grad_steps/flow_field.flows.1": 0.0, "nonfinite_grad_steps/gap_expander_params.logits": 0.0, "umbilicus_loss": 0.009025613777339458, "sym_dirichlet_loss": 3.765073776245117, "dense_normals_loss": 5.945448398590088, "min_spacing_loss": 0.0, "unattached_pcl_radius_loss": 9.2462797164917, "unattached_pcl_dt_loss": 0.0, "flow_field_low_res_lr_scale": 1.0, "flow_field_high_res_lr_scale": 0.2, "run_dt_suppressed": 0.0, "lasagna_normal_gather_seconds": 0.00029275399992911844, "lasagna_normal_resident_bricks": 3357, "lasagna_normal_resident_mib": 209.8125, "min_spacing_active_fraction": 0.0, "min_spacing_gap_p10": 15.290948867797852, "min_spacing_gap_p50": 16.342784881591797, "min_spacing_gap_p90": 17.483688354492188, "min_spacing_ell_gap_mean": 2.794358491897583, "min_spacing_violation_depth_mean": 0.0}}, "files": {"cpu.log": {"bytes": 22046, "sha256": "1203f531b745213dfa673229d4e203257429eaed42e3e8966dcb93fe03d3750e"}, "metrics.jsonl": {"bytes": 53877, "sha256": "4c78596de89aab2bd5bbe4b13bf862e403cbb08ec80d93114221f3c0e3d25844"}, "non_liftable_patches.txt": {"bytes": 0, "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}, "object_store_inputs.json": {"bytes": 73102134, "sha256": "ea9d3464156ac2ef6a94f06d3431b38f0d79ceca6e86d4cfea4dc9c3addacb2e"}, "overrides.txt": {"bytes": 546, "sha256": "50c8ffb64f1dcac3537984422e8ed293cbe9a63707cffe76c6059033ea6768f7"}, "run.log": {"bytes": 22911, "sha256": "f99b851970844d9df6e2b05e6c71815fc451649f6759501af8aea27eb479b8c5"}, "satisfaction_metrics_fitted.json": {"bytes": 728, "sha256": "e27ecd530a23efe8590121fa024a29adc9f9771e34d5e3e20e66e1f07552191c"}, "satisfied_fitted.json": {"bytes": 5941120, "sha256": "85f032aa1e6766cb38ea385ec71dd8f15b0f758db538c1551a9bd2e1caccef0b"}, "time.txt": {"bytes": 963, "sha256": "9678f2d873929acab46201481af11cab18e93e3c167c1eb48c841e48d44f5367"}, "vram.csv": {"bytes": 6370, "sha256": "47961ae23b40bbd9205feda3d1988244c8ea172b5428e56f15a15d2a2979bad0"}}}
+=== STAGE fit_s3_fp64_norm START 2026-11-28T22:32:41Z seed=3 fp=64 ===
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:33:12Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:33:57Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:34:42Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:35:27Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:36:12Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:36:57Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp64_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:37:42Z] alive
+[HEARTBEAT 2026-11-28T22:38:27Z] alive
+[HEARTBEAT 2026-11-28T22:39:12Z] alive
+[HEARTBEAT 2026-11-28T22:39:57Z] alive
+[HEARTBEAT 2026-11-28T22:40:42Z] alive
+[HEARTBEAT 2026-11-28T22:41:27Z] alive
+[HEARTBEAT 2026-11-28T22:42:12Z] alive
+[HEARTBEAT 2026-11-28T22:42:57Z] alive
+[HEARTBEAT 2026-11-28T22:43:42Z] alive
+[HEARTBEAT 2026-11-28T22:44:27Z] alive
+[HEARTBEAT 2026-11-28T22:45:12Z] alive
+fit_end 2026-11-28T22:45:57Z code=0 reason=completed duration_s=796
+[HEARTBEAT 2026-11-28T22:45:57Z] alive
+SUMMARY_JSON={"fit_code": 0, "stop_reason": "completed", "fit_duration_s": 796, "metrics_lines": 51, "sec_per_step_wall": 15.6078, "vram_peak_mib": 1014.0, "first_metric": {"iteration": 0, "metrics": {"total_loss": 51.356327056884766, "nonfinite_grad_steps": 0.0, "nonfinite_grad_steps/dr_per_winding_logit": 0.0, "nonfinite_grad_steps/linear_logits": 0.0, "nonfinite_grad_steps/flow_field.flows.0": 0.0, "nonfinite_grad_steps/flow_field.flows.1": 0.0, "nonfinite_grad_steps/gap_expander_params.logits": 0.0, "umbilicus_loss": 8.054425239562988, "sym_dirichlet_loss": 0.12230582535266876, "dense_normals_loss": 25.498699188232422, "min_spacing_loss": 0.0, "unattached_pcl_radius_loss": 17.680896759033203, "unattached_pcl_dt_loss": 0.0, "flow_field_low_res_lr_scale": 1.0, "flow_field_high_res_lr_scale": 0.2, "run_dt_suppressed": 0.0, "lasagna_normal_gather_seconds": 0.0007188889994722558, "lasagna_normal_resident_bricks": 3357, "lasagna_normal_resident_mib": 209.8125, "min_spacing_active_fraction": 0.0, "min_spacing_gap_p10": 16.0, "min_spacing_gap_p50": 16.0, "min_spacing_gap_p90": 16.0, "min_spacing_ell_gap_mean": 2.7725889682769775, "min_spacing_violation_depth_mean": 0.0}}, "last_metric": {"iteration": 10000, "metrics": {"total_loss": 21.276145935058594, "nonfinite_grad_steps": 0.0, "nonfinite_grad_steps/dr_per_winding_logit": 0.0, "nonfinite_grad_steps/linear_logits": 0.0, "nonfinite_grad_steps/flow_field.flows.0": 0.0, "nonfinite_grad_steps/flow_field.flows.1": 0.0, "nonfinite_grad_steps/gap_expander_params.logits": 0.0, "umbilicus_loss": 0.004526176489889622, "sym_dirichlet_loss": 3.414196729660034, "dense_normals_loss": 6.345264434814453, "min_spacing_loss": 0.0, "unattached_pcl_radius_loss": 11.51215934753418, "unattached_pcl_dt_loss": 0.0, "flow_field_low_res_lr_scale": 1.0, "flow_field_high_res_lr_scale": 0.2, "run_dt_suppressed": 0.0, "lasagna_normal_gather_seconds": 0.000278023000646499, "lasagna_normal_resident_bricks": 3357, "lasagna_normal_resident_mib": 209.8125, "min_spacing_active_fraction": 0.0, "min_spacing_gap_p10": 15.225214004516602, "min_spacing_gap_p50": 16.34029769897461, "min_spacing_gap_p90": 17.475543975830078, "min_spacing_ell_gap_mean": 2.7930893898010254, "min_spacing_violation_depth_mean": 0.0}}, "files": {"cpu.log": {"bytes": 22036, "sha256": "96bd2e779f2e0fce9d355d357fcee69a6c13dfbef4c5455ea028fe410d562e60"}, "metrics.jsonl": {"bytes": 53873, "sha256": "5e66a5fb84c41ccc9b23df3b514e20e9b29fbc611510aa219e8669fc1d50176a"}, "non_liftable_patches.txt": {"bytes": 0, "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}, "object_store_inputs.json": {"bytes": 73102134, "sha256": "ea9d3464156ac2ef6a94f06d3431b38f0d79ceca6e86d4cfea4dc9c3addacb2e"}, "overrides.txt": {"bytes": 546, "sha256": "6b89b577d44b878f3478216a3bd110fbfebf0fbaadef60124f4da6e97a1f3559"}, "run.log": {"bytes": 22911, "sha256": "f8ee1af334308acb558c6797ff2f94140dbe9b9e8ae5d2dff82a6bebf874c036"}, "satisfaction_metrics_fitted.json": {"bytes": 728, "sha256": "327b3b8968453166ad0f0cea9df31c184bf55782e49a5caf8c9c88fa2a96b24b"}, "satisfied_fitted.json": {"bytes": 5940123, "sha256": "b527a73a1f76abf3494b9659e3f4db05fd727927d35aa80feb197f9431a17d99"}, "time.txt": {"bytes": 957, "sha256": "27b3b6a9742c5a3819dce683c42a64affd10569884b97ac7d8bfaa0c71e58db0"}, "vram.csv": {"bytes": 6296, "sha256": "81cbc4943b2c7381bb6d9758e4b296f171eb75f2b35f55b184879e9736fc91dc"}}}
+=== STAGE fit_s3_fp32_norm START 2026-11-28T22:45:57Z seed=3 fp=32 ===
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:46:42Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:47:27Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:48:12Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:48:57Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:49:42Z] alive
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+/content/work/seeds_chain.sh: line 126: /content/work/runs/s3_fp32_norm/metrics.jsonl: No such file or directory
+[HEARTBEAT 2026-11-28T22:50:27Z] alive
+[HEARTBEAT 2026-11-28T22:51:12Z] alive
+[HEARTBEAT 2026-11-28T22:51:57Z] alive
+[HEARTBEAT 2026-11-28T22:52:42Z] alive
+[HEARTBEAT 2026-11-28T22:53:27Z] alive
+[HEARTBEAT 2026-11-28T22:54:12Z] alive
+[HEARTBEAT 2026-11-28T22:54:57Z] alive
+[HEARTBEAT 2026-11-28T22:55:42Z] alive
+[HEARTBEAT 2026-11-28T22:56:27Z] alive
+[HEARTBEAT 2026-11-28T22:57:12Z] alive
+[HEARTBEAT 2026-11-28T22:57:57Z] alive
+[HEARTBEAT 2026-11-28T22:58:42Z] alive
+fit_end 2026-11-28T22:59:13Z code=0 reason=completed duration_s=796
+SUMMARY_JSON={"fit_code": 0, "stop_reason": "completed", "fit_duration_s": 796, "metrics_lines": 51, "sec_per_step_wall": 15.6078, "vram_peak_mib": 1014.0, "first_metric": {"iteration": 0, "metrics": {"total_loss": 51.356327056884766, "nonfinite_grad_steps": 0.0, "nonfinite_grad_steps/dr_per_winding_logit": 0.0, "nonfinite_grad_steps/linear_logits": 0.0, "nonfinite_grad_steps/flow_field.flows.0": 0.0, "nonfinite_grad_steps/flow_field.flows.1": 0.0, "nonfinite_grad_steps/gap_expander_params.logits": 0.0, "umbilicus_loss": 8.054425239562988, "sym_dirichlet_loss": 0.12230582535266876, "dense_normals_loss": 25.498699188232422, "min_spacing_loss": 0.0, "unattached_pcl_radius_loss": 17.680896759033203, "unattached_pcl_dt_loss": 0.0, "flow_field_low_res_lr_scale": 1.0, "flow_field_high_res_lr_scale": 0.2, "run_dt_suppressed": 0.0, "lasagna_normal_gather_seconds": 0.0007777230002830038, "lasagna_normal_resident_bricks": 3357, "lasagna_normal_resident_mib": 209.8125, "min_spacing_active_fraction": 0.0, "min_spacing_gap_p10": 16.0, "min_spacing_gap_p50": 16.0, "min_spacing_gap_p90": 16.0, "min_spacing_ell_gap_mean": 2.7725889682769775, "min_spacing_violation_depth_mean": 0.0}}, "last_metric": {"iteration": 10000, "metrics": {"total_loss": 16.152767181396484, "nonfinite_grad_steps": 0.0, "nonfinite_grad_steps/dr_per_winding_logit": 0.0, "nonfinite_grad_steps/linear_logits": 0.0, "nonfinite_grad_steps/flow_field.flows.0": 0.0, "nonfinite_grad_steps/flow_field.flows.1": 0.0, "nonfinite_grad_steps/gap_expander_params.logits": 0.0, "umbilicus_loss": 0.013408873230218887, "sym_dirichlet_loss": 4.450482368469238, "dense_normals_loss": 6.275455474853516, "min_spacing_loss": 0.0, "unattached_pcl_radius_loss": 5.413419723510742, "unattached_pcl_dt_loss": 0.0, "flow_field_low_res_lr_scale": 1.0, "flow_field_high_res_lr_scale": 0.2, "run_dt_suppressed": 0.0, "lasagna_normal_gather_seconds": 0.00030324999988806667, "lasagna_normal_resident_bricks": 3357, "lasagna_normal_resident_mib": 209.8125, "min_spacing_active_fraction": 0.0, "min_spacing_gap_p10": 15.106810569763184, "min_spacing_gap_p50": 16.31218719482422, "min_spacing_gap_p90": 17.428924560546875, "min_spacing_ell_gap_mean": 2.7895431518554688, "min_spacing_violation_depth_mean": 0.0}}, "files": {"cpu.log": {"bytes": 22034, "sha256": "5a791809095aa3ea405fb251511143a6b5364a2ca7b2cfb470a67ca0ed282cf0"}, "metrics.jsonl": {"bytes": 53879, "sha256": "a5e4cad5e5c51d7a6808b06b7738896eeba0e26efff7f755db0f90e547af4cce"}, "non_liftable_patches.txt": {"bytes": 0, "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}, "object_store_inputs.json": {"bytes": 73102134, "sha256": "ea9d3464156ac2ef6a94f06d3431b38f0d79ceca6e86d4cfea4dc9c3addacb2e"}, "overrides.txt": {"bytes": 546, "sha256": "6b89b577d44b878f3478216a3bd110fbfebf0fbaadef60124f4da6e97a1f3559"}, "run.log": {"bytes": 22913, "sha256": "6105755e58864405e3fca59d4b60dbce9f7b48984c55ce9ab43531346ec168ed"}, "satisfaction_metrics_fitted.json": {"bytes": 727, "sha256": "11f5ad28de08e5286c41a64bbd10010d7ad684ff99c79a6487f34566104f65e4"}, "satisfied_fitted.json": {"bytes": 5939227, "sha256": "d2aa4c3993d859b71e5c9be839c81a7f6bab2f4fab5c5d2998949e30a1bebc47"}, "time.txt": {"bytes": 957, "sha256": "7e9f8fbf05159d7e74cd0e0945fbbdd4b73bf41e8ed3f1a245c8ef574e9ff4bd"}, "vram.csv": {"bytes": 6289, "sha256": "37b3c275ef9d7f4a6b2e8014510478f25c0993ac76a2f22059b41785d8f46bdf"}}}
+=== SEEDS END 2026-11-28T22:59:13Z last_code=0 ===

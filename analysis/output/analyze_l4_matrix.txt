@@ -1,0 +1,16 @@
+=== full_fp64_nonorm ===
+  rc=0 wall=1500s last_opt=(10001, 987) steady_it_s=27.4 vram_mib=796.0 rss_gib=4.45
+  loss10k=107.62 umb=0.0063 sym=2.83 norm=None nonfin=0.0
+  pcls=3197/33355 (9.6%) | pts=53950/166543 (32.4%)
+=== full_fp32_nonorm ===
+  rc=0 wall=661s last_opt=(10001, 365) steady_it_s=27.49 vram_mib=794.0 rss_gib=4.38
+  loss10k=93.18 umb=0.0045 sym=2.40 norm=None nonfin=0.0
+  pcls=3249/33355 (9.7%) | pts=53783/166543 (32.3%)
+=== full_fp64_norm ===
+  rc=0 wall=800s last_opt=(10001, 503) steady_it_s=19.9 vram_mib=1014.0 rss_gib=4.38
+  loss10k=100.97 umb=0.0078 sym=2.75 norm=5.905910015106201 nonfin=0.0
+  pcls=4941/33355 (14.8%) | pts=63408/166543 (38.1%)
+=== full_fp32_norm ===
+  rc=0 wall=800s last_opt=(10001, 500) steady_it_s=20.05 vram_mib=1014.0 rss_gib=4.38
+  loss10k=105.07 umb=0.0247 sym=2.91 norm=5.906939506530762 nonfin=0.0
+  pcls=4985/33355 (14.9%) | pts=62998/166543 (37.8%)

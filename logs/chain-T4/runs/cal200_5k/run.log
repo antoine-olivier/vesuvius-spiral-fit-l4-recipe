@@ -1,0 +1,17 @@
+PROGRESS Checking CUDA availability — elapsed 0s
+PROGRESS Loading umbilicus — elapsed 0s
+PROGRESS Loading fiber direction samples — elapsed 0s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 0s
+PROGRESS Reading the selected inputs — head — elapsed 0s
+PROGRESS Reading the inputs at commit 2 — selection — elapsed 0s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 1m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 1m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 2m 01s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 2m 31s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 3m 02s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 3m 32s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 4m 03s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 4m 33s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 5m 03s
+PROGRESS Reading object-store inputs — collection.vcobj — elapsed 5m 34s

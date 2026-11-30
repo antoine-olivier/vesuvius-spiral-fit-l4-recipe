@@ -1,0 +1,12 @@
+deps,278,2026-11-27T18:12:21Z
+villa_sync,839,2026-11-27T18:26:20Z
+build_store_tools,136,2026-11-27T18:28:36Z
+rclone_inputs,339,2026-11-27T18:34:15Z
+import_100k_s1,17,2026-11-27T18:34:32Z
+verify_window,4,2026-11-27T18:34:36Z
+fit_full_fp64_nonorm,1500,2026-11-27T18:59:36Z
+verify_window,3,2026-11-27T19:06:05Z
+fit_full_fp32_nonorm,661,2026-11-27T19:17:06Z
+rclone_normals,144,2026-11-27T19:24:25Z
+fit_full_fp64_norm,800,2026-11-27T19:37:45Z
+fit_full_fp32_norm,800,2026-11-27T19:52:55Z

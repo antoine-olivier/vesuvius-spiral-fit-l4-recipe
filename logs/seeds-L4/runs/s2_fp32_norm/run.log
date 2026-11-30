@@ -1,0 +1,228 @@
+PROGRESS Checking CUDA availability — elapsed 0s
+PROGRESS Loading umbilicus — elapsed 0s
+PROGRESS Loading fiber direction samples — elapsed 0s
+PROGRESS Reading object-store inputs — store.vcobj — elapsed 0s
+PROGRESS Reading the selected inputs — head — elapsed 0s
+PROGRESS Reading the inputs at commit 2 — selection — elapsed 0s
+PROGRESS Reading object-store inputs — store.vcobj — elapsed 30s
+PROGRESS Reading object-store inputs — store.vcobj — elapsed 1m 01s
+PROGRESS Reading object-store inputs — store.vcobj — elapsed 1m 31s
+PROGRESS Reading object-store inputs — store.vcobj — elapsed 2m 01s
+PROGRESS Reading object-store inputs — store.vcobj — elapsed 2m 31s
+PROGRESS Reading object-store inputs — store.vcobj — elapsed 3m 02s
+PROGRESS Reading object-store inputs — store.vcobj — elapsed 3m 32s
+PROGRESS Reading object-store inputs — store.vcobj — elapsed 4m 03s
+PROGRESS Preparing patch sampling — elapsed 0s
+PROGRESS Loading normal volumes onto GPU — elapsed 0s
+scaled per-step counts by 0.021 for the 200-slice z-range [7000, 7200) (reference 9500 slices):
+  sample_count_patches_per_step=8
+  sample_count_patches_per_step_for_dt=5
+  sample_count_relative_winding_pcls=1
+  sample_count_absolute_winding_pcls=1
+  sample_count_unattached_pcls_per_step=2
+  sample_count_tracks_per_step=1011
+  sample_count_dense_normal_points=1263
+  sample_count_fiber_direction_points=1263
+  sample_count_winding_model_relative_pairs=2695
+  sample_count_winding_model_density_pairs=2695
+  sample_count_regularisation_points=95
+  sample_count_shell_samples=517
+link refresh: off; pinning commit 2
+object-store inputs frozen: digest 7a5cc2f41b6824a8
+ loaded 0 patches from the object store
+object store /content/work/store-100k/store.vcobj (ca3a962b-e38c-4a74-8094-496159d4d961, generation f3ea18e0-fe30-4e2c-bf56-879778bc3123)
+fit volume 20260411134726 (inferred); units: reference-volume voxels (ZYX)
+surfaces: 0 selected (0 UUID(s))
+point collections: 0 selected (0 UUID(s))
+fibers: 100000 selected (all active); 100000 at scale 4
+tracks: 0 selected (0 UUID(s))
+outer shell: none (no surface tagged spiral-outer-shell)
+relationships consumed (pending and approved): none
+constraints: fiber branches 0, fibers 100000, patch overlaps unused (input_use_patch_overlaps off) 0, patches 0
+views: 0 cross-patch (none), 33355 strips (fibers 33355)
+fiber links: 0 in 0 component(s); 0 merged cross-patch fiber component(s)
+patch overlaps: 0 edge(s) as 0 pair view(s)
+pcls: 0 cross-patch, 33355 unattached
+  cross-patch sampling groups: 
+  unattached sampling groups: fibers: 33355
+fitting 0 patches
+object-store input manifest: /content/work/runs/s2_fp32_norm/object_store_inputs.json
+loading lasagna resident pools of paris4-las008, group 4
+lasagna normals: resident pool 3,357/155,870 bricks of (32, 32, 32) x2 channel(s) (0.20 GiB) loaded in 0.1s from normals_g4
+PROGRESS Building verified-patch GPU atlas — 0 patches — elapsed 0s
+PROGRESS Constructing spiral model — elapsed 0s
+PROGRESS Creating optimizer — elapsed 0s
+PROGRESS Synchronizing model across GPU workers — elapsed 0s
+PROGRESS Optimizing — 0/10,001 iterations (0.0%) — elapsed 0s
+no outer-shell losses; using configured shell_outer_winding_idx = 130 for the dense and regularisation losses
+theta topology ready (4.4s, peak RSS 4.22 GiB)
+trainable parameters: 31,762,688 (127.1 MB) - gradient volume all-reduced every step in distributed mode
+WARNING: loss_weight_dense_spacing_density > 0 but dense_spacing_mode='winding_model'; this component runs only in 'winding_model' mode and is INACTIVE.
+step 0: loss = 40.8, umbilicus = 8.1, sym_dirichlet = 0.1, dense_normals = 24.7, min_spacing = 0.0, unattached_pcl_radius = 7.8, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 101/10,001 iterations (1.0%) — 20.2 it/s — elapsed 5s — ETA 8m 11s
+step 200: loss = 57.3, umbilicus = 0.1, sym_dirichlet = 1.5, dense_normals = 19.0, min_spacing = 0.0, unattached_pcl_radius = 36.8, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 209/10,001 iterations (2.1%) — 20.8 it/s — elapsed 10s — ETA 7m 50s
+PROGRESS Optimizing — 316/10,001 iterations (3.2%) — 21.0 it/s — elapsed 15s — ETA 7m 41s
+step 400: loss = 64.3, umbilicus = 0.0, sym_dirichlet = 2.6, dense_normals = 19.3, min_spacing = 0.0, unattached_pcl_radius = 42.4, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 425/10,001 iterations (4.2%) — 21.2 it/s — elapsed 20s — ETA 7m 32s
+PROGRESS Optimizing — 532/10,001 iterations (5.3%) — 21.2 it/s — elapsed 25s — ETA 7m 26s
+step 600: loss = 35.6, umbilicus = 0.0, sym_dirichlet = 3.4, dense_normals = 18.4, min_spacing = 0.0, unattached_pcl_radius = 13.9, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 640/10,001 iterations (6.4%) — 21.3 it/s — elapsed 30s — ETA 7m 20s
+PROGRESS Optimizing — 748/10,001 iterations (7.5%) — 21.3 it/s — elapsed 35s — ETA 7m 15s
+step 800: loss = 35.8, umbilicus = 0.0, sym_dirichlet = 7.2, dense_normals = 16.5, min_spacing = 0.0, unattached_pcl_radius = 12.1, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 855/10,001 iterations (8.5%) — 21.3 it/s — elapsed 40s — ETA 7m 10s
+PROGRESS Optimizing — 962/10,001 iterations (9.6%) — 21.3 it/s — elapsed 45s — ETA 7m 05s
+PROGRESS Optimizing — 1,001/10,001 iterations (10.0%) — 19.5 it/s — elapsed 51s — ETA 7m 43s
+step 1000: loss = 37.9, umbilicus = 0.0, sym_dirichlet = 3.8, dense_normals = 18.1, min_spacing = 0.0, unattached_pcl_radius = 15.9, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 1,110/10,001 iterations (11.1%) — 19.6 it/s — elapsed 57s — ETA 7m 33s
+step 1200: loss = 43.3, umbilicus = 0.0, sym_dirichlet = 3.5, dense_normals = 16.7, min_spacing = 0.0, unattached_pcl_radius = 23.2, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 1,217/10,001 iterations (12.2%) — 19.8 it/s — elapsed 1m 02s — ETA 7m 24s
+PROGRESS Optimizing — 1,325/10,001 iterations (13.2%) — 19.9 it/s — elapsed 1m 07s — ETA 7m 16s
+step 1400: loss = 39.0, umbilicus = 0.0, sym_dirichlet = 4.6, dense_normals = 15.5, min_spacing = 0.0, unattached_pcl_radius = 18.9, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 1,432/10,001 iterations (14.3%) — 20.0 it/s — elapsed 1m 12s — ETA 7m 08s
+PROGRESS Optimizing — 1,539/10,001 iterations (15.4%) — 20.1 it/s — elapsed 1m 17s — ETA 7m 01s
+step 1600: loss = 41.2, umbilicus = 0.0, sym_dirichlet = 4.4, dense_normals = 16.7, min_spacing = 0.0, unattached_pcl_radius = 20.0, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 1,645/10,001 iterations (16.4%) — 20.2 it/s — elapsed 1m 22s — ETA 6m 55s
+PROGRESS Optimizing — 1,753/10,001 iterations (17.5%) — 20.2 it/s — elapsed 1m 27s — ETA 6m 48s
+step 1800: loss = 40.6, umbilicus = 0.0, sym_dirichlet = 3.0, dense_normals = 15.0, min_spacing = 0.0, unattached_pcl_radius = 22.6, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 1,862/10,001 iterations (18.6%) — 20.3 it/s — elapsed 1m 32s — ETA 6m 41s
+PROGRESS Optimizing — 1,970/10,001 iterations (19.7%) — 20.4 it/s — elapsed 1m 37s — ETA 6m 34s
+PROGRESS Optimizing — 2,001/10,001 iterations (20.0%) — 19.5 it/s — elapsed 1m 43s — ETA 6m 50s
+step 2000: loss = 162.0, umbilicus = 0.0, sym_dirichlet = 4.5, dense_normals = 15.3, min_spacing = 0.0, unattached_pcl_radius = 142.2, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 2,111/10,001 iterations (21.1%) — 19.6 it/s — elapsed 1m 48s — ETA 6m 42s
+step 2200: loss = 29.7, umbilicus = 0.0, sym_dirichlet = 3.5, dense_normals = 14.7, min_spacing = 0.0, unattached_pcl_radius = 11.5, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 2,217/10,001 iterations (22.2%) — 19.7 it/s — elapsed 1m 53s — ETA 6m 36s
+PROGRESS Optimizing — 2,324/10,001 iterations (23.2%) — 19.7 it/s — elapsed 1m 58s — ETA 6m 29s
+step 2400: loss = 32.9, umbilicus = 0.0, sym_dirichlet = 4.8, dense_normals = 15.6, min_spacing = 0.0, unattached_pcl_radius = 12.5, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 2,432/10,001 iterations (24.3%) — 19.8 it/s — elapsed 2m 03s — ETA 6m 22s
+PROGRESS Optimizing — 2,541/10,001 iterations (25.4%) — 19.9 it/s — elapsed 2m 08s — ETA 6m 15s
+step 2600: loss = 202.8, umbilicus = 0.0, sym_dirichlet = 3.7, dense_normals = 14.5, min_spacing = 0.0, unattached_pcl_radius = 184.5, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 2,648/10,001 iterations (26.5%) — 19.9 it/s — elapsed 2m 13s — ETA 6m 09s
+PROGRESS Optimizing — 2,756/10,001 iterations (27.6%) — 20.0 it/s — elapsed 2m 18s — ETA 6m 02s
+step 2800: loss = 42.4, umbilicus = 0.0, sym_dirichlet = 4.3, dense_normals = 13.1, min_spacing = 0.0, unattached_pcl_radius = 25.0, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 2,865/10,001 iterations (28.6%) — 20.1 it/s — elapsed 2m 23s — ETA 5m 56s
+PROGRESS Optimizing — 2,971/10,001 iterations (29.7%) — 20.1 it/s — elapsed 2m 28s — ETA 5m 50s
+PROGRESS Optimizing — 3,001/10,001 iterations (30.0%) — 19.5 it/s — elapsed 2m 34s — ETA 5m 58s
+step 3000: loss = 20.2, umbilicus = 0.0, sym_dirichlet = 2.9, dense_normals = 13.8, min_spacing = 0.0, unattached_pcl_radius = 3.5, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 3,109/10,001 iterations (31.1%) — 19.6 it/s — elapsed 2m 39s — ETA 5m 52s
+step 3200: loss = 23.6, umbilicus = 0.0, sym_dirichlet = 3.4, dense_normals = 13.4, min_spacing = 0.0, unattached_pcl_radius = 6.8, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 3,217/10,001 iterations (32.2%) — 19.7 it/s — elapsed 2m 44s — ETA 5m 45s
+PROGRESS Optimizing — 3,325/10,001 iterations (33.2%) — 19.7 it/s — elapsed 2m 49s — ETA 5m 39s
+step 3400: loss = 26.3, umbilicus = 0.0, sym_dirichlet = 3.5, dense_normals = 11.2, min_spacing = 0.0, unattached_pcl_radius = 11.6, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 3,431/10,001 iterations (34.3%) — 19.7 it/s — elapsed 2m 54s — ETA 5m 33s
+PROGRESS Optimizing — 3,538/10,001 iterations (35.4%) — 19.8 it/s — elapsed 2m 59s — ETA 5m 27s
+step 3600: loss = 20.5, umbilicus = 0.0, sym_dirichlet = 4.4, dense_normals = 11.9, min_spacing = 0.0, unattached_pcl_radius = 4.1, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 3,644/10,001 iterations (36.4%) — 19.8 it/s — elapsed 3m 04s — ETA 5m 21s
+PROGRESS Optimizing — 3,753/10,001 iterations (37.5%) — 19.9 it/s — elapsed 3m 09s — ETA 5m 14s
+step 3800: loss = 29.8, umbilicus = 0.0, sym_dirichlet = 4.1, dense_normals = 12.0, min_spacing = 0.0, unattached_pcl_radius = 13.7, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 3,860/10,001 iterations (38.6%) — 19.9 it/s — elapsed 3m 14s — ETA 5m 08s
+PROGRESS Optimizing — 3,965/10,001 iterations (39.6%) — 19.9 it/s — elapsed 3m 19s — ETA 5m 03s
+PROGRESS Optimizing — 4,001/10,001 iterations (40.0%) — 19.5 it/s — elapsed 3m 25s — ETA 5m 07s
+step 4000: loss = 26.7, umbilicus = 0.0, sym_dirichlet = 4.3, dense_normals = 12.7, min_spacing = 0.0, unattached_pcl_radius = 9.7, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 4,109/10,001 iterations (41.1%) — 19.6 it/s — elapsed 3m 30s — ETA 5m 01s
+step 4200: loss = 38.6, umbilicus = 0.0, sym_dirichlet = 3.4, dense_normals = 11.1, min_spacing = 0.0, unattached_pcl_radius = 24.0, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 4,218/10,001 iterations (42.2%) — 19.6 it/s — elapsed 3m 35s — ETA 4m 55s
+PROGRESS Optimizing — 4,325/10,001 iterations (43.2%) — 19.6 it/s — elapsed 3m 40s — ETA 4m 49s
+step 4400: loss = 51.2, umbilicus = 0.0, sym_dirichlet = 3.6, dense_normals = 11.3, min_spacing = 0.0, unattached_pcl_radius = 36.3, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 4,430/10,001 iterations (44.3%) — 19.7 it/s — elapsed 3m 45s — ETA 4m 43s
+PROGRESS Optimizing — 4,536/10,001 iterations (45.4%) — 19.7 it/s — elapsed 3m 50s — ETA 4m 37s
+step 4600: loss = 38.9, umbilicus = 0.0, sym_dirichlet = 3.7, dense_normals = 10.4, min_spacing = 0.0, unattached_pcl_radius = 24.8, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 4,644/10,001 iterations (46.4%) — 19.7 it/s — elapsed 3m 55s — ETA 4m 31s
+PROGRESS Optimizing — 4,753/10,001 iterations (47.5%) — 19.8 it/s — elapsed 4m 00s — ETA 4m 25s
+step 4800: loss = 32.5, umbilicus = 0.0, sym_dirichlet = 3.8, dense_normals = 10.8, min_spacing = 0.0, unattached_pcl_radius = 17.9, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 4,860/10,001 iterations (48.6%) — 19.8 it/s — elapsed 4m 05s — ETA 4m 19s
+PROGRESS Optimizing — 4,970/10,001 iterations (49.7%) — 19.9 it/s — elapsed 4m 10s — ETA 4m 13s
+PROGRESS Optimizing — 5,001/10,001 iterations (50.0%) — 19.5 it/s — elapsed 4m 16s — ETA 4m 16s
+step 5000: loss = 36.5, umbilicus = 0.0, sym_dirichlet = 4.6, dense_normals = 10.1, min_spacing = 0.0, unattached_pcl_radius = 21.9, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 5,108/10,001 iterations (51.1%) — 19.6 it/s — elapsed 4m 21s — ETA 4m 10s
+step 5200: loss = 25.9, umbilicus = 0.0, sym_dirichlet = 3.6, dense_normals = 10.4, min_spacing = 0.0, unattached_pcl_radius = 11.9, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 5,216/10,001 iterations (52.2%) — 19.6 it/s — elapsed 4m 26s — ETA 4m 04s
+PROGRESS Optimizing — 5,323/10,001 iterations (53.2%) — 19.6 it/s — elapsed 4m 31s — ETA 3m 58s
+step 5400: loss = 17.9, umbilicus = 0.0, sym_dirichlet = 3.3, dense_normals = 9.3, min_spacing = 0.0, unattached_pcl_radius = 5.2, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 5,429/10,001 iterations (54.3%) — 19.7 it/s — elapsed 4m 36s — ETA 3m 53s
+PROGRESS Optimizing — 5,535/10,001 iterations (55.3%) — 19.7 it/s — elapsed 4m 41s — ETA 3m 47s
+step 5600: loss = 55.4, umbilicus = 0.0, sym_dirichlet = 4.0, dense_normals = 8.7, min_spacing = 0.0, unattached_pcl_radius = 42.7, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 5,641/10,001 iterations (56.4%) — 19.7 it/s — elapsed 4m 46s — ETA 3m 41s
+PROGRESS Optimizing — 5,747/10,001 iterations (57.5%) — 19.7 it/s — elapsed 4m 51s — ETA 3m 36s
+step 5800: loss = 30.3, umbilicus = 0.0, sym_dirichlet = 2.8, dense_normals = 9.9, min_spacing = 0.0, unattached_pcl_radius = 17.6, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 5,854/10,001 iterations (58.5%) — 19.8 it/s — elapsed 4m 56s — ETA 3m 30s
+PROGRESS Optimizing — 5,963/10,001 iterations (59.6%) — 19.8 it/s — elapsed 5m 01s — ETA 3m 24s
+PROGRESS Optimizing — 6,001/10,001 iterations (60.0%) — 19.5 it/s — elapsed 5m 07s — ETA 3m 25s
+step 6000: loss = 41.1, umbilicus = 0.0, sym_dirichlet = 3.1, dense_normals = 9.0, min_spacing = 0.0, unattached_pcl_radius = 29.0, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 6,108/10,001 iterations (61.1%) — 19.5 it/s — elapsed 5m 13s — ETA 3m 19s
+step 6200: loss = 26.6, umbilicus = 0.0, sym_dirichlet = 3.7, dense_normals = 8.4, min_spacing = 0.0, unattached_pcl_radius = 14.5, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 6,214/10,001 iterations (62.1%) — 19.6 it/s — elapsed 5m 18s — ETA 3m 14s
+PROGRESS Optimizing — 6,321/10,001 iterations (63.2%) — 19.6 it/s — elapsed 5m 23s — ETA 3m 08s
+step 6400: loss = 20.4, umbilicus = 0.0, sym_dirichlet = 3.3, dense_normals = 9.6, min_spacing = 0.0, unattached_pcl_radius = 7.5, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 6,428/10,001 iterations (64.3%) — 19.6 it/s — elapsed 5m 28s — ETA 3m 02s
+PROGRESS Optimizing — 6,537/10,001 iterations (65.4%) — 19.7 it/s — elapsed 5m 33s — ETA 2m 56s
+step 6600: loss = 15.5, umbilicus = 0.0, sym_dirichlet = 4.0, dense_normals = 8.6, min_spacing = 0.0, unattached_pcl_radius = 2.9, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 6,647/10,001 iterations (66.5%) — 19.7 it/s — elapsed 5m 38s — ETA 2m 50s
+PROGRESS Optimizing — 6,753/10,001 iterations (67.5%) — 19.7 it/s — elapsed 5m 43s — ETA 2m 45s
+step 6800: loss = 24.3, umbilicus = 0.0, sym_dirichlet = 3.2, dense_normals = 8.2, min_spacing = 0.0, unattached_pcl_radius = 12.9, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 6,861/10,001 iterations (68.6%) — 19.7 it/s — elapsed 5m 48s — ETA 2m 39s
+PROGRESS Optimizing — 6,970/10,001 iterations (69.7%) — 19.8 it/s — elapsed 5m 53s — ETA 2m 33s
+PROGRESS Optimizing — 7,001/10,001 iterations (70.0%) — 19.5 it/s — elapsed 5m 59s — ETA 2m 34s
+step 7000: loss = 20.0, umbilicus = 0.0, sym_dirichlet = 3.3, dense_normals = 8.9, min_spacing = 0.0, unattached_pcl_radius = 7.7, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 7,107/10,001 iterations (71.1%) — 19.5 it/s — elapsed 6m 04s — ETA 2m 28s
+step 7200: loss = 15.5, umbilicus = 0.0, sym_dirichlet = 3.4, dense_normals = 8.2, min_spacing = 0.0, unattached_pcl_radius = 4.0, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 7,215/10,001 iterations (72.1%) — 19.6 it/s — elapsed 6m 09s — ETA 2m 22s
+PROGRESS Optimizing — 7,321/10,001 iterations (73.2%) — 19.6 it/s — elapsed 6m 14s — ETA 2m 17s
+step 7400: loss = 45.9, umbilicus = 0.0, sym_dirichlet = 3.5, dense_normals = 8.3, min_spacing = 0.0, unattached_pcl_radius = 34.1, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 7,427/10,001 iterations (74.3%) — 19.6 it/s — elapsed 6m 19s — ETA 2m 11s
+PROGRESS Optimizing — 7,535/10,001 iterations (75.3%) — 19.6 it/s — elapsed 6m 24s — ETA 2m 06s
+step 7600: loss = 19.3, umbilicus = 0.0, sym_dirichlet = 3.2, dense_normals = 8.1, min_spacing = 0.0, unattached_pcl_radius = 7.9, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 7,643/10,001 iterations (76.4%) — 19.7 it/s — elapsed 6m 29s — ETA 2m 00s
+PROGRESS Optimizing — 7,750/10,001 iterations (77.5%) — 19.7 it/s — elapsed 6m 34s — ETA 1m 54s
+step 7800: loss = 20.5, umbilicus = 0.0, sym_dirichlet = 3.4, dense_normals = 8.2, min_spacing = 0.0, unattached_pcl_radius = 8.9, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 7,859/10,001 iterations (78.6%) — 19.7 it/s — elapsed 6m 39s — ETA 1m 49s
+PROGRESS Optimizing — 7,966/10,001 iterations (79.7%) — 19.7 it/s — elapsed 6m 44s — ETA 1m 43s
+PROGRESS Optimizing — 8,001/10,001 iterations (80.0%) — 19.5 it/s — elapsed 6m 50s — ETA 1m 42s
+step 8000: loss = 28.6, umbilicus = 0.0, sym_dirichlet = 3.1, dense_normals = 7.4, min_spacing = 0.0, unattached_pcl_radius = 18.1, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 8,108/10,001 iterations (81.1%) — 19.5 it/s — elapsed 6m 55s — ETA 1m 37s
+step 8200: loss = 17.1, umbilicus = 0.0, sym_dirichlet = 3.4, dense_normals = 7.2, min_spacing = 0.0, unattached_pcl_radius = 6.5, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 8,216/10,001 iterations (82.2%) — 19.6 it/s — elapsed 7m 00s — ETA 1m 31s
+PROGRESS Optimizing — 8,324/10,001 iterations (83.2%) — 19.6 it/s — elapsed 7m 05s — ETA 1m 26s
+step 8400: loss = 16.7, umbilicus = 0.0, sym_dirichlet = 2.1, dense_normals = 7.4, min_spacing = 0.0, unattached_pcl_radius = 7.3, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 8,432/10,001 iterations (84.3%) — 19.6 it/s — elapsed 7m 10s — ETA 1m 20s
+PROGRESS Optimizing — 8,540/10,001 iterations (85.4%) — 19.6 it/s — elapsed 7m 15s — ETA 1m 14s
+step 8600: loss = 14.7, umbilicus = 0.0, sym_dirichlet = 2.9, dense_normals = 6.8, min_spacing = 0.0, unattached_pcl_radius = 5.0, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 8,648/10,001 iterations (86.5%) — 19.7 it/s — elapsed 7m 20s — ETA 1m 09s
+PROGRESS Optimizing — 8,755/10,001 iterations (87.5%) — 19.7 it/s — elapsed 7m 25s — ETA 1m 03s
+step 8800: loss = 16.7, umbilicus = 0.0, sym_dirichlet = 3.4, dense_normals = 6.7, min_spacing = 0.0, unattached_pcl_radius = 6.6, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 8,863/10,001 iterations (88.6%) — 19.7 it/s — elapsed 7m 30s — ETA 58s
+PROGRESS Optimizing — 8,973/10,001 iterations (89.7%) — 19.7 it/s — elapsed 7m 35s — ETA 52s
+PROGRESS Optimizing — 9,001/10,001 iterations (90.0%) — 19.5 it/s — elapsed 7m 41s — ETA 51s
+step 9000: loss = 29.9, umbilicus = 0.0, sym_dirichlet = 3.9, dense_normals = 6.9, min_spacing = 0.0, unattached_pcl_radius = 19.1, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 9,109/10,001 iterations (91.1%) — 19.6 it/s — elapsed 7m 46s — ETA 46s
+step 9200: loss = 22.3, umbilicus = 0.0, sym_dirichlet = 2.5, dense_normals = 6.7, min_spacing = 0.0, unattached_pcl_radius = 13.1, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 9,218/10,001 iterations (92.2%) — 19.6 it/s — elapsed 7m 51s — ETA 40s
+PROGRESS Optimizing — 9,325/10,001 iterations (93.2%) — 19.6 it/s — elapsed 7m 56s — ETA 34s
+step 9400: loss = 13.5, umbilicus = 0.0, sym_dirichlet = 3.2, dense_normals = 6.4, min_spacing = 0.0, unattached_pcl_radius = 3.9, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 9,434/10,001 iterations (94.3%) — 19.6 it/s — elapsed 8m 01s — ETA 29s
+PROGRESS Optimizing — 9,544/10,001 iterations (95.4%) — 19.6 it/s — elapsed 8m 06s — ETA 23s
+step 9600: loss = 23.7, umbilicus = 0.0, sym_dirichlet = 3.2, dense_normals = 6.2, min_spacing = 0.0, unattached_pcl_radius = 14.3, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 9,653/10,001 iterations (96.5%) — 19.7 it/s — elapsed 8m 11s — ETA 18s
+PROGRESS Optimizing — 9,763/10,001 iterations (97.6%) — 19.7 it/s — elapsed 8m 16s — ETA 12s
+step 9800: loss = 16.8, umbilicus = 0.0, sym_dirichlet = 3.8, dense_normals = 5.7, min_spacing = 0.0, unattached_pcl_radius = 7.3, unattached_pcl_dt = 0.0
+PROGRESS Optimizing — 9,870/10,001 iterations (98.7%) — 19.7 it/s — elapsed 8m 21s — ETA 7s
+PROGRESS Optimizing — 9,977/10,001 iterations (99.8%) — 19.7 it/s — elapsed 8m 26s — ETA 1s
+PROGRESS Optimizing — 10,001/10,001 iterations (100.0%) — 19.6 it/s — elapsed 8m 31s — ETA 0s
+step 10000: loss = 19.0, umbilicus = 0.0, sym_dirichlet = 3.8, dense_normals = 5.9, min_spacing = 0.0, unattached_pcl_radius = 9.2, unattached_pcl_dt = 0.0
+PROGRESS Saving final checkpoint — checkpoint_fitted.ckpt — elapsed 0s
+PROGRESS Computing satisfaction metrics and outputs — elapsed 0s
+PROGRESS Evaluating verified patches — 0 patches — elapsed 0s
+PROGRESS Evaluating point collections — 33,355 collections — elapsed 0s
+PROGRESS Transforming final mesh — 0/18 chunks (0.0%) — elapsed 0s
+PROGRESS Writing final mesh windings — 0/260 windings (0.0%) — elapsed 0s
+PROGRESS Writing final mesh windings — 260/260 windings (100.0%) — elapsed 1s — ETA 0s
+patch satisfaction: 0 patches, 0 quad centers, 0 forward + 0 inverse batches, 0.00s
+satisfied_patches = 0/0 (0.0%)
+satisfied_patches_area_weighted = 0.0/0.0 (0.0%)
+boundary_satisfied_patches = 0/0 (0.0%)
+satisfied_area = 0.0/0.0 (0.0%)
+satisfied_unattached_pcls = 4881/33355 (14.6%)
+satisfied_unattached_pcl_points = 62865/166543 (37.7%)
+save_mesh fitted: winding range [10, 130)
+splice rasterization: 0 eligible quads, 0 vertex batches, 0.00s
+fit_end 2026-11-28T22:32:41Z code=0 reason=completed duration_s=806

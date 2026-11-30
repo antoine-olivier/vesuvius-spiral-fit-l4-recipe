@@ -1,0 +1,29 @@
+keys of a line: ['iteration']
+metrics keys containing 'radius' or 'pcl': ['unattached_pcl_radius_loss', 'unattached_pcl_dt_loss']
+step key: iteration
+
+== unattached_pcl_radius_loss per step (every ~2000 iterations) ==
+line   s1_fp64_norm    s1_fp32_norm    s1_fp64_nonorm  s1_fp32_nonorm  s2_fp64_norm    s2_fp32_norm    s3_fp64_norm    s3_fp32_norm   
+0      13.15           13.15           13.15           13.15           7.845           7.845           17.68           17.68          
+200    11.78           10.41           22.59           22.49           36.63           36.81           44.99           42.81          
+400    19.33           21.41           21.74           21.15           24.91           42.4            11.57           7.632          
+1000   28.67           18.75           25.71           11.64           16.19           15.92           20.47           24.91          
+2000   21.46           12.28           49.99           48.78           125.8           142.2           59.37           59.25          
+3000   33.55           32.18           26.2            35.11           0               3.483           31.73           31.02          
+4000   17.83           10.61           8.617           20.08           3.615           9.692           3.827           10.83          
+5000   121.7           129.5           135             114.2           29.71           21.85           16.22           26.74          
+6000   8.254           25.17           13.6            23              19.77           29.04           28.24           13.67          
+7000   18.64           19.05           18.62           12.69           5.314           7.717           6.845           8.569          
+8000   9.39            7.989           16.95           25.63           19.72           18.12           7.246           5.334          
+9000   50.77           49.24           66.64           66.49           15.72           19.13           12.7            11.04          
+10000  92.31           96.23           104.8           90.77           9.8             9.246           11.51           5.413          
+
+== loss terms of the last point, all runs (value x weight not known here: raw values) ==
+term                                 s1_fp64_norm    s1_fp32_norm    s1_fp64_nonorm  s1_fp32_nonorm  s2_fp64_norm    s2_fp32_norm    s3_fp64_norm    s3_fp32_norm   
+total_loss                           101             105.1           107.6           93.18           19.01           18.97           21.28           16.15          
+umbilicus_loss                       0.007771        0.02472         0.006321        0.004506        0.00737         0.009026        0.004526        0.01341        
+sym_dirichlet_loss                   2.748           2.906           2.831           2.402           3.58            3.765           3.414           4.45           
+dense_normals_loss                   5.906           5.907           nan             nan             5.624           5.945           6.345           6.275          
+min_spacing_loss                     0               0               0               0               0               0               0               0              
+unattached_pcl_radius_loss           92.31           96.23           104.8           90.77           9.8             9.246           11.51           5.413          
+unattached_pcl_dt_loss               0               0               0               0               0               0               0               0              

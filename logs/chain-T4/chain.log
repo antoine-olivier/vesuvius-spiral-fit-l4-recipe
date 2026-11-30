@@ -1,0 +1,50 @@
+=== CHAIN START 2026-11-27T16:10:39Z STEPS=200 Z=[7000,7200) TAG=cal200 JOBS=2 ===
+name, memory.total [MiB], memory.used [MiB], driver_version
+Tesla T4, 15360 MiB, 0 MiB, 580.82.07
+               total        used        free      shared  buff/cache   available
+Mem:            12Gi       1.1Gi       2.0Gi       2.5Mi       9.9Gi        11Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         236G   22G  215G  10% /
+=== STAGE deps SKIPPED (already done) 2026-11-27T16:10:39Z ===
+=== STAGE villa_sync SKIPPED (already done) 2026-11-27T16:10:39Z ===
+=== STAGE build_store_tools SKIPPED (already done) 2026-11-27T16:10:39Z ===
+=== STAGE rclone_inputs SKIPPED (already done) 2026-11-27T16:10:39Z ===
+=== STAGE import_100k SKIPPED (already done) 2026-11-27T16:10:39Z ===
+=== STAGE verify_window START 2026-11-27T16:10:39Z ===
+VERIFY_WINDOW_JSON={"n_checked": 100000, "z0": 7000.0, "z1": 7200.0, "n_crossing_window": 37895, "z_fit_min_overall": 7000.0, "z_fit_max_overall": 16999.99609375, "store_opened_ro": true}
+=== STAGE verify_window END 2026-11-27T16:10:43Z duration_s=4 ===
+=== STAGE fit_cal200 START 2026-11-27T16:10:43Z ===
+FIT_SPIRAL_CONFIG_OVERRIDES={"z_begin":7000,"z_end":7200,"optimizer_num_training_steps":200,"input_use_normals":false,"input_use_gradient_magnitude":false,"object_store_refresh_links":false,"input_use_verified_patches":false,"input_disable_patches":true,"input_use_pcl_absolute":false,"input_use_pcl_relative":false,"input_use_pcl_same_winding":false,"input_use_pcl_drawn_control_points":false,"input_use_patch_overlaps":false,"input_use_outer_shell":false,"input_use_tracks":false,"input_use_winding_inference":false}
+fit_start 2026-11-27T16:10:43Z steps=200 z=[7000,7200) tag=cal200
+[HEARTBEAT 2026-11-27T16:11:24Z] alive
+[HEARTBEAT 2026-11-27T16:12:09Z] alive
+[HEARTBEAT 2026-11-27T16:12:54Z] alive
+[HEARTBEAT 2026-11-27T16:13:39Z] alive
+[HEARTBEAT 2026-11-27T16:14:24Z] alive
+[HEARTBEAT 2026-11-27T16:15:09Z] alive
+[HEARTBEAT 2026-11-27T16:15:54Z] alive
+[HEARTBEAT 2026-11-27T16:16:39Z] alive
+[HEARTBEAT 2026-11-27T16:17:24Z] alive
+[HEARTBEAT 2026-11-27T16:18:09Z] alive
+[HEARTBEAT 2026-11-27T16:18:54Z] alive
+[HEARTBEAT 2026-11-27T16:19:39Z] alive
+[HEARTBEAT 2026-11-27T16:20:24Z] alive
+[HEARTBEAT 2026-11-27T16:21:09Z] alive
+[HEARTBEAT 2026-11-27T16:21:54Z] alive
+[HEARTBEAT 2026-11-27T16:22:39Z] alive
+[HEARTBEAT 2026-11-27T16:23:24Z] alive
+[HEARTBEAT 2026-11-27T16:24:09Z] alive
+[HEARTBEAT 2026-11-27T16:24:54Z] alive
+[HEARTBEAT 2026-11-27T16:25:39Z] alive
+[HEARTBEAT 2026-11-27T16:26:24Z] alive
+[HEARTBEAT 2026-11-27T16:27:09Z] alive
+[HEARTBEAT 2026-11-27T16:27:54Z] alive
+[HEARTBEAT 2026-11-27T16:28:39Z] alive
+[HEARTBEAT 2026-11-27T16:29:24Z] alive
+[HEARTBEAT 2026-11-27T16:30:09Z] alive
+WATCHDOG_FIT: 0 pas apres 1200s (plafond 1200s), arret
+fit_end 2026-11-27T16:30:48Z code=143 reason=no_step_20min duration_s=1205
+=== STAGE fit_cal200 END 2026-11-27T16:30:48Z duration_s=1205 ===
+SUMMARY_JSON={"fit_code": 143, "stop_reason": "no_step_20min", "fit_duration_s": 1205, "metrics_lines": 0, "sec_per_step_wall": null, "vram_peak_mib": 107.0, "first_metric": null, "last_metric": null, "files": {"run.log": {"bytes": 3909, "sha256": "ca44da8df18c2778631e9f3bc3877a397c426b00b4be3ab8f5fff11646fafc81"}, "time.txt": {"bytes": 0, "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}, "verify_window.out": {"bytes": 188, "sha256": "ad14ab7509953c24adec1dbd2431e3616cfe1de5f0ad54ab18b2925fcba6534d"}, "vram.csv": {"bytes": 9352, "sha256": "e3cff89ea4c71267abbc397c6c600c9e6cc2697639f6fe9df9cef984bd2e2520"}}}
+=== CHAIN END 2026-11-27T16:30:48Z fit_code=143 reason=no_step_20min ===

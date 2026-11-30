@@ -1,0 +1,4 @@
+full_fp32_nonorm: n=76 mean=30.4% median=35% p90=38% max=41%
+full_fp32_norm: n=103 mean=28.0% median=31% p90=35% max=37%
+full_fp64_nonorm: n=242 mean=9.4% median=0% p90=35% max=41%
+full_fp64_norm: n=104 mean=27.6% median=31% p90=35% max=37%

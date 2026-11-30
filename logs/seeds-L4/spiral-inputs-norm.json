@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "volume_uuid": "20260411134726",
+  "scroll": {
+    "name": "PHercParis4",
+    "voxel_size_um": 9.6,
+    "spiral_outward_sense": "CW",
+    "base_shape_zyx": [18948, 8176, 8176]
+  },
+  "umbilicus": {"path": "/content/work/data/phercparis4/umbilicus.json"},
+  "lasagna": {"manifest": "/content/work/lasagna-paris4-las008.json"}
+}

@@ -1,0 +1,17 @@
+== Result 1: setup before optimisation ==
+chain-L4: deps=278, villa_sync=839, build_store_tools=136, rclone_inputs=339, import_100k_s1=17, verify_window=4
+  sum of setup stages = 1613 s (26.9 min)
+  + rclone_normals = 144 s -> 1757 s (29.3 min)
+chain-T4: deps=248, villa_sync=4448, build_store_tools=1625, rclone_inputs=171, import_100k=27, verify_window=4
+  sum of setup stages = 6523 s (108.7 min)
+  + import_100k_s1 (single-shard re-import) = 32 s -> 6555 s
+
+== Result 2: import reports ==
+L4 single shard: fibers=100000 shards key=1 per_shard entries=1 end_to_end_seconds=16.1 native_import_seconds=12.1
+T4 sharded store: fibers=100000 shards key=32 per_shard entries=32 end_to_end_seconds=27.0 native_import_seconds=193.9
+T4 single shard: fibers=100000 shards key=1 per_shard entries=1 end_to_end_seconds=32.6 native_import_seconds=16.6
+
+== Result 2: fits stopped on the sharded store (T4) ==
+cal200: fit_code=143 stop_reason=no_step_20min fit_duration_s=1205 metrics_lines=0 sec_per_step_wall=None
+cal200_5k: fit_code=-9 stop_reason=no_step_6min fit_duration_s=362 metrics_lines=0 sec_per_step_wall=None
+cal200_s1: fit_code=0 stop_reason=completed fit_duration_s=1163 metrics_lines=1 sec_per_step_wall=1163.0

@@ -1,0 +1,94 @@
+{
+  "fit_code": 0,
+  "stop_reason": "completed",
+  "fit_duration_s": 1163,
+  "metrics_lines": 1,
+  "sec_per_step_wall": 1163.0,
+  "vram_peak_mib": 691.0,
+  "first_metric": {
+    "iteration": 0,
+    "metrics": {
+      "total_loss": 21.313617706298828,
+      "nonfinite_grad_steps": 0.0,
+      "nonfinite_grad_steps/dr_per_winding_logit": 0.0,
+      "nonfinite_grad_steps/linear_logits": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.0": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.1": 0.0,
+      "nonfinite_grad_steps/gap_expander_params.logits": 0.0,
+      "umbilicus_loss": 8.054425239562988,
+      "sym_dirichlet_loss": 0.10692110657691956,
+      "min_spacing_loss": 0.0,
+      "unattached_pcl_radius_loss": 13.152271270751953,
+      "unattached_pcl_dt_loss": 0.0,
+      "flow_field_low_res_lr_scale": 1.0,
+      "flow_field_high_res_lr_scale": 0.2,
+      "run_dt_suppressed": 0.0,
+      "min_spacing_active_fraction": 0.0,
+      "min_spacing_gap_p10": 16.0,
+      "min_spacing_gap_p50": 16.0,
+      "min_spacing_gap_p90": 16.0,
+      "min_spacing_ell_gap_mean": 2.7725889682769775,
+      "min_spacing_violation_depth_mean": 0.0
+    }
+  },
+  "last_metric": {
+    "iteration": 0,
+    "metrics": {
+      "total_loss": 21.313617706298828,
+      "nonfinite_grad_steps": 0.0,
+      "nonfinite_grad_steps/dr_per_winding_logit": 0.0,
+      "nonfinite_grad_steps/linear_logits": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.0": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.1": 0.0,
+      "nonfinite_grad_steps/gap_expander_params.logits": 0.0,
+      "umbilicus_loss": 8.054425239562988,
+      "sym_dirichlet_loss": 0.10692110657691956,
+      "min_spacing_loss": 0.0,
+      "unattached_pcl_radius_loss": 13.152271270751953,
+      "unattached_pcl_dt_loss": 0.0,
+      "flow_field_low_res_lr_scale": 1.0,
+      "flow_field_high_res_lr_scale": 0.2,
+      "run_dt_suppressed": 0.0,
+      "min_spacing_active_fraction": 0.0,
+      "min_spacing_gap_p10": 16.0,
+      "min_spacing_gap_p50": 16.0,
+      "min_spacing_gap_p90": 16.0,
+      "min_spacing_ell_gap_mean": 2.7725889682769775,
+      "min_spacing_violation_depth_mean": 0.0
+    }
+  },
+  "files": {
+    "metrics.jsonl": {
+      "bytes": 835,
+      "sha256": "7d4d53ea94ec9615e536b7a20e5a0069e66ad90480439d37497fafd1d02fe178"
+    },
+    "non_liftable_patches.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "object_store_inputs.json": {
+      "bytes": 73101916,
+      "sha256": "8b63f0fc6efb228db4b887cbd20c27e44c5240a0674d486adb4ef4331c00080b"
+    },
+    "run.log": {
+      "bytes": 6760,
+      "sha256": "bd69df2362b1aafa496ca5bbec2a5376d85191b4fb3342ea9ae93b2e3327a2b1"
+    },
+    "satisfaction_metrics_fitted.json": {
+      "bytes": 729,
+      "sha256": "b96b8e40e4a60be7e8eaaab6b64b69a070dbb2832c191439d3b458a233868002"
+    },
+    "satisfied_fitted.json": {
+      "bytes": 5948310,
+      "sha256": "915ea88a9bc7ac2c2d11a40ebec08f78159aaa68a42b205102ac39ba93de6581"
+    },
+    "verify_window.out": {
+      "bytes": 188,
+      "sha256": "ad14ab7509953c24adec1dbd2431e3616cfe1de5f0ad54ab18b2925fcba6534d"
+    },
+    "vram.csv": {
+      "bytes": 9008,
+      "sha256": "eb16740f1ebef867320ee8be520f8f5403234b89504336eba7eec75849694c64"
+    }
+  }
+}

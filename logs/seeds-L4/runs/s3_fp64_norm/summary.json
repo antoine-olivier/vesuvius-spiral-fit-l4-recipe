@@ -1,0 +1,110 @@
+{
+  "fit_code": 0,
+  "stop_reason": "completed",
+  "fit_duration_s": 796,
+  "metrics_lines": 51,
+  "sec_per_step_wall": 15.6078,
+  "vram_peak_mib": 1014.0,
+  "first_metric": {
+    "iteration": 0,
+    "metrics": {
+      "total_loss": 51.356327056884766,
+      "nonfinite_grad_steps": 0.0,
+      "nonfinite_grad_steps/dr_per_winding_logit": 0.0,
+      "nonfinite_grad_steps/linear_logits": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.0": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.1": 0.0,
+      "nonfinite_grad_steps/gap_expander_params.logits": 0.0,
+      "umbilicus_loss": 8.054425239562988,
+      "sym_dirichlet_loss": 0.12230582535266876,
+      "dense_normals_loss": 25.498699188232422,
+      "min_spacing_loss": 0.0,
+      "unattached_pcl_radius_loss": 17.680896759033203,
+      "unattached_pcl_dt_loss": 0.0,
+      "flow_field_low_res_lr_scale": 1.0,
+      "flow_field_high_res_lr_scale": 0.2,
+      "run_dt_suppressed": 0.0,
+      "lasagna_normal_gather_seconds": 0.0007188889994722558,
+      "lasagna_normal_resident_bricks": 3357,
+      "lasagna_normal_resident_mib": 209.8125,
+      "min_spacing_active_fraction": 0.0,
+      "min_spacing_gap_p10": 16.0,
+      "min_spacing_gap_p50": 16.0,
+      "min_spacing_gap_p90": 16.0,
+      "min_spacing_ell_gap_mean": 2.7725889682769775,
+      "min_spacing_violation_depth_mean": 0.0
+    }
+  },
+  "last_metric": {
+    "iteration": 10000,
+    "metrics": {
+      "total_loss": 21.276145935058594,
+      "nonfinite_grad_steps": 0.0,
+      "nonfinite_grad_steps/dr_per_winding_logit": 0.0,
+      "nonfinite_grad_steps/linear_logits": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.0": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.1": 0.0,
+      "nonfinite_grad_steps/gap_expander_params.logits": 0.0,
+      "umbilicus_loss": 0.004526176489889622,
+      "sym_dirichlet_loss": 3.414196729660034,
+      "dense_normals_loss": 6.345264434814453,
+      "min_spacing_loss": 0.0,
+      "unattached_pcl_radius_loss": 11.51215934753418,
+      "unattached_pcl_dt_loss": 0.0,
+      "flow_field_low_res_lr_scale": 1.0,
+      "flow_field_high_res_lr_scale": 0.2,
+      "run_dt_suppressed": 0.0,
+      "lasagna_normal_gather_seconds": 0.000278023000646499,
+      "lasagna_normal_resident_bricks": 3357,
+      "lasagna_normal_resident_mib": 209.8125,
+      "min_spacing_active_fraction": 0.0,
+      "min_spacing_gap_p10": 15.225214004516602,
+      "min_spacing_gap_p50": 16.34029769897461,
+      "min_spacing_gap_p90": 17.475543975830078,
+      "min_spacing_ell_gap_mean": 2.7930893898010254,
+      "min_spacing_violation_depth_mean": 0.0
+    }
+  },
+  "files": {
+    "cpu.log": {
+      "bytes": 22036,
+      "sha256": "96bd2e779f2e0fce9d355d357fcee69a6c13dfbef4c5455ea028fe410d562e60"
+    },
+    "metrics.jsonl": {
+      "bytes": 53873,
+      "sha256": "5e66a5fb84c41ccc9b23df3b514e20e9b29fbc611510aa219e8669fc1d50176a"
+    },
+    "non_liftable_patches.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "object_store_inputs.json": {
+      "bytes": 73102134,
+      "sha256": "ea9d3464156ac2ef6a94f06d3431b38f0d79ceca6e86d4cfea4dc9c3addacb2e"
+    },
+    "overrides.txt": {
+      "bytes": 546,
+      "sha256": "6b89b577d44b878f3478216a3bd110fbfebf0fbaadef60124f4da6e97a1f3559"
+    },
+    "run.log": {
+      "bytes": 22911,
+      "sha256": "f8ee1af334308acb558c6797ff2f94140dbe9b9e8ae5d2dff82a6bebf874c036"
+    },
+    "satisfaction_metrics_fitted.json": {
+      "bytes": 728,
+      "sha256": "327b3b8968453166ad0f0cea9df31c184bf55782e49a5caf8c9c88fa2a96b24b"
+    },
+    "satisfied_fitted.json": {
+      "bytes": 5940123,
+      "sha256": "b527a73a1f76abf3494b9659e3f4db05fd727927d35aa80feb197f9431a17d99"
+    },
+    "time.txt": {
+      "bytes": 957,
+      "sha256": "27b3b6a9742c5a3819dce683c42a64affd10569884b97ac7d8bfaa0c71e58db0"
+    },
+    "vram.csv": {
+      "bytes": 6296,
+      "sha256": "81cbc4943b2c7381bb6d9758e4b296f171eb75f2b35f55b184879e9736fc91dc"
+    }
+  }
+}

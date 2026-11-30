@@ -1,0 +1,9 @@
+input size 64^3, seed 20261127, 5 random inputs, jax 0.12.1, torch 2.15.0+cpu, devices ['cpu:0']
+  input 0: max|diff|=1.106e-04  mean|diff|=3.913e-06  max|out|=47.8
+  input 1: max|diff|=8.202e-05  mean|diff|=4.025e-06  max|out|=36.2
+  input 2: max|diff|=8.202e-05  mean|diff|=3.830e-06  max|out|=30.2
+  input 3: max|diff|=7.057e-05  mean|diff|=4.184e-06  max|out|=41.9
+  input 4: max|diff|=6.485e-05  mean|diff|=3.573e-06  max|out|=27.4
+max abs deviation over inputs (recomputed from the rows): 1.106e-04  (stored: 1.106e-04)
+negative control (last block head x1.01): 0.27
+criterion 0.001  pass=True

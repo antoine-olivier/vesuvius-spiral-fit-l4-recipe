@@ -1,0 +1,18 @@
+== CPU per thread (top samples every 30 s; main thread = 1st python line) ==
+s2_fp32_norm: n=25 main thread mean=75% (>=90% in 10/25) ; busiest 2nd thread max=40% ; machine CPU idle mean=89%
+s2_fp64_norm: n=51 main thread mean=87% (>=90% in 35/51) ; busiest 2nd thread max=42% ; machine CPU idle mean=89%
+s3_fp32_norm: n=25 main thread mean=76% (>=90% in 10/25) ; busiest 2nd thread max=42% ; machine CPU idle mean=89%
+s3_fp64_norm: n=25 main thread mean=75% (>=90% in 9/25) ; busiest 2nd thread max=42% ; machine CPU idle mean=89%
+
+== Last metric (step 10,000): loss terms ==
+term                                     s1_fp64   s1_fp32   s2_fp64   s2_fp32   s3_fp64   s3_fp32  
+unattached_pcl_radius_loss               92.3      96.2      9.8       9.25      11.5      5.41     
+total_loss                               101       105       19        19        21.3      16.2     
+sym_dirichlet_loss                       2.75      2.91      3.58      3.77      3.41      4.45     
+dense_normals_loss                       5.91      5.91      5.62      5.95      6.35      6.28     
+min_spacing_gap_p90                      17.4      17.4      17.4      17.5      17.5      17.4     
+min_spacing_gap_p10                      15.2      15.2      15.2      15.3      15.2      15.1     
+min_spacing_gap_p50                      16.3      16.3      16.3      16.3      16.3      16.3     
+min_spacing_ell_gap_mean                 2.79      2.79      2.79      2.79      2.79      2.79     
+umbilicus_loss                           0.00777   0.0247    0.00737   0.00903   0.00453   0.0134   
+lasagna_normal_gather_seconds            0.000371  0.000417  0.000339  0.000293  0.000278  0.000303 

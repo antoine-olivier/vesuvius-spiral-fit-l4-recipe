@@ -1,0 +1,102 @@
+{
+  "fit_code": 0,
+  "stop_reason": "completed",
+  "fit_duration_s": 800,
+  "metrics_lines": 51,
+  "sec_per_step_wall": 15.6863,
+  "vram_peak_mib": 1014.0,
+  "first_metric": {
+    "iteration": 0,
+    "metrics": {
+      "total_loss": 46.5789680480957,
+      "nonfinite_grad_steps": 0.0,
+      "nonfinite_grad_steps/dr_per_winding_logit": 0.0,
+      "nonfinite_grad_steps/linear_logits": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.0": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.1": 0.0,
+      "nonfinite_grad_steps/gap_expander_params.logits": 0.0,
+      "umbilicus_loss": 8.054425239562988,
+      "sym_dirichlet_loss": 0.10692110657691956,
+      "dense_normals_loss": 25.265348434448242,
+      "min_spacing_loss": 0.0,
+      "unattached_pcl_radius_loss": 13.152271270751953,
+      "unattached_pcl_dt_loss": 0.0,
+      "flow_field_low_res_lr_scale": 1.0,
+      "flow_field_high_res_lr_scale": 0.2,
+      "run_dt_suppressed": 0.0,
+      "lasagna_normal_gather_seconds": 0.0007287460002771695,
+      "lasagna_normal_resident_bricks": 3357,
+      "lasagna_normal_resident_mib": 209.8125,
+      "min_spacing_active_fraction": 0.0,
+      "min_spacing_gap_p10": 16.0,
+      "min_spacing_gap_p50": 16.0,
+      "min_spacing_gap_p90": 16.0,
+      "min_spacing_ell_gap_mean": 2.7725889682769775,
+      "min_spacing_violation_depth_mean": 0.0
+    }
+  },
+  "last_metric": {
+    "iteration": 10000,
+    "metrics": {
+      "total_loss": 105.06623840332031,
+      "nonfinite_grad_steps": 0.0,
+      "nonfinite_grad_steps/dr_per_winding_logit": 0.0,
+      "nonfinite_grad_steps/linear_logits": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.0": 0.0,
+      "nonfinite_grad_steps/flow_field.flows.1": 0.0,
+      "nonfinite_grad_steps/gap_expander_params.logits": 0.0,
+      "umbilicus_loss": 0.024722350761294365,
+      "sym_dirichlet_loss": 2.905695915222168,
+      "dense_normals_loss": 5.906939506530762,
+      "min_spacing_loss": 0.0,
+      "unattached_pcl_radius_loss": 96.2288818359375,
+      "unattached_pcl_dt_loss": 0.0,
+      "flow_field_low_res_lr_scale": 1.0,
+      "flow_field_high_res_lr_scale": 0.2,
+      "run_dt_suppressed": 0.0,
+      "lasagna_normal_gather_seconds": 0.0004168109999227454,
+      "lasagna_normal_resident_bricks": 3357,
+      "lasagna_normal_resident_mib": 209.8125,
+      "min_spacing_active_fraction": 0.0,
+      "min_spacing_gap_p10": 15.22567367553711,
+      "min_spacing_gap_p50": 16.33494758605957,
+      "min_spacing_gap_p90": 17.429861068725586,
+      "min_spacing_ell_gap_mean": 2.791808843612671,
+      "min_spacing_violation_depth_mean": 0.0
+    }
+  },
+  "files": {
+    "metrics.jsonl": {
+      "bytes": 53865,
+      "sha256": "860dafa413e9cabd0db0525e347a8e411ade53e1ab958585dc46714ab62d2c14"
+    },
+    "non_liftable_patches.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "object_store_inputs.json": {
+      "bytes": 73102134,
+      "sha256": "d05b81660b37f5424ce6e19b4897d9be4eb80e645db69e65617e6309f61cb5f1"
+    },
+    "run.log": {
+      "bytes": 22688,
+      "sha256": "3155a637285481a23bc613a262a66dfbe64226d34ae1bb759b27f8d1ea685d64"
+    },
+    "satisfaction_metrics_fitted.json": {
+      "bytes": 726,
+      "sha256": "6e44ec9dcc0be67dc34110643c24d5bdbcbecc6142cd5ff1007093e612c2f21d"
+    },
+    "satisfied_fitted.json": {
+      "bytes": 5941164,
+      "sha256": "72eae4a4737c40516bdba19627614bb4c89dd93972352267daef5944c7790ac5"
+    },
+    "time.txt": {
+      "bytes": 958,
+      "sha256": "f7d712400c1be43f5e059f107dfcbcf211dff7441f8d50622ee9c430925dbe3b"
+    },
+    "vram.csv": {
+      "bytes": 6328,
+      "sha256": "53ac047e48351fc73eb99f1e94238053baa246bd0ae29c2ea5652779eadd0767"
+    }
+  }
+}

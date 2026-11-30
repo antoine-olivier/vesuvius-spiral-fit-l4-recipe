@@ -1,0 +1,325 @@
+--- 2026-11-28T22:46:07Z pid=38199
+top - 22:46:09 up  1:20,  0 user,  load average: 1.11, 1.34, 1.52
+Threads:  39 total,   1 running,  38 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.1 us,  3.5 sy,  0.0 ni, 91.1 id,  0.2 wa,  0.0 hi,  0.1 si,  0.0 st 
+MiB Mem :  54229.1 total,   4355.6 free,   2784.4 used,  47733.7 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  51444.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   37.7g   1.3g 446108 R  99.5   2.5   0:12.18 python
+  38202 root      20   0   37.7g   1.3g 446108 S   0.0   2.5   0:00.11 python
+  38203 root      20   0   37.7g   1.3g 446108 S   0.0   2.5   0:00.11 python
+  38204 root      20   0   37.7g   1.3g 446108 S   0.0   2.5   0:00.11 python
+  38205 root      20   0   37.7g   1.3g 446108 S   0.0   2.5   0:00.11 python
+--- 2026-11-28T22:46:39Z pid=38199
+top - 22:46:42 up  1:20,  0 user,  load average: 1.13, 1.32, 1.51
+Threads:  38 total,   1 running,  37 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  7.6 us,  1.0 sy,  0.0 ni, 91.1 id,  0.2 wa,  0.0 hi,  0.1 si,  0.0 st 
+MiB Mem :  54229.1 total,   3066.7 free,   4038.2 used,  47768.8 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  50190.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   39.0g   2.5g 446556 R  99.9   4.7   0:44.20 python
+  38202 root      20   0   39.0g   2.5g 446556 S   0.0   4.7   0:00.11 python
+  38203 root      20   0   39.0g   2.5g 446556 S   0.0   4.7   0:00.11 python
+  38204 root      20   0   39.0g   2.5g 446556 S   0.0   4.7   0:00.11 python
+  38205 root      20   0   39.0g   2.5g 446556 S   0.0   4.7   0:00.11 python
+--- 2026-11-28T22:47:12Z pid=38199
+top - 22:47:14 up  1:21,  0 user,  load average: 1.13, 1.30, 1.50
+Threads:  38 total,   1 running,  37 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.3 us,  3.4 sy,  0.0 ni, 88.0 id,  0.1 wa,  0.0 hi,  0.2 si,  0.0 st 
+MiB Mem :  54229.1 total,   3475.3 free,   3629.4 used,  47769.0 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  50599.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   38.5g   2.1g 449176 R  99.9   3.9   1:16.43 python
+  38202 root      20   0   38.5g   2.1g 449176 S   0.0   3.9   0:00.11 python
+  38203 root      20   0   38.5g   2.1g 449176 S   0.0   3.9   0:00.11 python
+  38204 root      20   0   38.5g   2.1g 449176 S   0.0   3.9   0:00.11 python
+  38205 root      20   0   38.5g   2.1g 449176 S   0.0   3.9   0:00.11 python
+--- 2026-11-28T22:47:44Z pid=38199
+top - 22:47:46 up  1:22,  0 user,  load average: 1.14, 1.28, 1.49
+Threads:  38 total,   1 running,  37 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.1 us,  2.7 sy,  0.0 ni, 91.1 id,  0.1 wa,  0.0 hi,  0.1 si,  0.0 st 
+MiB Mem :  54229.1 total,   3050.5 free,   4054.0 used,  47769.2 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  50175.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   38.9g   2.5g 449176 R  99.9   4.7   1:48.65 python
+  38202 root      20   0   38.9g   2.5g 449176 S   0.0   4.7   0:00.11 python
+  38203 root      20   0   38.9g   2.5g 449176 S   0.0   4.7   0:00.11 python
+  38204 root      20   0   38.9g   2.5g 449176 S   0.0   4.7   0:00.11 python
+  38205 root      20   0   38.9g   2.5g 449176 S   0.0   4.7   0:00.11 python
+--- 2026-11-28T22:48:16Z pid=38199
+top - 22:48:18 up  1:22,  0 user,  load average: 1.13, 1.27, 1.47
+Threads:  38 total,   1 running,  37 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  0.3 sy,  0.0 ni, 91.1 id,  0.1 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  54229.1 total,   2619.2 free,   4485.0 used,  47769.5 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  49744.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   39.3g   2.9g 449300 R  99.5   5.5   2:20.86 python
+  38202 root      20   0   39.3g   2.9g 449300 S   0.0   5.5   0:00.11 python
+  38203 root      20   0   39.3g   2.9g 449300 S   0.0   5.5   0:00.11 python
+  38204 root      20   0   39.3g   2.9g 449300 S   0.0   5.5   0:00.11 python
+  38205 root      20   0   39.3g   2.9g 449300 S   0.0   5.5   0:00.11 python
+--- 2026-11-28T22:48:48Z pid=38199
+top - 22:48:50 up  1:23,  0 user,  load average: 1.29, 1.29, 1.47
+Threads:  38 total,   1 running,  37 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.4 us,  1.4 sy,  0.0 ni, 85.9 id,  0.1 wa,  0.0 hi,  0.2 si,  0.0 st 
+MiB Mem :  54229.1 total,   2273.1 free,   4831.1 used,  47769.5 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  49398.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   39.7g   3.2g 449300 R  99.5   6.1   2:53.09 python
+  38202 root      20   0   39.7g   3.2g 449300 S   0.0   6.1   0:00.11 python
+  38203 root      20   0   39.7g   3.2g 449300 S   0.0   6.1   0:00.11 python
+  38204 root      20   0   39.7g   3.2g 449300 S   0.0   6.1   0:00.11 python
+  38205 root      20   0   39.7g   3.2g 449300 S   0.0   6.1   0:00.11 python
+--- 2026-11-28T22:49:20Z pid=38199
+top - 22:49:23 up  1:23,  0 user,  load average: 1.25, 1.28, 1.46
+Threads:  38 total,   1 running,  37 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  0.3 sy,  0.0 ni, 91.2 id,  0.1 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  54229.1 total,   1943.3 free,   5160.7 used,  47769.6 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  49068.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   40.0g   3.6g 449300 R  99.9   6.8   3:25.31 python
+  38202 root      20   0   40.0g   3.6g 449300 S   0.0   6.8   0:00.11 python
+  38203 root      20   0   40.0g   3.6g 449300 S   0.0   6.8   0:00.11 python
+  38204 root      20   0   40.0g   3.6g 449300 S   0.0   6.8   0:00.11 python
+  38205 root      20   0   40.0g   3.6g 449300 S   0.0   6.8   0:00.11 python
+--- 2026-11-28T22:49:53Z pid=38199
+top - 22:49:55 up  1:24,  0 user,  load average: 1.26, 1.28, 1.45
+Threads:  38 total,   1 running,  37 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  0.3 sy,  0.0 ni, 91.0 id,  0.2 wa,  0.0 hi,  0.1 si,  0.0 st 
+MiB Mem :  54229.1 total,   1594.9 free,   5509.0 used,  47769.8 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48720.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   40.4g   3.9g 449300 R  99.9   7.4   3:57.54 python
+  38202 root      20   0   40.4g   3.9g 449300 S   0.0   7.4   0:00.11 python
+  38203 root      20   0   40.4g   3.9g 449300 S   0.0   7.4   0:00.11 python
+  38204 root      20   0   40.4g   3.9g 449300 S   0.0   7.4   0:00.11 python
+  38205 root      20   0   40.4g   3.9g 449300 S   0.0   7.4   0:00.11 python
+--- 2026-11-28T22:50:25Z pid=38199
+top - 22:50:27 up  1:24,  0 user,  load average: 1.30, 1.28, 1.45
+Threads:  43 total,   1 running,  42 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.1 us,  1.7 sy,  0.0 ni, 83.8 id,  0.3 wa,  0.0 hi,  0.1 si,  0.0 st 
+MiB Mem :  54229.1 total,   1344.1 free,   5688.1 used,  47848.2 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48541.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.6g   4.1g 472764 R  99.9   7.7   4:29.76 python
+  38257 root      20   0   65.6g   4.1g 472764 S   0.5   7.7   0:00.11 cuda-Ev+
+  38202 root      20   0   65.6g   4.1g 472764 S   0.0   7.7   0:00.11 python
+  38203 root      20   0   65.6g   4.1g 472764 S   0.0   7.7   0:00.11 python
+  38204 root      20   0   65.6g   4.1g 472764 S   0.0   7.7   0:00.11 python
+--- 2026-11-28T22:50:57Z pid=38199
+top - 22:50:59 up  1:25,  0 user,  load average: 1.23, 1.26, 1.44
+Threads:  45 total,   1 running,  44 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.5 us,  0.3 sy,  0.0 ni, 91.0 id,  0.1 wa,  0.0 hi,  0.1 si,  0.0 st 
+MiB Mem :  54229.1 total,   1147.9 free,   5812.5 used,  47920.1 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48416.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.9g   4.3g 533460 S  60.5   8.0   4:50.17 python
+  39711 root      20   0   65.9g   4.3g 533460 R  39.0   8.0   0:11.71 pt_auto+
+  38202 root      20   0   65.9g   4.3g 533460 S   0.0   8.0   0:00.11 python
+  38203 root      20   0   65.9g   4.3g 533460 S   0.0   8.0   0:00.11 python
+  38204 root      20   0   65.9g   4.3g 533460 S   0.0   8.0   0:00.11 python
+--- 2026-11-28T22:51:29Z pid=38199
+top - 22:51:32 up  1:25,  0 user,  load average: 1.20, 1.25, 1.43
+Threads:  45 total,   1 running,  44 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.3 us,  0.3 sy,  0.0 ni, 91.2 id,  0.1 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  54229.1 total,    923.5 free,   5819.4 used,  48137.5 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48409.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.9g   4.3g 533700 R  60.0   8.0   5:10.05 python
+  39711 root      20   0   65.9g   4.3g 533700 S  39.0   8.0   0:22.63 pt_auto+
+  38252 root      20   0   65.9g   4.3g 533700 S   0.5   8.0   0:00.03 spiral-+
+  38202 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38203 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+--- 2026-11-28T22:52:02Z pid=38199
+top - 22:52:04 up  1:26,  0 user,  load average: 1.24, 1.26, 1.42
+Threads:  45 total,   1 running,  44 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 14.2 us,  2.0 sy,  0.0 ni, 83.3 id,  0.1 wa,  0.0 hi,  0.4 si,  0.0 st 
+MiB Mem :  54229.1 total,    937.9 free,   5804.8 used,  48137.6 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48424.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.9g   4.3g 533700 R  60.0   8.0   5:29.35 python
+  39711 root      20   0   65.9g   4.3g 533700 S  40.0   8.0   0:35.47 pt_auto+
+  38202 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38203 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38204 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+--- 2026-11-28T22:52:34Z pid=38199
+top - 22:52:36 up  1:26,  0 user,  load average: 1.22, 1.25, 1.41
+Threads:  45 total,   1 running,  44 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  0.4 sy,  0.0 ni, 91.1 id,  0.1 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  54229.1 total,   1365.0 free,   5816.1 used,  47699.3 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48412.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.9g   4.3g 533700 R  58.0   8.0   5:49.04 python
+  39711 root      20   0   65.9g   4.3g 533700 S  42.0   8.0   0:46.61 pt_auto+
+  38202 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38203 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38204 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+--- 2026-11-28T22:53:06Z pid=38199
+top - 22:53:08 up  1:27,  0 user,  load average: 1.21, 1.24, 1.41
+Threads:  45 total,   2 running,  43 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  0.2 sy,  0.0 ni, 91.2 id,  0.2 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  54229.1 total,   1356.5 free,   5834.2 used,  47689.8 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48394.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.9g   4.3g 533700 R  60.0   8.0   6:09.01 python
+  39711 root      20   0   65.9g   4.3g 533700 R  40.0   8.0   0:57.44 pt_auto+
+  38202 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38203 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38204 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+--- 2026-11-28T22:53:38Z pid=38199
+top - 22:53:41 up  1:27,  0 user,  load average: 1.26, 1.25, 1.40
+Threads:  45 total,   1 running,  44 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.2 us,  1.7 sy,  0.0 ni, 86.8 id,  0.2 wa,  0.0 hi,  0.2 si,  0.0 st 
+MiB Mem :  54229.1 total,   1380.3 free,   5810.1 used,  47690.0 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48418.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.9g   4.3g 533700 R  59.5   8.0   6:28.27 python
+  39711 root      20   0   65.9g   4.3g 533700 S  40.0   8.0   1:10.30 pt_auto+
+  38202 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38203 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38204 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+--- 2026-11-28T22:54:11Z pid=38199
+top - 22:54:13 up  1:28,  0 user,  load average: 1.30, 1.25, 1.40
+Threads:  45 total,   1 running,  44 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  0.3 sy,  0.0 ni, 91.2 id,  0.2 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  54229.1 total,   1376.1 free,   5805.5 used,  47698.8 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48423.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.9g   4.3g 533700 R  59.5   8.0   6:48.00 python
+  39711 root      20   0   65.9g   4.3g 533700 S  40.0   8.0   1:21.40 pt_auto+
+  38202 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38203 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38204 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+--- 2026-11-28T22:54:43Z pid=38199
+top - 22:54:45 up  1:29,  0 user,  load average: 1.31, 1.26, 1.39
+Threads:  45 total,   1 running,  44 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  0.3 sy,  0.0 ni, 91.1 id,  0.1 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  54229.1 total,   1386.2 free,   5806.3 used,  47687.9 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48422.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.9g   4.3g 533700 R  60.7   8.0   7:07.88 python
+  39711 root      20   0   65.9g   4.3g 533700 S  38.3   8.0   1:32.34 pt_auto+
+  38202 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38203 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38204 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+--- 2026-11-28T22:55:15Z pid=38199
+top - 22:55:17 up  1:29,  0 user,  load average: 1.24, 1.25, 1.38
+Threads:  45 total,   0 running,  45 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.7 us,  0.6 sy,  0.0 ni, 90.3 id,  0.1 wa,  0.0 hi,  0.2 si,  0.0 st 
+MiB Mem :  54229.1 total,   1382.9 free,   5809.3 used,  47688.2 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48419.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.9g   4.3g 533700 S  59.2   8.0   7:27.39 python
+  39711 root      20   0   65.9g   4.3g 533700 S  39.3   8.0   1:44.95 pt_auto+
+  38202 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38203 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38204 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+--- 2026-11-28T22:55:47Z pid=38199
+top - 22:55:49 up  1:30,  0 user,  load average: 1.31, 1.27, 1.38
+Threads:  45 total,   1 running,  44 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.5 us,  0.4 sy,  0.0 ni, 90.9 id,  0.2 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  54229.1 total,   1379.1 free,   5819.3 used,  47682.1 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48409.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.9g   4.3g 533700 S  60.5   8.0   7:47.35 python
+  39711 root      20   0   65.9g   4.3g 533700 R  39.0   8.0   1:55.86 pt_auto+
+  38202 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38203 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38204 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+--- 2026-11-28T22:56:19Z pid=38199
+top - 22:56:22 up  1:30,  0 user,  load average: 1.21, 1.24, 1.37
+Threads:  45 total,   0 running,  45 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  5.3 us,  4.1 sy,  0.0 ni, 83.1 id,  7.3 wa,  0.0 hi,  0.3 si,  0.0 st 
+MiB Mem :  54229.1 total,   1376.7 free,   5821.4 used,  47682.3 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48407.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.9g   4.3g 533700 D  61.5   8.0   8:07.60 python
+  38202 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38203 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38204 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+  38205 root      20   0   65.9g   4.3g 533700 S   0.0   8.0   0:00.11 python
+--- 2026-11-28T22:56:52Z pid=38199
+top - 22:56:54 up  1:31,  0 user,  load average: 1.18, 1.23, 1.36
+Threads:  45 total,   1 running,  44 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  0.3 sy,  0.0 ni, 91.1 id,  0.2 wa,  0.0 hi,  0.1 si,  0.0 st 
+MiB Mem :  54229.1 total,   1360.0 free,   5808.8 used,  47711.6 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48420.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.9g   4.3g 533744 R  57.5   8.0   8:26.64 python
+  39711 root      20   0   65.9g   4.3g 533744 S  41.5   8.0   2:19.54 pt_auto+
+  38202 root      20   0   65.9g   4.3g 533744 S   0.0   8.0   0:00.11 python
+  38203 root      20   0   65.9g   4.3g 533744 S   0.0   8.0   0:00.11 python
+  38204 root      20   0   65.9g   4.3g 533744 S   0.0   8.0   0:00.11 python
+--- 2026-11-28T22:57:24Z pid=38199
+top - 22:57:26 up  1:31,  0 user,  load average: 1.11, 1.20, 1.35
+Threads:  45 total,   1 running,  44 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  0.4 sy,  0.0 ni, 91.1 id,  0.1 wa,  0.0 hi,  0.1 si,  0.0 st 
+MiB Mem :  54229.1 total,   1345.3 free,   5816.2 used,  47718.8 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48412.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.9g   4.3g 533744 R  60.0   8.0   8:46.48 python
+  39711 root      20   0   65.9g   4.3g 533744 S  40.5   8.0   2:30.48 pt_auto+
+  38257 root      20   0   65.9g   4.3g 533744 S   0.5   8.0   0:00.29 cuda-Ev+
+  38202 root      20   0   65.9g   4.3g 533744 S   0.0   8.0   0:00.11 python
+  38203 root      20   0   65.9g   4.3g 533744 S   0.0   8.0   0:00.11 python
+--- 2026-11-28T22:57:56Z pid=38199
+top - 22:57:58 up  1:32,  0 user,  load average: 1.13, 1.20, 1.34
+Threads:  45 total,   1 running,  44 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 12.8 us,  1.4 sy,  0.0 ni, 85.6 id,  0.1 wa,  0.0 hi,  0.1 si,  0.0 st 
+MiB Mem :  54229.1 total,   1351.5 free,   5809.9 used,  47719.0 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48419.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.9g   4.3g 533744 R  60.5   8.0   9:05.91 python
+  39711 root      20   0   65.9g   4.3g 533744 S  39.0   8.0   2:43.18 pt_auto+
+  38202 root      20   0   65.9g   4.3g 533744 S   0.0   8.0   0:00.11 python
+  38203 root      20   0   65.9g   4.3g 533744 S   0.0   8.0   0:00.11 python
+  38204 root      20   0   65.9g   4.3g 533744 S   0.0   8.0   0:00.11 python
+--- 2026-11-28T22:58:28Z pid=38199
+top - 22:58:31 up  1:32,  0 user,  load average: 1.13, 1.19, 1.33
+Threads:  45 total,   2 running,  43 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.4 us,  0.3 sy,  0.0 ni, 91.2 id,  0.1 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  54229.1 total,   1358.9 free,   5813.2 used,  47708.3 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48415.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.9g   4.3g 533744 R  61.5   8.0   9:25.94 python
+  39711 root      20   0   65.9g   4.3g 533744 R  38.5   8.0   2:54.01 pt_auto+
+  38202 root      20   0   65.9g   4.3g 533744 S   0.0   8.0   0:00.11 python
+  38203 root      20   0   65.9g   4.3g 533744 S   0.0   8.0   0:00.11 python
+  38204 root      20   0   65.9g   4.3g 533744 S   0.0   8.0   0:00.11 python
+--- 2026-11-28T22:59:01Z pid=38199
+top - 22:59:03 up  1:33,  0 user,  load average: 1.21, 1.21, 1.33
+Threads:  44 total,   1 running,  43 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.5 us,  0.3 sy,  0.0 ni, 91.1 id,  0.1 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  54229.1 total,   1257.2 free,   5811.6 used,  47811.6 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  48417.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+  38199 root      20   0   65.9g   4.3g 537712 R  99.9   8.1   9:48.00 python
+  38202 root      20   0   65.9g   4.3g 537712 S   0.0   8.1   0:00.11 python
+  38203 root      20   0   65.9g   4.3g 537712 S   0.0   8.1   0:00.11 python
+  38204 root      20   0   65.9g   4.3g 537712 S   0.0   8.1   0:00.11 python
+  38205 root      20   0   65.9g   4.3g 537712 S   0.0   8.1   0:00.11 python

@@ -1,0 +1,19 @@
+== bf16, 128^3, batch 2: steps/s, remat used, parameters ==
+v6e1  A128-bfloat16: 2.11658 steps/s  remat_used=False  param_count=25188225 (25.19 M)  steps_measured=30
+v6e1  B128-bfloat16: 5.70387 steps/s  remat_used=True  param_count=85843712 (85.84 M)  steps_measured=30
+L4    A128-bfloat16: 1.53392 steps/s  remat_used=False  param_count=25188225 (25.19 M)  steps_measured=30
+L4    B128-bfloat16: 0.94559 steps/s  remat_used=True  param_count=85843712 (85.84 M)  steps_measured=30
+v5e1  A128-bfloat16: 1.15306 steps/s  remat_used=True  param_count=25188225 (25.19 M)  steps_measured=30
+v5e1  B128-bfloat16: 2.13235 steps/s  remat_used=True  param_count=85843712 (85.84 M)  steps_measured=30
+
+== throughput ratios against the L4 ==
+v6e1 / L4 on 3D ViT (net B): 6.03x
+v5e1 / L4 on 3D ViT (net B): 2.26x
+v6e1 / L4 on 3D Conv (net A): 1.38x
+v5e1 / L4 on 3D Conv (net A): 0.75x
+
+== cost per step relative to the L4 (rates are inputs from the text, not from the logs) ==
+v6e1 3D ViT: 0.43x the L4 cost (L4 rate 2.33 (weekend runs))
+v6e1 3D ViT: 0.52x the L4 cost (L4 rate 1.94 (earlier pilot))
+v6e1 3D Conv: 1.89x the L4 cost (L4 rate 2.33 (weekend runs))
+v6e1 3D Conv: 2.28x the L4 cost (L4 rate 1.94 (earlier pilot))

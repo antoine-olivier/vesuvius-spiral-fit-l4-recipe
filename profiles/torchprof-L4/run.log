@@ -1,0 +1,90 @@
+iterations (0.0%) ? elapsed 0s
+PROGRESS Optimizing ? 0/501 iterations (0.0%) ? elapsed 31s
+PROGRESS Optimizing ? 0/501 iterations (0.0%) ? elapsed 1m 01s
+PROGRESS Optimizing ? 0/501 iterations (0.0%) ? elapsed 1m 31s
+PROGRESS Optimizing ? 0/501 iterations (0.0%) ? elapsed 2m 01s
+PROGRESS Optimizing ? 0/501 iterations (0.0%) ? elapsed 2m 31s
+PROGRESS Optimizing ? 0/501 iterations (0.0%) ? elapsed 3m 01s
+PROGRESS Optimizing ? 0/501 iterations (0.0%) ? elapsed 3m 31s
+PROGRESS Optimizing ? 0/501 iterations (0.0%) ? elapsed 4m 01s
+PROGRESS Optimizing ? 0/501 iterations (0.0%) ? elapsed 4m 31s
+PROGRESS Optimizing ? 0/501 iterations (0.0%) ? elapsed 5m 01s
+PROGRESS Optimizing ? 0/501 iterations (0.0%) ? elapsed 5m 31s
+PROGRESS Optimizing ? 0/501 iterations (0.0%) ? elapsed 6m 01s
+PROGRESS Optimizing ? 0/501 iterations (0.0%) ? elapsed 6m 31s
+PROGRESS Optimizing ? 0/501 iterations (0.0%) ? elapsed 7m 01s
+scaled per-step counts by 0.021 for the 200-slice z-range [7000, 7200) (reference 9500 slices):
+  sample_count_patches_per_step=8
+  sample_count_patches_per_step_for_dt=5
+  sample_count_relative_winding_pcls=1
+  sample_count_absolute_winding_pcls=1
+  sample_count_unattached_pcls_per_step=2
+  sample_count_tracks_per_step=1011
+  sample_count_dense_normal_points=1263
+  sample_count_fiber_direction_points=1263
+  sample_count_winding_model_relative_pairs=2695
+  sample_count_winding_model_density_pairs=2695
+  sample_count_regularisation_points=95
+  sample_count_shell_samples=517
+link refresh: off; pinning commit 2
+object-store inputs frozen: digest 8c5470b78cce5415
+ loaded 0 patches from the object store
+object store /content/work/store-100k/store.vcobj (de905f26-c2d5-4018-8b80-1fd1de9ae8f2, generation 9c8283ed-8e9a-46b7-8dde-833e2e4096ef)
+fit volume 20260411134726 (inferred); units: reference-volume voxels (ZYX)
+surfaces: 0 selected (0 UUID(s))
+point collections: 0 selected (0 UUID(s))
+fibers: 100000 selected (all active); 100000 at scale 4
+tracks: 0 selected (0 UUID(s))
+outer shell: none (no surface tagged spiral-outer-shell)
+relationships consumed (pending and approved): none
+constraints: fiber branches 0, fibers 100000, patch overlaps unused (input_use_patch_overlaps off) 0, patches 0
+views: 0 cross-patch (none), 33355 strips (fibers 33355)
+fiber links: 0 in 0 component(s); 0 merged cross-patch fiber component(s)
+patch overlaps: 0 edge(s) as 0 pair view(s)
+pcls: 0 cross-patch, 33355 unattached
+  cross-patch sampling groups: 
+  unattached sampling groups: fibers: 33355
+fitting 0 patches
+object-store input manifest: /content/work/runs/tprof_fp64_nonorm/object_store_inputs.json
+no outer-shell losses; using configured shell_outer_winding_idx = 130 for the dense and regularisation losses
+theta topology ready (60.0s, peak RSS 4.16 GiB)
+trainable parameters: 31,762,688 (127.1 MB) - gradient volume all-reduced every step in distributed mode
+WARNING: loss_weight_dense_spacing_density > 0 but dense_spacing_mode='winding_model'; this component runs only in 'winding_model' mode and is INACTIVE.
+step 0: loss = 21.3, umbilicus = 8.1, sym_dirichlet = 0.1, min_spacing = 0.0, unattached_pcl_radius = 13.2, unattached_pcl_dt = 0.0
+PROGRESS Optimizing ? 54/501 iterations (10.8%) ? 0.1 it/s ? elapsed 7m 31s ? ETA 1h 02m
+PROGRESS Optimizing ? 54/501 iterations (10.8%) ? 0.1 it/s ? elapsed 8m 01s ? ETA 1h 06m
+PROGRESS Optimizing ? 54/501 iterations (10.8%) ? 0.1 it/s ? elapsed 8m 31s ? ETA 1h 10m
+PROGRESS Optimizing ? 54/501 iterations (10.8%) ? 0.1 it/s ? elapsed 9m 01s ? ETA 1h 14m
+PROGRESS Optimizing ? 54/501 iterations (10.8%) ? 0.1 it/s ? elapsed 9m 31s ? ETA 1h 18m
+PROGRESS Optimizing ? 54/501 iterations (10.8%) ? 0.1 it/s ? elapsed 10m 01s ? ETA 1h 22m
+PROGRESS Optimizing ? 55/501 iterations (11.0%) ? 0.1 it/s ? elapsed 10m 28s ? ETA 1h 24m
+step 200: loss = 26.1, umbilicus = 0.0, sym_dirichlet = 1.1, min_spacing = 0.0, unattached_pcl_radius = 25.0, unattached_pcl_dt = 0.0
+PROGRESS Optimizing ? 217/501 iterations (43.3%) ? 0.3 it/s ? elapsed 10m 33s ? ETA 13m 48s
+/content/work/villa/spiral-fitting/.venv/lib/python3.14/site-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+PROGRESS Optimizing ? 349/501 iterations (69.7%) ? 0.5 it/s ? elapsed 10m 38s ? ETA 4m 38s
+step 400: loss = 20.1, umbilicus = 0.0, sym_dirichlet = 1.1, min_spacing = 0.0, unattached_pcl_radius = 19.0, unattached_pcl_dt = 0.0
+PROGRESS Optimizing ? 481/501 iterations (96.0%) ? 0.7 it/s ? elapsed 10m 43s ? ETA 27s
+PROGRESS Saving final checkpoint ? checkpoint_fitted.ckpt ? elapsed 0s
+PROGRESS Computing satisfaction metrics and outputs ? elapsed 0s
+PROGRESS Evaluating verified patches ? 0 patches ? elapsed 0s
+PROGRESS Evaluating point collections ? 33,355 collections ? elapsed 0s
+PROGRESS Evaluating point collections ? 33,355 collections ? elapsed 30s
+PROGRESS Evaluating point collections ? 33,355 collections ? elapsed 1m 00s
+PROGRESS Evaluating point collections ? 33,355 collections ? elapsed 1m 30s
+PROGRESS Evaluating point collections ? 33,355 collections ? elapsed 2m 00s
+PROGRESS Evaluating point collections ? 33,355 collections ? elapsed 2m 30s
+PROGRESS Transforming final mesh ? 0/17 chunks (0.0%) ? elapsed 0s
+PROGRESS Writing final mesh windings ? 0/260 windings (0.0%) ? elapsed 0s
+PROGRESS Writing final mesh windings ? 260/260 windings (100.0%) ? elapsed 1s ? ETA 0s
+patch satisfaction: 0 patches, 0 quad centers, 0 forward + 0 inverse batches, 0.00s
+satisfied_patches = 0/0 (0.0%)
+satisfied_patches_area_weighted = 0.0/0.0 (0.0%)
+boundary_satisfied_patches = 0/0 (0.0%)
+satisfied_area = 0.0/0.0 (0.0%)
+satisfied_unattached_pcls = 2925/33355 (8.8%)
+satisfied_unattached_pcl_points = 47223/166543 (28.4%)
+save_mesh fitted: winding range [10, 130)
+splice rasterization: 0 eligible quads, 0 vertex batches, 0.00s
+fit_end 2026-11-29T00:51:32Z code=0 reason=completed duration_s=1161
+
