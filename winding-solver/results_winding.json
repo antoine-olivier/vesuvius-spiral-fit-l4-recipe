@@ -1,0 +1,911 @@
+{
+  "environment": {
+    "python": "3.13.17",
+    "time_cap_s": 10.0,
+    "ortools_installed": false
+  },
+  "counterexample_7nodes_14edges": {
+    "n_nodes": 7,
+    "n_edges": 14,
+    "ground_truth_jumped_indices": [
+      11,
+      12,
+      13
+    ],
+    "authentic_cross_indices": [
+      9,
+      10
+    ],
+    "villa_objective": 2,
+    "villa_cuts": [
+      9,
+      10
+    ],
+    "villa_verified": true,
+    "improved_objective": 2,
+    "improved_cuts": [
+      9,
+      10
+    ],
+    "improved_verified": true,
+    "mincut_recall_on_true_jumps": 0.0,
+    "group_sparse_objective_groups": 1,
+    "group_sparse_cuts": [
+      11,
+      12,
+      13
+    ],
+    "group_sparse_recall_on_true_jumps": 1.0,
+    "group_sparse_verified": true,
+    "reproduced": true
+  },
+  "synthetic_summary": {
+    "total_synthetic": 18,
+    "improved_optimal": 18,
+    "improved_verified": 18,
+    "villa_optimal": 4,
+    "villa_timeouts": 14,
+    "parity_checked": 4,
+    "parity_passed": 4
+  },
+  "synthetic_runs": [
+    {
+      "target_edges": 1000,
+      "actual_nodes": 465,
+      "actual_edges": 1017,
+      "jump_rate": 0.005,
+      "n_jumps_injected": 5,
+      "seed": 0,
+      "villa": {
+        "status": "optimal",
+        "objective": 5,
+        "time_s": 0.1859,
+        "verified": true,
+        "big_M": 7513.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 5,
+        "time_s": 0.0125,
+        "verified": true,
+        "stats": {
+          "total_edges": 1017,
+          "bridges_pruned": 17,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 1000,
+          "bcc_details": [
+            {
+              "n_orig": 448,
+              "m_orig": 1000,
+              "n_red": 448,
+              "m_red": 1000,
+              "method": "cycle_packing_exact",
+              "ub": 5,
+              "lb": 5,
+              "M_B": 6.0
+            }
+          ]
+        }
+      },
+      "exact_parity": true
+    },
+    {
+      "target_edges": 1000,
+      "actual_nodes": 465,
+      "actual_edges": 1017,
+      "jump_rate": 0.005,
+      "n_jumps_injected": 5,
+      "seed": 1,
+      "villa": {
+        "status": "optimal",
+        "objective": 5,
+        "time_s": 0.396,
+        "verified": true,
+        "big_M": 7484.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 5,
+        "time_s": 0.0138,
+        "verified": true,
+        "stats": {
+          "total_edges": 1017,
+          "bridges_pruned": 17,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 1000,
+          "bcc_details": [
+            {
+              "n_orig": 448,
+              "m_orig": 1000,
+              "n_red": 448,
+              "m_red": 1000,
+              "method": "cycle_packing_exact",
+              "ub": 5,
+              "lb": 5,
+              "M_B": 6.0
+            }
+          ]
+        }
+      },
+      "exact_parity": true
+    },
+    {
+      "target_edges": 1000,
+      "actual_nodes": 465,
+      "actual_edges": 1017,
+      "jump_rate": 0.005,
+      "n_jumps_injected": 5,
+      "seed": 2,
+      "villa": {
+        "status": "optimal",
+        "objective": 5,
+        "time_s": 0.2395,
+        "verified": true,
+        "big_M": 7147.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 5,
+        "time_s": 0.0126,
+        "verified": true,
+        "stats": {
+          "total_edges": 1017,
+          "bridges_pruned": 17,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 1000,
+          "bcc_details": [
+            {
+              "n_orig": 448,
+              "m_orig": 1000,
+              "n_red": 448,
+              "m_red": 1000,
+              "method": "cycle_packing_exact",
+              "ub": 5,
+              "lb": 5,
+              "M_B": 7.0
+            }
+          ]
+        }
+      },
+      "exact_parity": true
+    },
+    {
+      "target_edges": 1000,
+      "actual_nodes": 465,
+      "actual_edges": 1017,
+      "jump_rate": 0.02,
+      "n_jumps_injected": 20,
+      "seed": 0,
+      "villa": {
+        "status": "timeout",
+        "objective": 20,
+        "time_s": 10.0102,
+        "verified": true,
+        "big_M": 7537.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 20,
+        "time_s": 0.0129,
+        "verified": true,
+        "stats": {
+          "total_edges": 1017,
+          "bridges_pruned": 17,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 1000,
+          "bcc_details": [
+            {
+              "n_orig": 448,
+              "m_orig": 1000,
+              "n_red": 448,
+              "m_red": 1000,
+              "method": "cycle_packing_exact",
+              "ub": 20,
+              "lb": 20,
+              "M_B": 26.0
+            }
+          ]
+        }
+      },
+      "exact_parity": null
+    },
+    {
+      "target_edges": 1000,
+      "actual_nodes": 465,
+      "actual_edges": 1017,
+      "jump_rate": 0.02,
+      "n_jumps_injected": 20,
+      "seed": 1,
+      "villa": {
+        "status": "optimal",
+        "objective": 20,
+        "time_s": 4.1467,
+        "verified": true,
+        "big_M": 7484.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 20,
+        "time_s": 0.0288,
+        "verified": true,
+        "stats": {
+          "total_edges": 1017,
+          "bridges_pruned": 17,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 1000,
+          "bcc_details": [
+            {
+              "n_orig": 448,
+              "m_orig": 1000,
+              "n_red": 448,
+              "m_red": 1000,
+              "method": "lp_cutting_planes_exact",
+              "ub": 20,
+              "lb": 20,
+              "n_cuts": 36,
+              "M_B": 22.0
+            }
+          ]
+        }
+      },
+      "exact_parity": true
+    },
+    {
+      "target_edges": 1000,
+      "actual_nodes": 465,
+      "actual_edges": 1017,
+      "jump_rate": 0.02,
+      "n_jumps_injected": 20,
+      "seed": 2,
+      "villa": {
+        "status": "timeout",
+        "objective": 20,
+        "time_s": 10.0083,
+        "verified": true,
+        "big_M": 7153.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 20,
+        "time_s": 0.0142,
+        "verified": true,
+        "stats": {
+          "total_edges": 1017,
+          "bridges_pruned": 17,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 1000,
+          "bcc_details": [
+            {
+              "n_orig": 448,
+              "m_orig": 1000,
+              "n_red": 448,
+              "m_red": 1000,
+              "method": "cycle_packing_exact",
+              "ub": 20,
+              "lb": 20,
+              "M_B": 24.0
+            }
+          ]
+        }
+      },
+      "exact_parity": null
+    },
+    {
+      "target_edges": 1000,
+      "actual_nodes": 465,
+      "actual_edges": 1017,
+      "jump_rate": 0.05,
+      "n_jumps_injected": 51,
+      "seed": 0,
+      "villa": {
+        "status": "timeout",
+        "objective": 51,
+        "time_s": 10.0755,
+        "verified": true,
+        "big_M": 7526.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 51,
+        "time_s": 0.0872,
+        "verified": true,
+        "stats": {
+          "total_edges": 1017,
+          "bridges_pruned": 17,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 1000,
+          "bcc_details": [
+            {
+              "n_orig": 448,
+              "m_orig": 1000,
+              "n_red": 448,
+              "m_red": 1000,
+              "method": "lp_cutting_planes_exact",
+              "ub": 51,
+              "lb": 51,
+              "n_cuts": 109,
+              "M_B": 58.0
+            }
+          ]
+        }
+      },
+      "exact_parity": null
+    },
+    {
+      "target_edges": 1000,
+      "actual_nodes": 465,
+      "actual_edges": 1017,
+      "jump_rate": 0.05,
+      "n_jumps_injected": 51,
+      "seed": 1,
+      "villa": {
+        "status": "timeout",
+        "objective": 49,
+        "time_s": 10.0274,
+        "verified": true,
+        "big_M": 7496.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 49,
+        "time_s": 0.1564,
+        "verified": true,
+        "stats": {
+          "total_edges": 1017,
+          "bridges_pruned": 17,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 1000,
+          "bcc_details": [
+            {
+              "n_orig": 448,
+              "m_orig": 1000,
+              "n_red": 448,
+              "m_red": 1000,
+              "method": "lazy_sc_lb_matched_ub",
+              "ub": 49,
+              "lb": 49,
+              "lazy_iters": 2,
+              "n_cycle_cuts": 179,
+              "M_B": 58.0
+            }
+          ]
+        }
+      },
+      "exact_parity": null
+    },
+    {
+      "target_edges": 1000,
+      "actual_nodes": 465,
+      "actual_edges": 1017,
+      "jump_rate": 0.05,
+      "n_jumps_injected": 51,
+      "seed": 2,
+      "villa": {
+        "status": "timeout",
+        "objective": 50,
+        "time_s": 10.0086,
+        "verified": true,
+        "big_M": 7159.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 50,
+        "time_s": 0.0625,
+        "verified": true,
+        "stats": {
+          "total_edges": 1017,
+          "bridges_pruned": 17,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 1000,
+          "bcc_details": [
+            {
+              "n_orig": 448,
+              "m_orig": 1000,
+              "n_red": 448,
+              "m_red": 1000,
+              "method": "lp_cutting_planes_exact",
+              "ub": 50,
+              "lb": 50,
+              "n_cuts": 111,
+              "M_B": 59.0
+            }
+          ]
+        }
+      },
+      "exact_parity": null
+    },
+    {
+      "target_edges": 5000,
+      "actual_nodes": 2296,
+      "actual_edges": 5088,
+      "jump_rate": 0.005,
+      "n_jumps_injected": 25,
+      "seed": 0,
+      "villa": {
+        "status": "timeout",
+        "objective": 25,
+        "time_s": 10.0289,
+        "verified": true,
+        "big_M": 38113.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 25,
+        "time_s": 0.0748,
+        "verified": true,
+        "stats": {
+          "total_edges": 5088,
+          "bridges_pruned": 88,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 5000,
+          "bcc_details": [
+            {
+              "n_orig": 2208,
+              "m_orig": 5000,
+              "n_red": 2208,
+              "m_red": 5000,
+              "method": "cycle_packing_exact",
+              "ub": 25,
+              "lb": 25,
+              "M_B": 29.0
+            }
+          ]
+        }
+      },
+      "exact_parity": null
+    },
+    {
+      "target_edges": 5000,
+      "actual_nodes": 2296,
+      "actual_edges": 5088,
+      "jump_rate": 0.005,
+      "n_jumps_injected": 25,
+      "seed": 1,
+      "villa": {
+        "status": "timeout",
+        "objective": 25,
+        "time_s": 11.9521,
+        "verified": true,
+        "big_M": 37868.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 25,
+        "time_s": 0.0836,
+        "verified": true,
+        "stats": {
+          "total_edges": 5088,
+          "bridges_pruned": 88,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 5000,
+          "bcc_details": [
+            {
+              "n_orig": 2208,
+              "m_orig": 5000,
+              "n_red": 2208,
+              "m_red": 5000,
+              "method": "cycle_packing_exact",
+              "ub": 25,
+              "lb": 25,
+              "M_B": 30.0
+            }
+          ]
+        }
+      },
+      "exact_parity": null
+    },
+    {
+      "target_edges": 5000,
+      "actual_nodes": 2296,
+      "actual_edges": 5088,
+      "jump_rate": 0.005,
+      "n_jumps_injected": 25,
+      "seed": 2,
+      "villa": {
+        "status": "timeout",
+        "objective": 25,
+        "time_s": 13.3161,
+        "verified": true,
+        "big_M": 37487.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 25,
+        "time_s": 0.0789,
+        "verified": true,
+        "stats": {
+          "total_edges": 5088,
+          "bridges_pruned": 88,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 5000,
+          "bcc_details": [
+            {
+              "n_orig": 2208,
+              "m_orig": 5000,
+              "n_red": 2208,
+              "m_red": 5000,
+              "method": "cycle_packing_exact",
+              "ub": 25,
+              "lb": 25,
+              "M_B": 31.0
+            }
+          ]
+        }
+      },
+      "exact_parity": null
+    },
+    {
+      "target_edges": 5000,
+      "actual_nodes": 2296,
+      "actual_edges": 5088,
+      "jump_rate": 0.02,
+      "n_jumps_injected": 102,
+      "seed": 0,
+      "villa": {
+        "status": "timeout",
+        "objective": 100,
+        "time_s": 10.7393,
+        "verified": true,
+        "big_M": 38139.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 100,
+        "time_s": 0.6264,
+        "verified": true,
+        "stats": {
+          "total_edges": 5088,
+          "bridges_pruned": 88,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 5000,
+          "bcc_details": [
+            {
+              "n_orig": 2208,
+              "m_orig": 5000,
+              "n_red": 2208,
+              "m_red": 5000,
+              "method": "lazy_sc_lb_matched_ub",
+              "ub": 100,
+              "lb": 100,
+              "lazy_iters": 1,
+              "n_cycle_cuts": 239,
+              "M_B": 116.0
+            }
+          ]
+        }
+      },
+      "exact_parity": null
+    },
+    {
+      "target_edges": 5000,
+      "actual_nodes": 2296,
+      "actual_edges": 5088,
+      "jump_rate": 0.02,
+      "n_jumps_injected": 102,
+      "seed": 1,
+      "villa": {
+        "status": "timeout",
+        "objective": 98,
+        "time_s": 10.0361,
+        "verified": true,
+        "big_M": 37914.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 98,
+        "time_s": 0.4447,
+        "verified": true,
+        "stats": {
+          "total_edges": 5088,
+          "bridges_pruned": 88,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 5000,
+          "bcc_details": [
+            {
+              "n_orig": 2208,
+              "m_orig": 5000,
+              "n_red": 2208,
+              "m_red": 5000,
+              "method": "lp_cutting_planes_exact",
+              "ub": 98,
+              "lb": 98,
+              "n_cuts": 215,
+              "M_B": 116.0
+            }
+          ]
+        }
+      },
+      "exact_parity": null
+    },
+    {
+      "target_edges": 5000,
+      "actual_nodes": 2296,
+      "actual_edges": 5088,
+      "jump_rate": 0.02,
+      "n_jumps_injected": 102,
+      "seed": 2,
+      "villa": {
+        "status": "timeout",
+        "objective": 100,
+        "time_s": 10.0297,
+        "verified": true,
+        "big_M": 37507.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 100,
+        "time_s": 0.6247,
+        "verified": true,
+        "stats": {
+          "total_edges": 5088,
+          "bridges_pruned": 88,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 5000,
+          "bcc_details": [
+            {
+              "n_orig": 2208,
+              "m_orig": 5000,
+              "n_red": 2208,
+              "m_red": 5000,
+              "method": "lp_cutting_planes_exact",
+              "ub": 100,
+              "lb": 100,
+              "n_cuts": 239,
+              "M_B": 116.0
+            }
+          ]
+        }
+      },
+      "exact_parity": null
+    },
+    {
+      "target_edges": 5000,
+      "actual_nodes": 2296,
+      "actual_edges": 5088,
+      "jump_rate": 0.05,
+      "n_jumps_injected": 254,
+      "seed": 0,
+      "villa": {
+        "status": "timeout",
+        "objective": 249,
+        "time_s": 10.0389,
+        "verified": true,
+        "big_M": 38175.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 249,
+        "time_s": 3.3469,
+        "verified": true,
+        "stats": {
+          "total_edges": 5088,
+          "bridges_pruned": 88,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 5000,
+          "bcc_details": [
+            {
+              "n_orig": 2208,
+              "m_orig": 5000,
+              "n_red": 2208,
+              "m_red": 5000,
+              "method": "lazy_sc_lb_matched_ub",
+              "ub": 249,
+              "lb": 249,
+              "lazy_iters": 2,
+              "n_cycle_cuts": 1210,
+              "M_B": 299.0
+            }
+          ]
+        }
+      },
+      "exact_parity": null
+    },
+    {
+      "target_edges": 5000,
+      "actual_nodes": 2296,
+      "actual_edges": 5088,
+      "jump_rate": 0.05,
+      "n_jumps_injected": 254,
+      "seed": 1,
+      "villa": {
+        "status": "timeout",
+        "objective": 248,
+        "time_s": 10.0309,
+        "verified": true,
+        "big_M": 37881.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 248,
+        "time_s": 4.4764,
+        "verified": true,
+        "stats": {
+          "total_edges": 5088,
+          "bridges_pruned": 88,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 5000,
+          "bcc_details": [
+            {
+              "n_orig": 2208,
+              "m_orig": 5000,
+              "n_red": 2208,
+              "m_red": 5000,
+              "method": "lazy_sc_lb_matched_ub",
+              "ub": 248,
+              "lb": 248,
+              "lazy_iters": 3,
+              "n_cycle_cuts": 1304,
+              "M_B": 307.0
+            }
+          ]
+        }
+      },
+      "exact_parity": null
+    },
+    {
+      "target_edges": 5000,
+      "actual_nodes": 2296,
+      "actual_edges": 5088,
+      "jump_rate": 0.05,
+      "n_jumps_injected": 254,
+      "seed": 2,
+      "villa": {
+        "status": "timeout",
+        "objective": 247,
+        "time_s": 10.0303,
+        "verified": true,
+        "big_M": 37553.0
+      },
+      "improved": {
+        "status": "optimal",
+        "objective": 247,
+        "time_s": 4.4252,
+        "verified": true,
+        "stats": {
+          "total_edges": 5088,
+          "bridges_pruned": 88,
+          "multi_bccs": 1,
+          "incoherent_bccs": 1,
+          "reduced_edges_in_incoherent_bccs": 5000,
+          "bcc_details": [
+            {
+              "n_orig": 2208,
+              "m_orig": 5000,
+              "n_red": 2208,
+              "m_red": 5000,
+              "method": "lazy_sc_lb_matched_ub",
+              "ub": 247,
+              "lb": 247,
+              "lazy_iters": 3,
+              "n_cycle_cuts": 1535,
+              "M_B": 305.0
+            }
+          ]
+        }
+      },
+      "exact_parity": null
+    }
+  ],
+  "real_paris4": {
+    "n_nodes": 12839,
+    "n_edges": 26943,
+    "sources": {
+      "human_dir": "PHerc. Paris 4 public human winding annotations (abs_winding, relative_windings, same_windings)",
+      "attachments": "PHerc. Paris 4 object-store patch attachments",
+      "umbilicus": "PHerc. Paris 4 umbilicus.json"
+    },
+    "villa": {
+      "status": "timeout",
+      "solver_status": "hard_timeout_presolve>15.0s",
+      "objective": null,
+      "time_s": 15.8876,
+      "verified": false,
+      "big_M": 22898.0
+    },
+    "improved": {
+      "status": "optimal",
+      "objective": 13,
+      "time_s": 2.3068,
+      "verified": true,
+      "verifier_details": {
+        "kept_violations": 0,
+        "provided_violations": 0,
+        "redundant_cuts": 0,
+        "num_cuts": 13
+      },
+      "cut_indices": [
+        337,
+        2117,
+        3036,
+        3062,
+        5238,
+        5241,
+        5970,
+        6290,
+        6338,
+        6385,
+        6428,
+        6647,
+        8551
+      ],
+      "stats": {
+        "total_edges": 26943,
+        "bridges_pruned": 5178,
+        "multi_bccs": 91,
+        "incoherent_bccs": 5,
+        "reduced_edges_in_incoherent_bccs": 14882,
+        "bcc_details": [
+          {
+            "n_orig": 11,
+            "m_orig": 12,
+            "n_red": 2,
+            "m_red": 3,
+            "method": "cycle_packing_exact",
+            "ub": 1,
+            "lb": 1,
+            "M_B": 1.0
+          },
+          {
+            "n_orig": 81,
+            "m_orig": 149,
+            "n_red": 44,
+            "m_red": 112,
+            "method": "cycle_packing_exact",
+            "ub": 1,
+            "lb": 1,
+            "M_B": 1.0
+          },
+          {
+            "n_orig": 8,
+            "m_orig": 9,
+            "n_red": 2,
+            "m_red": 3,
+            "method": "cycle_packing_exact",
+            "ub": 1,
+            "lb": 1,
+            "M_B": 1.0
+          },
+          {
+            "n_orig": 5421,
+            "m_orig": 15940,
+            "n_red": 4241,
+            "m_red": 14760,
+            "method": "lazy_sc_lb_matched_ub",
+            "ub": 9,
+            "lb": 9,
+            "lazy_iters": 6,
+            "n_cycle_cuts": 230,
+            "M_B": 9.0
+          },
+          {
+            "n_orig": 11,
+            "m_orig": 13,
+            "n_red": 2,
+            "m_red": 4,
+            "method": "cycle_packing_exact",
+            "ub": 1,
+            "lb": 1,
+            "M_B": 1.0
+          }
+        ]
+      }
+    }
+  }
+}

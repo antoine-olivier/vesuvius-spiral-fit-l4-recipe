@@ -183,3 +183,12 @@ Command: `python analysis/parity_summary.py`. Input: `ink3d-jax/results/parity-6
 - `profiles/torchprof-L4/launch_attrib.txt` (French-language output of the original run) was replaced by the recomputed
   `analysis/output/launch_attrib.txt`; `profiles/torchprof-L4/trace_summary.txt` is the original output, unchanged (it
   prints the VM path `/content/work/runs/tprof_fp64_nonorm/profile.out`).
+
+## Added 2026-12-01 sprint evidence (Results 2, 5, 7, 8)
+
+| Folder / File | Evidence mapped |
+| --- | --- |
+| `vc-store-shard-fix/fix.patch`, `results_summary.json`, `ctest_after.log` | Root-cause C++ UUID-routed `objectReferenceSource` fix against `villa` `8e24544e` (`6 files, +163/-8`): 32-shard `objectsAtVersions` `17.58 -> 1.00` probes/hit, `33.0 -> 1.0` probes/miss, `794.16 -> 267.74 ms` (`2.97x`, 10k) and `3,868.85 -> 1,347.51 ms` (`2.87x`, 50k), `450,000` SQL matching 1-shard, `52/53` runnable CTest tests passing (`object_store_collection` + `object_store_coherent_api` pass; `object_store_durable_drafts:216` root-container chmod only). |
+| `spiral-launch-opt/sanitize_foreach.patch`, `bench_launch_rtx3070.py`, `results_rtx3070.json` | `_sanitize_nonfinite_grads_` `_foreach` CUDA vectorization on RTX 3070 (`20` tensors, `7.29 M` elements): `305 -> 32` CUDA launches (`-89.5%`), `1.6568 -> 0.4389 ms` (`3.77x` clean) and `3.2311 -> 0.5068 ms` (`6.38x` NaN/Inf), bit-exact `uint32` parity. |
+| `winding-solver/bench_winding_repair.py`, `results_winding.json`, `README.md` | Drop-in `scipy`/HiGHS exact winding-graph solver + stdlib `fractions.Fraction` verifier: `18/18` synthetic optimal vs `4/18` `villa` (`4/4` parity), real PHerc. Paris 4 graph (`12,839` nodes, `26,943` edges) optimal `obj = 13` in `2.31 s` vs `villa` timeout (`>15 s`, `M = 22,898`), 7-node/14-edge min-cut counterexample (`recall 0.0` vs `1.0` group-sparse). |
+| `ink3d-jax/model_pj.py`, `tpu_ink_sprint.py`, `results/tpu_v5e1_1667.json`, `results/tpu_v5e1_run.log` | Pure-JAX (zero-Flax) `ink_paris4_3d_4.8um_gambiarra` on Google TPU v5e1 (`JAX 0.11.2`) on 384 real PHerc. 1667 chunks (`w031`, `w028`): `295.42 tiles/s` (`38.72 Mvox/s`) bf16 vs `87.89` (`11.52 Mvox/s`) f32 (`3.36x`), overfit gate `F1 = 1.000` (`36.42 s`), honest negative cross-scroll transfer at `32x64x64` (`w031` AP `0.220`, `w028` AP `0.356` vs scratch `0.255`/`0.309` and permuted negative `0.224`/`0.317`). |

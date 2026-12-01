@@ -1,0 +1,124 @@
+Internal ctest changing into directory: /content/cpp_sprint/build
+Test project /content/cpp_sprint/build
+      Start  1: object_store_edge_layout
+      Start  2: object_store_compact_fiber_measurements
+      Start  3: object_store_fiber_constraint_graph
+      Start  4: object_store_track_crossing_store
+      Start  5: object_store_json_boundaries
+      Start  6: object_store_external_locator_relocation
+      Start  7: object_store_coherent_api
+      Start  8: object_store_extensions
+ 1/54 Test  #1: object_store_edge_layout ......................   Passed    0.25 sec
+      Start  9: object_store_fiber_graph_extension
+ 2/54 Test  #2: object_store_compact_fiber_measurements .......   Passed    0.33 sec
+      Start 10: object_store_shard_queue
+ 3/54 Test  #5: object_store_json_boundaries ..................   Passed    0.56 sec
+      Start 11: object_store_collection_search_paths
+ 4/54 Test #10: object_store_shard_queue ......................   Passed    0.45 sec
+      Start 12: object_store_collection_reference_endpoints
+ 5/54 Test  #9: object_store_fiber_graph_extension ............   Passed    1.28 sec
+      Start 13: object_store_initial_objects
+ 6/54 Test  #3: object_store_fiber_constraint_graph ...........   Passed    1.94 sec
+      Start 14: object_store_approval_check
+ 7/54 Test #14: object_store_approval_check ...................   Passed    0.63 sec
+      Start 15: object_store_collection_initial_edges
+ 8/54 Test #13: object_store_initial_objects ..................   Passed    1.34 sec
+      Start 16: object_store_sqlite_mutex_profile
+ 9/54 Test #16: object_store_sqlite_mutex_profile .............   Passed    0.04 sec
+      Start 17: object_store_sqlite_runtime
+10/54 Test #17: object_store_sqlite_runtime ...................   Passed    0.00 sec
+      Start 18: object_store_history_off_views
+11/54 Test #18: object_store_history_off_views ................   Passed    0.33 sec
+      Start 19: object_store_collection_audit
+12/54 Test #15: object_store_collection_initial_edges .........   Passed    1.35 sec
+      Start 20: object_store_multiedges
+13/54 Test #19: object_store_collection_audit .................   Passed    1.46 sec
+      Start 21: object_store_history_policy
+14/54 Test #11: object_store_collection_search_paths ..........   Passed    4.19 sec
+      Start 22: object_store_collection
+15/54 Test #20: object_store_multiedges .......................   Passed    1.49 sec
+      Start 23: object_store_afv_source
+16/54 Test #12: object_store_collection_reference_endpoints ...   Passed    4.91 sec
+      Start 24: object_store_packed
+17/54 Test  #4: object_store_track_crossing_store .............   Passed    5.99 sec
+      Start 25: object_store_provisioning
+18/54 Test  #6: object_store_external_locator_relocation ......   Passed    6.31 sec
+      Start 26: object_store_generations
+19/54 Test #23: object_store_afv_source .......................   Passed    1.11 sec
+      Start 27: object_store_session
+20/54 Test #25: object_store_provisioning .....................   Passed    1.20 sec
+      Start 28: object_store_geometry_region
+21/54 Test #28: object_store_geometry_region ..................   Passed    0.39 sec
+      Start 29: object_store_volume_target
+22/54 Test #29: object_store_volume_target ....................   Passed    0.24 sec
+      Start 30: object_store_fiber_session
+23/54 Test  #8: object_store_extensions .......................   Passed    8.11 sec
+      Start 31: object_store_fiber_json
+24/54 Test #30: object_store_fiber_session ....................   Passed    0.28 sec
+      Start 32: object_store_umbilicus_file
+25/54 Test #32: object_store_umbilicus_file ...................   Passed    0.01 sec
+      Start 33: object_store_geometry_edits
+26/54 Test #31: object_store_fiber_json .......................   Passed    0.36 sec
+      Start 34: object_store_relationships
+27/54 Test #34: object_store_relationships ....................   Passed    0.22 sec
+      Start 35: object_store_initial_edges
+28/54 Test #24: object_store_packed ...........................   Passed    3.16 sec
+      Start 36: object_store_initial_import
+29/54 Test #21: object_store_history_policy ...................   Passed    4.42 sec
+      Start 37: object_store_current_relationships
+30/54 Test #37: object_store_current_relationships ............   Passed    1.64 sec
+      Start 38: object_store_initial_geometry
+31/54 Test #38: object_store_initial_geometry .................   Passed    0.65 sec
+      Start 39: object_store_directory_publication
+32/54 Test #39: object_store_directory_publication ............   Passed    0.03 sec
+      Start 40: object_store_optional_accelerators
+33/54 Test #35: object_store_initial_edges ....................   Passed    3.62 sec
+      Start 41: object_store_external_endpoint_history
+34/54 Test #27: object_store_session ..........................   Passed    5.87 sec
+      Start 42: object_store_project
+35/54 Test #26: object_store_generations ......................   Passed    6.18 sec
+      Start 43: object_store_transforms
+36/54 Test #41: object_store_external_endpoint_history ........   Passed    0.86 sec
+      Start 44: object_store_surface_drafts
+37/54 Test #33: object_store_geometry_edits ...................   Passed    5.07 sec
+      Start 45: object_store_versions
+38/54 Test #44: object_store_surface_drafts ...................   Passed    0.25 sec
+      Start 46: geometry_descriptors
+39/54 Test #40: object_store_optional_accelerators ............   Passed    2.31 sec
+      Start 47: object_store_artifacts
+40/54 Test #36: object_store_initial_import ...................   Passed    5.04 sec
+      Start 48: object_store_convert
+41/54 Test #45: object_store_versions .........................   Passed    0.89 sec
+      Start 49: object_store_ssh
+42/54 Test #49: object_store_ssh ..............................***Skipped   0.01 sec
+      Start 50: object_store_hosted_cache
+43/54 Test #43: object_store_transforms .......................   Passed    2.92 sec
+      Start 51: object_store_hosted
+44/54 Test #46: geometry_descriptors ..........................   Passed    5.51 sec
+      Start 52: object_store_durable_drafts
+45/54 Test #52: object_store_durable_drafts ...................***Failed    1.52 sec
+object store durable drafts failed: expected operation to fail at /content/cpp_sprint/villa/vc_object_store/tests/cpp/test_object_store_durable_drafts.cpp:217
+
+      Start 53: object_store_selections
+46/54 Test #50: object_store_hosted_cache .....................   Passed    6.87 sec
+      Start 54: object_store_hosted_limits
+47/54 Test #47: object_store_artifacts ........................   Passed    7.57 sec
+48/54 Test #53: object_store_selections .......................   Passed    1.45 sec
+49/54 Test #42: object_store_project ..........................   Passed    9.56 sec
+50/54 Test #48: object_store_convert ..........................   Passed   13.41 sec
+51/54 Test #22: object_store_collection .......................   Passed   23.67 sec
+52/54 Test  #7: object_store_coherent_api .....................***Timeout  30.00 sec
+
+53/54 Test #51: object_store_hosted ...........................   Passed   18.44 sec
+54/54 Test #54: object_store_hosted_limits ....................   Passed   15.95 sec
+
+96% tests passed, 2 tests failed out of 54
+
+Total Test time (real) =  36.93 sec
+
+The following tests did not run:
+	 49 - object_store_ssh (Skipped)
+
+The following tests FAILED:
+	  7 - object_store_coherent_api (Timeout)
+	 52 - object_store_durable_drafts (Failed)

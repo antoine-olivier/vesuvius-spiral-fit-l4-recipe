@@ -1,0 +1,75 @@
+=== TPU SPRINT START 07:32:09 ===
+/usr/local/lib/python3.13/dist-packages/jax/_src/cloud_tpu_init.py:90: UserWarning: Transparent hugepages are not enabled. TPU runtime startup and shutdown time should be significantly improved on TPU v5e and newer. If not already set, you may need to enable transparent hugepages in your VM image (sudo sh -c "echo always > /sys/kernel/mm/transparent_hugepage/enabled")
+  warnings.warn(
+[jax] version=0.11.2 backend=tpu devices=['TPU_0(process=0,(0,0,0,0))']
+[model] params=24500769 train=(16, 32, 64, 64) val31=(8, 32, 64, 64) val28=(8, 32, 64, 64)
+
+=== PHASE 1 : Zero-shot TPU ===
+[ZS w031 fwd] F1@0.5=0.2117 bestF1=0.5022 AP=0.4603 floor=0.2117
+[ZS w028 fwd] F1@0.5=0.1928 bestF1=0.4700 AP=0.4206 floor=0.1928
+[Throughput w031] f32={'seconds': 0.1405, 'tiles_per_s': 56.93, 'mvox_per_s': 7.46} | bf16={'seconds': 0.0676, 'tiles_per_s': 118.34, 'mvox_per_s': 15.51}
+
+=== PHASE 2 : Porte de surapprentissage ===
+[Overfit] {'steps': 6, 'batch_size': 2, 'seconds': 25.24, 'final_loss': 0.5468, 'final_soft_dice': 0.4053, 'final_f1_at_0.5': 0.9058, 'passed_gt_0.85': True}
+
+=== PHASE 3 : 3 bras controles ===
+[ArmA_Paris4] step 1/4 loss=1.0857 soft_dice=0.1489
+[ArmA_Paris4] step 2/4 loss=0.9848 soft_dice=0.2021
+[ArmA_Paris4] step 3/4 loss=0.9194 soft_dice=0.2352
+[ArmA_Paris4] step 4/4 loss=0.8616 soft_dice=0.2549
+[ArmA_Paris4 EVAL] w031 F1@0.5=0.2120 AP=0.9801 | w028 F1@0.5=0.1930 AP=0.9695
+[ArmB_Scratch] step 1/4 loss=0.9851 soft_dice=0.1676
+[ArmB_Scratch] step 2/4 loss=0.8251 soft_dice=0.2471
+[ArmB_Scratch] step 3/4 loss=0.7380 soft_dice=0.2906
+[ArmB_Scratch] step 4/4 loss=0.6799 soft_dice=0.3139
+[ArmB_Scratch EVAL] w031 F1@0.5=0.4448 AP=0.9994 | w028 F1@0.5=0.3614 AP=0.9984
+[ArmC_PermNeg] step 1/4 loss=1.0606 soft_dice=0.1781
+[ArmC_PermNeg] step 2/4 loss=1.0602 soft_dice=0.1573
+[ArmC_PermNeg] step 3/4 loss=1.0007 soft_dice=0.1973
+[ArmC_PermNeg] step 4/4 loss=0.9108 soft_dice=0.2364
+[ArmC_PermNeg EVAL] w031 F1@0.5=0.2118 AP=0.6497 | w028 F1@0.5=0.1928 AP=0.6207
+
+[DONE] wrote /content/tpu_sprint/tpu_results_smoke.json in 222.63s
+=== SMOKE PASS 07:35:54 -> STARTING FULL RUN ===
+/usr/local/lib/python3.13/dist-packages/jax/_src/cloud_tpu_init.py:90: UserWarning: Transparent hugepages are not enabled. TPU runtime startup and shutdown time should be significantly improved on TPU v5e and newer. If not already set, you may need to enable transparent hugepages in your VM image (sudo sh -c "echo always > /sys/kernel/mm/transparent_hugepage/enabled")
+  warnings.warn(
+[jax] version=0.11.2 backend=tpu devices=['TPU_0(process=0,(0,0,0,0))']
+[weights] cache OK (a3986efb4733...)
+[w031_2025122323_2um] fetched 192 tiles -> (192, 32, 64, 64) in 14.9s
+[w031_2025122323_2um] fetched 96 tiles -> (96, 32, 64, 64) in 7.5s
+[w028_20251208130119156_2um] fetched 96 tiles -> (96, 32, 64, 64) in 7.6s
+[model] params=24500769 train=(192, 32, 64, 64) val31=(96, 32, 64, 64) val28=(96, 32, 64, 64)
+
+=== PHASE 1 : Zero-shot TPU ===
+[ZS w031 fwd] F1@0.5=0.0853 bestF1=0.3839 AP=0.2287 floor=0.4031
+[ZS w028 fwd] F1@0.5=0.2762 bestF1=0.4674 AP=0.3536 floor=0.4536
+[Throughput w031] f32={'seconds': 1.0922, 'tiles_per_s': 87.89, 'mvox_per_s': 11.52} | bf16={'seconds': 0.325, 'tiles_per_s': 295.42, 'mvox_per_s': 38.72}
+
+=== PHASE 2 : Porte de surapprentissage ===
+[Overfit] {'steps': 40, 'batch_size': 8, 'seconds': 36.42, 'final_loss': 0.0002, 'final_soft_dice': 0.9999, 'final_f1_at_0.5': 1.0, 'passed_gt_0.85': True}
+
+=== PHASE 3 : 3 bras controles ===
+[ArmA_Paris4] step 1/250 loss=0.8055 soft_dice=0.2621
+[ArmA_Paris4] step 50/250 loss=0.8086 soft_dice=0.3763
+[ArmA_Paris4] step 100/250 loss=0.4513 soft_dice=0.3816
+[ArmA_Paris4] step 150/250 loss=0.7427 soft_dice=0.3678
+[ArmA_Paris4] step 200/250 loss=0.5941 soft_dice=0.1260
+[ArmA_Paris4] step 250/250 loss=0.5224 soft_dice=0.3990
+[ArmA_Paris4 EVAL] w031 F1@0.5=0.0780 AP=0.2200 | w028 F1@0.5=0.2701 AP=0.3564
+[ArmB_Scratch] step 1/250 loss=0.8582 soft_dice=0.4531
+[ArmB_Scratch] step 50/250 loss=0.6193 soft_dice=0.4880
+[ArmB_Scratch] step 100/250 loss=0.6642 soft_dice=0.2196
+[ArmB_Scratch] step 150/250 loss=0.6446 soft_dice=0.4315
+[ArmB_Scratch] step 200/250 loss=0.6648 soft_dice=0.1138
+[ArmB_Scratch] step 250/250 loss=0.6512 soft_dice=0.2972
+[ArmB_Scratch EVAL] w031 F1@0.5=0.0004 AP=0.2549 | w028 F1@0.5=0.0008 AP=0.3089
+[ArmC_PermNeg] step 1/250 loss=0.6554 soft_dice=0.2410
+[ArmC_PermNeg] step 50/250 loss=0.6842 soft_dice=0.0214
+[ArmC_PermNeg] step 100/250 loss=0.6470 soft_dice=0.0065
+[ArmC_PermNeg] step 150/250 loss=0.5813 soft_dice=0.0733
+[ArmC_PermNeg] step 200/250 loss=0.6515 soft_dice=0.2519
+[ArmC_PermNeg] step 250/250 loss=0.4513 soft_dice=0.4399
+[ArmC_PermNeg EVAL] w031 F1@0.5=0.0166 AP=0.2238 | w028 F1@0.5=0.0131 AP=0.3170
+
+[DONE] wrote /content/tpu_sprint/tpu_results.json in 268.09s
+=== TPU SPRINT DONE 07:40:24 ===

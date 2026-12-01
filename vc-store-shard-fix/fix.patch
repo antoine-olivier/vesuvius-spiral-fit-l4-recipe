@@ -1,0 +1,288 @@
+diff --git a/vc_object_store/src/History.cpp b/vc_object_store/src/History.cpp
+index e971f46..110c893 100644
+--- a/vc_object_store/src/History.cpp
++++ b/vc_object_store/src/History.cpp
+@@ -773,7 +773,7 @@ std::optional<ResolvedObjectVersion> detail::resolveObjectVersion(sqlite3* db,co
+ {
+     const auto store=formatUuid(parseUuid(reference.storeUuid)),generation=formatUuid(parseUuid(reference.generation));
+     std::optional<ResolvedObjectVersion> result;
+-    resolveReference(db,[&](sqlite3* source){
++    resolveObjectReference(db,reference.objectUuid,[&](sqlite3* source){
+         if(storeUuidText(source)!=store)return false;
+         if(!historyEnabled(source)){
+             Statement row(source,std::string("SELECT ")+kObjectCols+",state FROM objects WHERE uuid=?",parseUuid(reference.objectUuid));
+@@ -843,7 +843,7 @@ std::optional<ObjectRevision> ObjectStore::objectAtGeometry(const Txn& txn,const
+     const auto current=currentObjectRevision(txn,geometry->objectUuid);
+     if(current&&current->geometryRevision==geometry->uuid)return current;
+     std::optional<ObjectRevision> result;
+-    resolveReference(static_cast<sqlite3*>(connection(txn)),[&](sqlite3* source){
++    resolveObjectReference(static_cast<sqlite3*>(connection(txn)),geometry->objectUuid,[&](sqlite3* source){
+         if(historyEnabled(source)){
+             Statement row(source,"SELECT uuid FROM object_revisions WHERE object_uuid=? AND geometry_uuid=? "
+                 "AND metadata_complete=1 AND deleted=0 ORDER BY seq DESC LIMIT 1",parseUuid(geometry->objectUuid),parseUuid(geometry->uuid));
+diff --git a/vc_object_store/src/ObjectCollection.cpp b/vc_object_store/src/ObjectCollection.cpp
+index 6ca3d43..af8a328 100644
+--- a/vc_object_store/src/ObjectCollection.cpp
++++ b/vc_object_store/src/ObjectCollection.cpp
+@@ -288,6 +288,24 @@ struct ObjectCollection::Impl {
+             }
+             return nullptr;
+         };
++        std::vector<unsigned char> inScope(nodes.size(),0);
++        for(const auto i:scope)inScope[i]=1;
++        pool->objectReferenceSource=[this,get,inScope=std::move(inScope)](const std::string& uuid,const std::function<bool(sqlite3*)>& matches)->sqlite3*{
++            const auto hash=util::uuidHash64(parseUuid(uuid));
++            uint64_t seenMask=0;
++            std::vector<unsigned char> seenLarge;
++            if(nodes.size()>64)seenLarge.assign(nodes.size(),0);
++            for(const auto& step:readPlan){
++                if(step.objects&&hash%step.objects->first!=step.objects->second)continue;
++                const auto i=step.node;
++                if(!inScope[i]||!nodes[i].objectsMayExist)continue;
++                if(nodes.size()<=64){const uint64_t bit=uint64_t(1)<<i;if(seenMask&bit)continue;seenMask|=bit;}
++                else{if(seenLarge[i])continue;seenLarge[i]=1;}
++                auto* source=get(i);
++                if(matches(source))return source;
++            }
++            return nullptr;
++        };
+         pool->objectSource=[this,n,get,scope](const std::string& uuid,bool inherited,bool includeDeleted,sqlite3* knownLiveSource)->sqlite3*{
+             const auto found=locateSourceSql({{},uuid},get,0,[&](size_t i){
+                 return scope.contains(i)&&(!inherited||i!=n);
+@@ -382,7 +400,7 @@ struct CollectionTxn::Impl {
+             try{owner->installCallbacks(db,n,[this](size_t i){return ObjectStoreImplAccess::conn(get(i));});
+                 if(owner->nodes[n].mutableReference){const auto& pin=owner->nodes[n].member;
+                     pool->historicalSnapshot=historicalSnapshot(db,{pin.storeUuid,pin.generation,pin.commitSequence});}}
+-            catch(...){pool->referenceSource={};pool->objectSource={};pool->edgeSource={};pool->querySources={};pool->objectSelectionArguments={};configured.erase(pool);throw;}
++            catch(...){pool->referenceSource={};pool->objectReferenceSource={};pool->objectSource={};pool->edgeSource={};pool->querySources={};pool->objectSelectionArguments={};configured.erase(pool);throw;}
+         }
+         return *txn;
+     }
+@@ -533,6 +551,7 @@ struct detail::CollectionReadContext {
+     std::unique_ptr<StatementPool> rootPool;
+     StatementPool* borrowedPool=nullptr;
+     std::function<sqlite3*(const std::function<bool(sqlite3*)>&)> previousReferences;
++    std::function<sqlite3*(const std::string&,const std::function<bool(sqlite3*)>&)> previousObjectReferences;
+     std::function<sqlite3*(const std::string&,bool,bool,sqlite3*)> previousObjects;
+     std::function<sqlite3*(const std::string&,bool,bool,sqlite3*)> previousEdges;
+     std::function<std::vector<sqlite3*>()> previousQueries;
+@@ -542,7 +561,7 @@ struct detail::CollectionReadContext {
+     CollectionReadContext(sqlite3* sql,const std::filesystem::path& path,const OpenOptions& options):root(sql){
+         collection.options=readonlyOptions(options);std::set<std::string> visiting;collection.load(path,true,{},visiting,sql);collection.buildReadPlan();
+         if(const auto found=activeStatementPools.find(root);found!=activeStatementPools.end()) {
+-            borrowedPool=found->second;previousReferences=borrowedPool->referenceSource;previousObjects=borrowedPool->objectSource;
++            borrowedPool=found->second;previousReferences=borrowedPool->referenceSource;previousObjectReferences=borrowedPool->objectReferenceSource;previousObjects=borrowedPool->objectSource;
+             previousEdges=borrowedPool->edgeSource;previousQueries=borrowedPool->querySources;
+             previousObjectArguments=borrowedPool->objectSelectionArguments;
+         } else {
+@@ -556,11 +575,11 @@ struct detail::CollectionReadContext {
+         const bool borrowedActive=active!=activeStatementPools.end()&&active->second==borrowedPool;
+         for(auto* p:configured){
+             if(p==borrowedPool&&!borrowedActive)continue; // Lease already returned by commit/rollback.
+-            p->geometryCache.reset();p->referenceSource={};p->objectSource={};p->edgeSource={};p->querySources={};p->objectSelectionArguments={};
++            p->geometryCache.reset();p->referenceSource={};p->objectReferenceSource={};p->objectSource={};p->edgeSource={};p->querySources={};p->objectSelectionArguments={};
+         }
+         if(rootPool)activeStatementPools.erase(root);
+         else if(const auto found=activeStatementPools.find(root);found!=activeStatementPools.end()&&found->second==borrowedPool){
+-            borrowedPool->referenceSource=std::move(previousReferences);borrowedPool->objectSource=std::move(previousObjects);
++            borrowedPool->referenceSource=std::move(previousReferences);borrowedPool->objectReferenceSource=std::move(previousObjectReferences);borrowedPool->objectSource=std::move(previousObjects);
+             borrowedPool->edgeSource=std::move(previousEdges);borrowedPool->querySources=std::move(previousQueries);
+             borrowedPool->objectSelectionArguments=std::move(previousObjectArguments);
+         }
+@@ -579,7 +598,7 @@ struct detail::CollectionReadContext {
+             try{collection.installCallbacks(sql,n,[this](size_t i){return get(i);});
+                 if(collection.nodes[n].mutableReference){const auto& pin=collection.nodes[n].member;
+                     pool->historicalSnapshot=historicalSnapshot(sql,{pin.storeUuid,pin.generation,pin.commitSequence});}}
+-            catch(...){pool->referenceSource={};pool->objectSource={};pool->edgeSource={};pool->querySources={};pool->objectSelectionArguments={};configured.erase(pool);throw;}
++            catch(...){pool->referenceSource={};pool->objectReferenceSource={};pool->objectSource={};pool->edgeSource={};pool->querySources={};pool->objectSelectionArguments={};configured.erase(pool);throw;}
+         }
+         return sql;
+     }
+diff --git a/vc_object_store/src/Transactions.cpp b/vc_object_store/src/Transactions.cpp
+index ec45bc9..a2bf6f2 100644
+--- a/vc_object_store/src/Transactions.cpp
++++ b/vc_object_store/src/Transactions.cpp
+@@ -45,8 +45,9 @@ void Txn::release(bool commit)
+         if (const auto pool = activeStatementPools.find(conn); pool != activeStatementPools.end()) {
+             // Readers can hold a pinned dependency connection. Never retain
+             // such readers after releasing this collection transaction.
+-            if (pool->second->referenceSource) pool->second->geometryCache.reset();
++            if (pool->second->referenceSource || pool->second->objectReferenceSource) pool->second->geometryCache.reset();
+             pool->second->referenceSource = {};
++            pool->second->objectReferenceSource = {};
+             pool->second->objectSource = {};
+             pool->second->edgeSource = {};
+             pool->second->querySources = {};
+diff --git a/vc_object_store/src/internal/Database.hpp b/vc_object_store/src/internal/Database.hpp
+index 216983e..4b2bbad 100644
+--- a/vc_object_store/src/internal/Database.hpp
++++ b/vc_object_store/src/internal/Database.hpp
+@@ -50,6 +50,7 @@ struct StatementPool {
+     // Shared lookup for immutable records and payloads. Owns no data, aliases
+     // or per-record directories; returned connections live for the transaction.
+     std::function<sqlite3*(const std::function<bool(sqlite3*)>&)> referenceSource;
++    std::function<sqlite3*(const std::string&,const std::function<bool(sqlite3*)>&)> objectReferenceSource;
+     // The optional final argument is a row already selected as live in this
+     // same snapshot. Resolution still checks every higher-precedence source.
+     std::function<sqlite3*(const std::string&,bool,bool,sqlite3*)> objectSource;
+diff --git a/vc_object_store/src/internal/ReferenceResolver.hpp b/vc_object_store/src/internal/ReferenceResolver.hpp
+index 3423d9e..ac4da6f 100644
+--- a/vc_object_store/src/internal/ReferenceResolver.hpp
++++ b/vc_object_store/src/internal/ReferenceResolver.hpp
+@@ -12,4 +12,14 @@ inline sqlite3* resolveReference(sqlite3* db, const std::function<bool(sqlite3*)
+     return pool != activeStatementPools.end() && pool->second->referenceSource
+         ? pool->second->referenceSource(matches) : nullptr;
+ }
++// Resolve an immutable object-keyed reference using compiled UUID shard routes
++// when a collection scope is attached, avoiding sibling shard scans.
++inline sqlite3* resolveObjectReference(sqlite3* db, const std::string& objectUuid,
++                                       const std::function<bool(sqlite3*)>& matches)
++{
++    const auto pool = activeStatementPools.find(db);
++    if (pool != activeStatementPools.end() && pool->second->objectReferenceSource)
++        return pool->second->objectReferenceSource(objectUuid, matches);
++    return matches(db) ? db : nullptr;
++}
+ }
+diff --git a/vc_object_store/tests/cpp/test_object_collection.cpp b/vc_object_store/tests/cpp/test_object_collection.cpp
+index 7b08d93..ef17bd6 100644
+--- a/vc_object_store/tests/cpp/test_object_collection.cpp
++++ b/vc_object_store/tests/cpp/test_object_collection.cpp
+@@ -85,6 +85,129 @@ void routedExplicitSelection()
+     require(work.uuidLiterals==selection.uuids.size(),"requested UUID predicates are routed once, not repeated on every physical shard");
+ }
+ 
++void routedObjectVersionLookup()
++{
++    TemporaryDirectory dir;
++    constexpr size_t shards=32,count=320;
++    std::vector<std::string> ids;ids.reserve(count);
++    for(size_t i=0;i<count;++i)ids.push_back(util::nameUuid("routed-version-"+std::to_string(i)));
++    std::sort(ids.begin(),ids.end());
++    const auto build=[&](const std::filesystem::path& path,size_t shardCount,bool hashRouting){
++        InitialImportOptions options;options.store.author="routed-version";
++        options.uuidHashRouting=hashRouting;options.shards.resize(shardCount);
++        for(size_t i=0;i<shardCount;++i)options.shards[i].objectIds={int64_t(i*1000+1),int64_t((i+1)*1000)};
++        return importInitialCollection(path,options,[&](size_t shard,InitialShardImport& writer){
++            std::vector<InitialObjectRecord> rows;
++            for(size_t i=0;i<ids.size();++i){
++                const size_t target=hashRouting?uuidShardIndex(ids[i],shardCount):(uuidShardIndex(ids[i],shardCount)+1)%shardCount;
++                if(target!=shard)continue;
++                InitialObjectRecord row;row.record.uuid=ids[i];row.record.kind="fiber";
++                row.record.name="fiber-"+std::to_string(i);row.record.fiber.emplace();
++                rows.push_back(std::move(row));
++            }
++            writer.appendObjects(rows);
++        });
++    };
++    const auto imported32=build(dir.path/"sharded-32",shards,true);
++    const auto imported1=build(dir.path/"single-1",1,true);
++    auto store32=ObjectStore::open(imported32.path,OpenOptions{.readOnly=true});auto read32=store32.read();
++    auto store1=ObjectStore::open(imported1.path,OpenOptions{.readOnly=true});auto read1=store1.read();
++    const auto status32=store32.status(read32),status1=store1.status(read1);
++    const auto absent=util::nameUuid("absent-routed-version");
++    std::vector<ObjectVersion> refs32,refs1;refs32.reserve(ids.size()+1);refs1.reserve(ids.size()+1);
++    for(const auto& id:ids){
++        refs32.push_back({status32.storeUuid,status32.generation,id,1});
++        refs1.push_back({status1.storeUuid,status1.generation,id,1});
++    }
++    refs32.push_back({status32.storeUuid,status32.generation,absent,1});
++    refs1.push_back({status1.storeUuid,status1.generation,absent,1});
++
++    struct ProbeCounter {
++        size_t versionProbes=0,totalObjectProbes=0;
++        std::vector<sqlite3*> sources;
++        explicit ProbeCounter(sqlite3* root):sources(querySources(root)){
++            for(auto* source:sources)sqlite3_trace_v2(source,SQLITE_TRACE_STMT,[](unsigned,void* state,void* query,void*){
++                auto& counter=*static_cast<ProbeCounter*>(state);
++                const std::string_view sql=sqlite3_sql(static_cast<sqlite3_stmt*>(query));
++                if(sql.find(",state FROM objects WHERE uuid=")!=std::string_view::npos)++counter.versionProbes;
++                if(sql.find(" FROM objects WHERE uuid=")!=std::string_view::npos)++counter.totalObjectProbes;
++                return 0;
++            },this);
++        }
++        ~ProbeCounter(){for(auto* source:sources)sqlite3_trace_v2(source,0,nullptr,nullptr);}
++    };
++    std::vector<std::optional<ObjectRevision>> rows32,rows1;
++    size_t versionProbes32=0,totalProbes32=0,totalProbes1=0;
++    {
++        ProbeCounter trace32(ObjectStoreImplAccess::conn(read32));
++        rows32=store32.objectsAtVersions(read32,refs32);
++        versionProbes32=trace32.versionProbes;totalProbes32=trace32.totalObjectProbes;
++    }
++    {
++        ProbeCounter trace1(ObjectStoreImplAccess::conn(read1));
++        rows1=store1.objectsAtVersions(read1,refs1);
++        totalProbes1=trace1.totalObjectProbes;
++    }
++    require(rows32.size()==rows1.size()&&rows32.size()==ids.size()+1,"routed objectsAtVersions preserves result count");
++    for(size_t i=0;i<ids.size();++i){
++        require(rows32[i].has_value()&&rows1[i].has_value(),"every existing object version resolves on 32 shards and 1 shard");
++        require(rows32[i]->objectUuid==rows1[i]->objectUuid&&rows32[i]->version==rows1[i]->version&&
++            rows32[i]->deleted==rows1[i]->deleted&&rows32[i]->record.kind==rows1[i]->record.kind&&
++            rows32[i]->record.name==rows1[i]->record.name,"32-shard objectsAtVersions matches 1-shard parity");
++    }
++    require(!rows32.back().has_value()&&!rows1.back().has_value(),"absent UUID stays absent on 32 shards and 1 shard");
++    require(versionProbes32==refs32.size(),"objectsAtVersions probes exactly one designated shard per reference on 32 shards (including misses)");
++    require(totalProbes32==totalProbes1,"32-shard routed objectsAtVersions executes no more objects table probes than 1 shard");
++
++    // Overlay over 32 shards: shadowing and deletion keep base version lookup routed;
++    // overlay versions resolve locally without probing base shards.
++    for(const auto history:{HistoryMode::Off,HistoryMode::On}){
++        OpenOptions ovOpt;ovOpt.author="routed-overlay";ovOpt.history=history;ovOpt.spatialIndex=false;
++        const auto ovPath=dir.path/(history==HistoryMode::Off?"overlay-off.vcobj":"overlay-on.vcobj");
++        ObjectVersion ovRef0;
++        {
++            auto ov=ObjectCollection::create(ovPath,{imported32.path},ovOpt);
++            auto w=ov.write();
++            ov.setMeta(w,ObjectKey{imported32.storeUuid,ids[0]},"label","\"override\"");
++            ov.deleteObject(w,ObjectKey{imported32.storeUuid,ids[1]});
++            w.commit();
++            auto r=ov.read();
++            const auto rec=ov.object(r,ObjectKey{imported32.storeUuid,ids[0]})->record;
++            ovRef0={ov.uuid(r),rec.versionGeneration,ids[0],*rec.version};
++        }
++        auto nativeOv=ObjectStore::open(ovPath,OpenOptions{.readOnly=true});auto rOv=nativeOv.read();
++        {
++            ProbeCounter trace(ObjectStoreImplAccess::conn(rOv));
++            const auto baseShadowed=nativeOv.objectAtVersion(rOv,refs32[0]);
++            require(baseShadowed&&baseShadowed->record.meta.find("override")==std::string::npos,
++                "shadowed base version resolves through routed shard lookup");
++            require(trace.versionProbes==1,"shadowed base version probes only its designated base shard");
++        }
++        {
++            ProbeCounter trace(ObjectStoreImplAccess::conn(rOv));
++            const auto baseDeleted=nativeOv.objectAtVersion(rOv,refs32[1]);
++            require(baseDeleted&&!baseDeleted->deleted,"deleted base version remains readable through routed shard lookup");
++            require(trace.versionProbes==1,"deleted base version probes only its designated base shard");
++        }
++        {
++            ProbeCounter trace(ObjectStoreImplAccess::conn(rOv));
++            const auto ovCurrent=nativeOv.objectAtVersion(rOv,ovRef0);
++            require(ovCurrent&&ovCurrent->record.meta.find("override")!=std::string::npos,"overlay version resolves");
++            require(trace.versionProbes==(history==HistoryMode::Off?1u:0u),"overlay version lookup does not scan base shards");
++        }
++    }
++
++    // Compatibility: uuidHashRouting=false still scans all partitions when objects are not hash-placed.
++    const auto unrouted=build(dir.path/"unrouted-4",4,false);
++    auto storeUnrouted=ObjectStore::open(unrouted.path,OpenOptions{.readOnly=true});auto readUnrouted=storeUnrouted.read();
++    const auto statusUnrouted=storeUnrouted.status(readUnrouted);
++    std::vector<ObjectVersion> refsUnrouted;refsUnrouted.reserve(ids.size());
++    for(const auto& id:ids)refsUnrouted.push_back({statusUnrouted.storeUuid,statusUnrouted.generation,id,1});
++    const auto rowsUnrouted=storeUnrouted.objectsAtVersions(readUnrouted,refsUnrouted);
++    for(size_t i=0;i<ids.size();++i)
++        require(rowsUnrouted[i]&&rowsUnrouted[i]->objectUuid==ids[i],"uuidHashRouting=false preserves full shard fallback");
++}
++
+ void compactReferenceSelectionPlan()
+ {
+     TemporaryDirectory dir;OpenOptions options;options.author="reference-plan";options.history=HistoryMode::Off;options.spatialIndex=false;
+@@ -395,6 +518,7 @@ void metadataOverridesOfDeltaGeometry()
+ int main()try{
+     emptyRoutedSelectionValidation();
+     routedExplicitSelection();
++    routedObjectVersionLookup();
+     compactReferenceSelectionPlan();
+     interleavedPartitionScan();
+     boundedVisibleScan();

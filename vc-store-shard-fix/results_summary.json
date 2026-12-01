@@ -1,0 +1,351 @@
+{
+  "head_sha": "8e24544e6c463b374be012008199ae0f9698ad73",
+  "head_subject": "VC3D: Linux aarch64 AppImage (#2763)",
+  "diff_stat": "vc_object_store/src/History.cpp                    |   4 +-\n vc_object_store/src/ObjectCollection.cpp           |  29 ++++-\n vc_object_store/src/Transactions.cpp               |   3 +-\n vc_object_store/src/internal/Database.hpp          |   1 +\n vc_object_store/src/internal/ReferenceResolver.hpp |  10 ++\n .../tests/cpp/test_object_collection.cpp           | 124 +++++++++++++++++++++\n 6 files changed, 163 insertions(+), 8 deletions(-)",
+  "ctest_parallel": {
+    "total": 54,
+    "passed": 51,
+    "skipped": 1,
+    "failed_parallel": 2,
+    "object_store_collection_passed": true
+  },
+  "ctest_coherent_api_solo_rc": 0,
+  "comparison": {
+    "10k_1shard": {
+      "before_median_ms": 227.605,
+      "after_median_ms": 216.94,
+      "speedup_factor": 1.049,
+      "before_version_probes": 10000,
+      "after_version_probes": 10000,
+      "before_version_probes_per_ref": 1.0,
+      "after_version_probes_per_ref": 1.0,
+      "before_miss_probes_per_ref": 1.0,
+      "after_miss_probes_per_ref": 1.0,
+      "before_total_sql": 90000,
+      "after_total_sql": 90000
+    },
+    "10k_32shard": {
+      "before_median_ms": 794.16,
+      "after_median_ms": 267.741,
+      "speedup_factor": 2.966,
+      "before_version_probes": 175793,
+      "after_version_probes": 10000,
+      "before_version_probes_per_ref": 17.5793,
+      "after_version_probes_per_ref": 1.0,
+      "before_miss_probes_per_ref": 33.0,
+      "after_miss_probes_per_ref": 1.0,
+      "before_total_sql": 421586,
+      "after_total_sql": 90000
+    },
+    "50k_1shard": {
+      "before_median_ms": 1200.244,
+      "after_median_ms": 1172.425,
+      "speedup_factor": 1.024,
+      "before_version_probes": 50000,
+      "after_version_probes": 50000,
+      "before_version_probes_per_ref": 1.0,
+      "after_version_probes_per_ref": 1.0,
+      "before_miss_probes_per_ref": 1.0,
+      "after_miss_probes_per_ref": 1.0,
+      "before_total_sql": 450000,
+      "after_total_sql": 450000
+    },
+    "50k_32shard": {
+      "before_median_ms": 3868.85,
+      "after_median_ms": 1347.514,
+      "speedup_factor": 2.871,
+      "before_version_probes": 875394,
+      "after_version_probes": 50000,
+      "before_version_probes_per_ref": 17.5079,
+      "after_version_probes_per_ref": 1.0,
+      "before_miss_probes_per_ref": 33.0,
+      "after_miss_probes_per_ref": 1.0,
+      "before_total_sql": 2100788,
+      "after_total_sql": 450000
+    }
+  },
+  "shard32_vs_shard1_ratio": {
+    "10k_before": 3.489,
+    "10k_after": 1.234,
+    "50k_before": 3.223,
+    "50k_after": 1.149
+  },
+  "raw": {
+    "before": {
+      "10k_1shard": {
+        "absent_refs": 100,
+        "iterations": 5,
+        "max_ms": 228.262385,
+        "mean_ms": 226.54574080000003,
+        "median_ms": 227.60488,
+        "min_ms": 222.680903,
+        "mode": "run",
+        "path": "/content/cpp_sprint/stores/store_10k_s1",
+        "physical_sources": 1,
+        "refs": 10000,
+        "refs_per_sec": 43935.78907446976,
+        "times_ms": [
+          222.680903,
+          227.863786,
+          226.31675,
+          228.262385,
+          227.60488
+        ],
+        "trace_hits": {
+          "identity_probes": 20000,
+          "sql_statements": 90000,
+          "total_object_probes": 30000,
+          "version_probes": 10000,
+          "version_probes_per_ref": 1.0
+        },
+        "trace_misses": {
+          "identity_probes": 100,
+          "sql_statements": 200,
+          "total_object_probes": 100,
+          "version_probes": 100,
+          "version_probes_per_ref": 1.0
+        }
+      },
+      "10k_32shard": {
+        "absent_refs": 100,
+        "iterations": 5,
+        "max_ms": 827.798053,
+        "mean_ms": 797.9516543999999,
+        "median_ms": 794.159505,
+        "min_ms": 770.866357,
+        "mode": "run",
+        "path": "/content/cpp_sprint/stores/store_10k_s32/collection.vcobj",
+        "physical_sources": 33,
+        "refs": 10000,
+        "refs_per_sec": 12591.928872021748,
+        "times_ms": [
+          786.986823,
+          827.798053,
+          794.159505,
+          809.947534,
+          770.866357
+        ],
+        "trace_hits": {
+          "identity_probes": 185793,
+          "sql_statements": 421586,
+          "total_object_probes": 195793,
+          "version_probes": 175793,
+          "version_probes_per_ref": 17.5793
+        },
+        "trace_misses": {
+          "identity_probes": 3300,
+          "sql_statements": 6600,
+          "total_object_probes": 3300,
+          "version_probes": 3300,
+          "version_probes_per_ref": 33.0
+        }
+      },
+      "50k_1shard": {
+        "absent_refs": 100,
+        "iterations": 5,
+        "max_ms": 1233.548087,
+        "mean_ms": 1200.4810109999999,
+        "median_ms": 1200.243641,
+        "min_ms": 1167.571083,
+        "mode": "run",
+        "path": "/content/cpp_sprint/stores/store_50k_s1",
+        "physical_sources": 1,
+        "refs": 50000,
+        "refs_per_sec": 41658.20862699326,
+        "times_ms": [
+          1233.548087,
+          1204.164201,
+          1200.243641,
+          1196.878043,
+          1167.571083
+        ],
+        "trace_hits": {
+          "identity_probes": 100000,
+          "sql_statements": 450000,
+          "total_object_probes": 150000,
+          "version_probes": 50000,
+          "version_probes_per_ref": 1.0
+        },
+        "trace_misses": {
+          "identity_probes": 100,
+          "sql_statements": 200,
+          "total_object_probes": 100,
+          "version_probes": 100,
+          "version_probes_per_ref": 1.0
+        }
+      },
+      "50k_32shard": {
+        "absent_refs": 100,
+        "iterations": 5,
+        "max_ms": 4091.92869,
+        "mean_ms": 3907.6011660000004,
+        "median_ms": 3868.849921,
+        "min_ms": 3795.717786,
+        "mode": "run",
+        "path": "/content/cpp_sprint/stores/store_50k_s32/collection.vcobj",
+        "physical_sources": 33,
+        "refs": 50000,
+        "refs_per_sec": 12923.73729169527,
+        "times_ms": [
+          3798.647944,
+          3795.717786,
+          3982.861489,
+          3868.849921,
+          4091.92869
+        ],
+        "trace_hits": {
+          "identity_probes": 925394,
+          "sql_statements": 2100788,
+          "total_object_probes": 975394,
+          "version_probes": 875394,
+          "version_probes_per_ref": 17.50788
+        },
+        "trace_misses": {
+          "identity_probes": 3300,
+          "sql_statements": 6600,
+          "total_object_probes": 3300,
+          "version_probes": 3300,
+          "version_probes_per_ref": 33.0
+        }
+      }
+    },
+    "after": {
+      "10k_1shard": {
+        "absent_refs": 100,
+        "iterations": 5,
+        "max_ms": 219.960816,
+        "mean_ms": 217.6181512,
+        "median_ms": 216.939993,
+        "min_ms": 216.719293,
+        "mode": "run",
+        "path": "/content/cpp_sprint/stores/store_10k_s1",
+        "physical_sources": 1,
+        "refs": 10000,
+        "refs_per_sec": 46095.696149487754,
+        "times_ms": [
+          219.960816,
+          216.836924,
+          216.719293,
+          216.939993,
+          217.63373
+        ],
+        "trace_hits": {
+          "identity_probes": 20000,
+          "sql_statements": 90000,
+          "total_object_probes": 30000,
+          "version_probes": 10000,
+          "version_probes_per_ref": 1.0
+        },
+        "trace_misses": {
+          "identity_probes": 100,
+          "sql_statements": 200,
+          "total_object_probes": 100,
+          "version_probes": 100,
+          "version_probes_per_ref": 1.0
+        }
+      },
+      "10k_32shard": {
+        "absent_refs": 100,
+        "iterations": 5,
+        "max_ms": 277.273622,
+        "mean_ms": 264.56551,
+        "median_ms": 267.741033,
+        "min_ms": 250.919304,
+        "mode": "run",
+        "path": "/content/cpp_sprint/stores/store_10k_s32/collection.vcobj",
+        "physical_sources": 33,
+        "refs": 10000,
+        "refs_per_sec": 37349.523485255246,
+        "times_ms": [
+          267.741033,
+          250.919304,
+          277.273622,
+          269.409055,
+          257.484536
+        ],
+        "trace_hits": {
+          "identity_probes": 20000,
+          "sql_statements": 90000,
+          "total_object_probes": 30000,
+          "version_probes": 10000,
+          "version_probes_per_ref": 1.0
+        },
+        "trace_misses": {
+          "identity_probes": 100,
+          "sql_statements": 200,
+          "total_object_probes": 100,
+          "version_probes": 100,
+          "version_probes_per_ref": 1.0
+        }
+      },
+      "50k_1shard": {
+        "absent_refs": 100,
+        "iterations": 5,
+        "max_ms": 1184.760182,
+        "mean_ms": 1172.4548255999998,
+        "median_ms": 1172.425315,
+        "min_ms": 1164.773776,
+        "mode": "run",
+        "path": "/content/cpp_sprint/stores/store_50k_s1",
+        "physical_sources": 1,
+        "refs": 50000,
+        "refs_per_sec": 42646.63971367763,
+        "times_ms": [
+          1184.760182,
+          1173.416539,
+          1164.773776,
+          1166.898316,
+          1172.425315
+        ],
+        "trace_hits": {
+          "identity_probes": 100000,
+          "sql_statements": 450000,
+          "total_object_probes": 150000,
+          "version_probes": 50000,
+          "version_probes_per_ref": 1.0
+        },
+        "trace_misses": {
+          "identity_probes": 100,
+          "sql_statements": 200,
+          "total_object_probes": 100,
+          "version_probes": 100,
+          "version_probes_per_ref": 1.0
+        }
+      },
+      "50k_32shard": {
+        "absent_refs": 100,
+        "iterations": 5,
+        "max_ms": 1355.807277,
+        "mean_ms": 1347.307029,
+        "median_ms": 1347.513798,
+        "min_ms": 1335.141112,
+        "mode": "run",
+        "path": "/content/cpp_sprint/stores/store_50k_s32/collection.vcobj",
+        "physical_sources": 33,
+        "refs": 50000,
+        "refs_per_sec": 37105.37144347667,
+        "times_ms": [
+          1335.141112,
+          1345.170837,
+          1355.807277,
+          1347.513798,
+          1352.902121
+        ],
+        "trace_hits": {
+          "identity_probes": 100000,
+          "sql_statements": 450000,
+          "total_object_probes": 150000,
+          "version_probes": 50000,
+          "version_probes_per_ref": 1.0
+        },
+        "trace_misses": {
+          "identity_probes": 100,
+          "sql_statements": 200,
+          "total_object_probes": 100,
+          "version_probes": 100,
+          "version_probes_per_ref": 1.0
+        }
+      }
+    }
+  }
+}
